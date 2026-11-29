@@ -1,199 +1,171 @@
-📅 运行时间：2026-11-28 03:37
-📊 本次新增文章：24 篇
-📚 数据库总文章数：1689 篇
-🔍 查询范围：2026-11-21 至 2026-11-28
+📅 运行时间：2026-11-29 02:43
+📊 本次新增文章：20 篇
+📚 数据库总文章数：1704 篇
+🔍 查询范围：2026-11-22 至 2026-11-29
 
 📊 各期刊新增统计：
 ----------------------------------------
-  • System: 3 篇
-  • Education and Information Technologies: 3 篇
-  • European Journal of Education: 3 篇
-  • Interactive Learning Environments: 2 篇
+  • Education and Information Technologies: 4 篇
   • Innovations In Education and Teaching International: 2 篇
-  • Studies In Higher Education: 2 篇
-  • International Journal of Educational Technology in Higher Education: 1 篇
-  • Computers & Education: 1 篇
+  • Language Teaching Research: 2 篇
+  • British Journal of Educational Technology: 1 篇
+  • Internet and Higher Education: 1 篇
+  • System: 1 篇
   • Assessing Writing: 1 篇
-  • Journal of Educational Computing Research: 1 篇
-  • Innovation In Language Learning and Teaching: 1 篇
-  • Modern Language Journal: 1 篇
-  • Teaching and Teacher Education: 1 篇
-  • Education and Training: 1 篇
-  • Instructional Science: 1 篇
+  • Interactive Learning Environments: 1 篇
+  • Asia-Pacific Education Researcher: 1 篇
+  • Thinking Skills and Creativity: 1 篇
+  • Language Learning: 1 篇
+  • Science Education: 1 篇
+  • Technology Pedagogy and Education: 1 篇
+  • International Journal of Educational Research: 1 篇
+  • British Educational Research Journal: 1 篇
 
 ==================================================
 📝 新增文章详情：
 ==================================================
 
-[1] Evolving role of educators in higher education: an interview study on three perspectives
-    期刊：International Journal of Educational Technology in Higher Education (JIF: 16.7)
-    作者：Adrijana Krebs, Lana Ivanjek, Alexander Steinmaurer
+[1] Cautious or dependent? The relationship between DHH students' GenAI use behaviours and digital literacy development
+    期刊：British Journal of Educational Technology (JIF: 8.1)
+    作者：Jianxin Shang, Wei Wang, Jingwen Wang 等(4人)
     日期：2026-11-26
-    关键词：Reflexivity, Higher education, Construct (python library), Thematic analysis, Sociology
-    DOI：https://doi.org/10.1186/s41239-026-00642-5
-    🔓 开放获取
+    关键词：Metacognition, Digital literacy, Psychology, Literacy, Mathematics education
+    DOI：https://doi.org/10.1111/bjet.70103
 
-[2] Teachers’ TPACK as digital capital and its links to teaching and wellbeing: Cross-country evidence from PISA 2022
-    期刊：Computers & Education (JIF: 10.5)
-    作者：Jan Michael Vincent Abril, Jihyun Lee, Dennis Alonzo
-    日期：2026-11-24
-    关键词：TPACK, digital capital, teacher knowledge, teacher pedagogical knowledge, teacher content knowledge
-    DOI：https://doi.org/10.1016/j.compedu.2026.105806
-    🔓 开放获取
-
-[3] The impact of gender and academic discipline on EMI teachers’ use of and attitudes towards GenAI tools
-    期刊：System (JIF: 5.6)
-    作者：David Lasagabaster, Alberto Fernández-Costales
-    日期：2026-11-26
-    关键词：Discipline, Perception, Higher education, Bridge (graph theory), Psychology
-    DOI：https://doi.org/10.1016/j.system.2026.104195
-    🔓 开放获取
-
-[4] Book review
-    期刊：System (JIF: 5.6)
-    作者：Xiaoyu Lai
-    日期：2026-11-24
-    DOI：https://doi.org/10.1016/j.system.2026.104215
-
-[5] Thresholds in L2 Chinese writing quality: A grade-transition analysis of multidimensional linguistic complexity
-    期刊：System (JIF: 5.6)
-    作者：Ying Chen
-    日期：2026-11-22
-    关键词：writing quality, linguistic complexity, score thresholds, grade transition, syntactic complexity
-    DOI：https://doi.org/10.1016/j.system.2026.104218
-
-[6] Critical thinking disposition and rated performance on a timed EFL argumentative writing task
-    期刊：Assessing Writing (JIF: 5.5)
-    作者：Xinke Song, Pingli Zhang, Kehan Du 等(4人)
-    日期：2026-11-26
-    关键词：critical thinking disposition, reflective thinking, self-efficacy, writing performance, Chinese university students
-    DOI：https://doi.org/10.1016/j.asw.2026.101152
-    🔓 开放获取
-
-[7] Intensifying trainees’ case-analyzing performance and case-handling skills in workplaces: a graphic decision knowledge-reinforcing mechanism-based virtual reality approach
-    期刊：Education and Information Technologies (JIF: 5.4)
-    作者：Hsin Huang, Hui-Chen Lin, Gwo‐Jen Hwang 等(4人)
-    日期：2026-11-26
-    关键词：Virtual reality, Immersion (mathematics), Computer science, Human–computer interaction, Situated
-    DOI：https://doi.org/10.1007/s10639-026-14201-y
-
-[8] Investigating the effectiveness and boundary conditions of generative AI scaffolding in science game-based learning
-    期刊：Education and Information Technologies (JIF: 5.4)
-    作者：Yulin Gong, Minkai Wang, Wei Li 等(5人)
-    日期：2026-11-26
-    关键词：Situated, Scaffold, Situated learning, Cognition, Mathematics education
-    DOI：https://doi.org/10.1007/s10639-026-14188-6
-
-[9] From learning analytics engagement indicators to learning pathways: Examining motivation and instructional context in a K-12 science PBL program
-    期刊：Education and Information Technologies (JIF: 5.4)
-    作者：Songhee Han, Jueun Shin, Jiyoon Han 等(5人)
-    日期：2026-11-26
-    关键词：Moderation, Psychology, Student engagement, Learning analytics, Context (archaeology)
-    DOI：https://doi.org/10.1007/s10639-026-14192-w
-    🔓 开放获取
-
-[10] The erosion of necessity pressure: how generative AI reshapes the conditions of cognitive engagement in higher education
-    期刊：Interactive Learning Environments (JIF: 5.3)
-    作者：Muhammad Hashier Muneeb Farrukh, Arkhangelskaya Maria, Ali Raza 等(4人)
-    日期：2026-11-26
-    关键词：Generative grammar, Cognition, Psychology, Task (project management), Generative model
-    DOI：https://doi.org/10.1080/10494820.2026.2766316
-
-[11] Generative AI-supported learning in vocational automotive education: effects on learning effectiveness, motivation, and multimodal communication competence
-    期刊：Interactive Learning Environments (JIF: 5.3)
-    作者：Cathy Weng, Kifle Kassaw, Chen Chia-le 等(5人)
+[2] Frictionless tools, regulated minds: Designing GenAI diagnostic scaffolding for self-regulated learning in higher education
+    期刊：Internet and Higher Education (JIF: 6.8)
+    作者：Jun Xu, Chengliang Wang, Yuying Luo 等(5人)
     日期：2026-11-25
-    关键词：Vocational education, Competence (human resources), Psychology, Generative grammar, Cognition
-    DOI：https://doi.org/10.1080/10494820.2026.2767865
+    关键词：generative AI, student self-regulation, higher education, student metacognition
+    DOI：https://doi.org/10.1016/j.iheduc.2026.101125
 
-[12] Challenge-based learning in higher education: A systematic scoping review of characteristics and outcomes of empirical CBL
-    期刊：Innovations In Education and Teaching International (JIF: 4.9)
-    作者：Timothy James Marshall, Kenan Dikilitaş, Serap Keleş
+[3] Beyond narrative vs. expository: Genre and topic effects on incidental vocabulary learning from reading
+    期刊：System (JIF: 5.6)
+    作者：Gaia Oikawa, Takumi Uchihara
     日期：2026-11-26
-    关键词：case-based learning, learning outcomes, medical education
-    DOI：https://doi.org/10.1080/14703297.2026.2769339
+    关键词：incidental vocabulary learning, second language reading, textual genres, topic familiarity, meaning recall
+    DOI：https://doi.org/10.1016/j.system.2026.104222
     🔓 开放获取
 
-[13] Promoting online learner engagement in blended synchronous learning through a three-stage group discussion protocol
-    期刊：Innovations In Education and Teaching International (JIF: 4.9)
-    作者：Qiyun Wang, Hantong Zhao
-    日期：2026-11-26
-    关键词：Blended learning, Online discussion, Mathematics education, Computer-mediated communication, Protocol (science)
-    DOI：https://doi.org/10.1080/14703297.2026.2769324
-
-[14] Transforming Diabetes Education: A Systematic Review of Innovative and Evolving Digital Technologies
-    期刊：Journal of Educational Computing Research (JIF: 4.9)
-    作者：Elahe Chaghari, Fakhroddin Noorbehbahani
-    日期：2026-11-26
-    关键词：Personalization, Experiential learning, Systematic review, Quality (philosophy), Computer science
-    DOI：https://doi.org/10.1177/07356331261498696
-
-[15] AI-generated and instructor feedback as multimodal feedback sources: a mixed-methods investigation of EFL postgraduate students’ motivation and AI-induced impostor phenomenon (AIIP)
-    期刊：Innovation In Language Learning and Teaching (JIF: 4.6)
-    作者：Mohammad Zohrabi, Maryam Sabouri
-    日期：2026-11-26
-    关键词：Psychology, Peer feedback, Thematic analysis, Perception, Reflexivity
-    DOI：https://doi.org/10.1080/17501229.2026.2769366
-
-[16] Re‐Evaluating the “Double‐Edged Sword” Effects of Pre‐Task Vocabulary Support on Affect in TBLT: A Multisite Preregistered Replication and Extension of Suzuki and Nakamura (2026)
-    期刊：Modern Language Journal (JIF: 4.0)
-    作者：Yuichi Suzuki, Sachiko Nakamura, Masato Terai 等(5人)
-    日期：2026-11-26
-    关键词：Vocabulary, Psychology, Task (project management), Affect (linguistics), Collocation (remote sensing)
-    DOI：https://doi.org/10.1111/modl.70106
-    🔓 开放获取
-
-[17] Rethinking Belief–Practice Relations in Mandarin Immersion Classrooms: A Case Study of Content–Language Integration
-    期刊：Teaching and Teacher Education (JIF: 3.9)
-    作者：Yidan Shao, Binyu Yang
-    日期：2026-11-26
-    关键词：Mandarin Chinese, Mathematics education, French immersion, Immersion (mathematics), Discipline
-    DOI：https://doi.org/10.1016/j.tate.2026.105931
-
-[18] Issue Information
-    期刊：European Journal of Education (JIF: 3.6)
-    日期：2026-11-26
-    DOI：https://doi.org/10.1111/ejed.70933
-
-[19] How AI Shapes Student Engagement in Mainstream Education: The Role of Emotional Intelligence, Motivation, Academic Buoyancy and Grit
-    期刊：European Journal of Education (JIF: 3.6)
-    作者：Bin Zhang, Wenjia Li
-    日期：2026-11-26
-    关键词：Grit, Psychology, Emotional intelligence, Social psychology, Closeness
-    DOI：https://doi.org/10.1111/ejed.70962
-    🔓 开放获取
-
-[20] None
-    期刊：European Journal of Education (JIF: 3.6)
-    日期：2026-11-26
-    DOI：https://doi.org/10.1111/ejed.v62.1
-
-[21] Generative AI acceptance and university students' digital entrepreneurial intention moderated by entrepreneurship education: an integrated TPB–TAM framework
-    期刊：Education and Training (JIF: 3.2)
-    作者：Ghaida Sharaf Almasoudi, Nada Saleh Badawi
+[4] Automated assessment of L2 German writing proficiency: A multidimensional linguistic complexity approach
+    期刊：Assessing Writing (JIF: 5.5)
+    作者：Peiyu Yang, Wenqian Huang, Guangyuan Yao
     日期：2026-11-27
-    关键词：Psychology, Theory of planned behavior, Technology acceptance model, Control (management), Entrepreneurship
-    DOI：https://doi.org/10.1108/et-12-2025-1118
+    关键词：German, Overfitting, Computer science, Artificial intelligence, Natural language processing
+    DOI：https://doi.org/10.1016/j.asw.2026.101153
 
-[22] Becoming a sustainable teacher in contemporary higher education
-    期刊：Studies In Higher Education (JIF: 3.2)
-    作者：Vasiliki Papageorgiou
+[5] Interactions between POE and NPEM in AR-supported STEM education: evidence from quantitative and behavioral pattern analysis
+    期刊：Education and Information Technologies (JIF: 5.4)
+    作者：Jia‐Hua Zhao, Xianyong Wu, Luo Xin-ru 等(5人)
+    日期：2026-11-27
+    关键词：Affordance, Experiential learning, Psychology, Metacognition, Cognition
+    DOI：https://doi.org/10.1007/s10639-026-14187-7
+
+[6] Childlike curiosity by generative AI: a child-simulation chatbot for training preservice teachers’ scaffolding skills to naive science questions
+    期刊：Education and Information Technologies (JIF: 5.4)
+    作者：Jiseong Baek, Jiwon Lee
+    日期：2026-11-27
+    关键词：Psychology, Chatbot, Scaffold, Curiosity, Exploratory research
+    DOI：https://doi.org/10.1007/s10639-026-14183-x
+
+[7] Beyond technology acceptance: design thinking and teachers’ pedagogical use of generative artificial intelligence
+    期刊：Education and Information Technologies (JIF: 5.4)
+    作者：Ngoc-Giang Nguyen, Tạ Thanh Trung, Viết Dương Nguyễn 等(5人)
+    日期：2026-11-27
+    关键词：Psychology, Expectancy theory, Variance (accounting), Structural equation modeling, Association (psychology)
+    DOI：https://doi.org/10.1007/s10639-026-14190-y
+
+[8] Emotional intelligence, digital technologies and sustainable value creation readiness within higher education: insights from a SEM–ANN analysis
+    期刊：Education and Information Technologies (JIF: 5.4)
+    作者：Carlos-Antonio Gamarra-Chavez, Virginia Fernández‐Pérez, Rosaura Fernández-Pascual
+    日期：2026-11-27
+    关键词：Knowledge management, Emotional intelligence, Value (mathematics), Structural equation modeling, Sustainable development
+    DOI：https://doi.org/10.1007/s10639-026-14180-0
+
+[9] Self-regulated learning, research intrinsic motivation, and GenAI career anxiety: a dual-theory investigation of AI-enabled innovation among business undergraduates
+    期刊：Interactive Learning Environments (JIF: 5.3)
+    作者：Peng Shao, Xiaojie Qiu, Shan Shi
+    日期：2026-11-27
+    关键词：Psychology, Structural equation modeling, Anxiety, Association (psychology), Autonomy
+    DOI：https://doi.org/10.1080/10494820.2026.2769925
+
+[10] The rise of dialogue as authentic assessment for professional recognition
+    期刊：Innovations In Education and Teaching International (JIF: 4.9)
+    作者：Christopher J. L. Little, Kirsteen Aubrey, Gladson Chikwa 等(5人)
     日期：2026-11-26
-    关键词：Higher education, Scholarship, Sustainability, Sociology, Pedagogy
-    DOI：https://doi.org/10.1080/03075079.2026.2766243
+    关键词：Dialogic, Transformative learning, Authentic assessment, Pedagogy, Professional development
+    DOI：https://doi.org/10.1080/14703297.2026.2768382
     🔓 开放获取
 
-[23] Mentoring as a mechanism of academic resocialisation for displaced scholars
-    期刊：Studies In Higher Education (JIF: 3.2)
-    作者：Oksana Torubara
+[11] Theorising simulation based Learning: A simulation-integrated Career Readiness Framework
+    期刊：Innovations In Education and Teaching International (JIF: 4.9)
+    作者：Andrew Wilson, Fujia Li, Melissa Schuessler 等(4人)
     日期：2026-11-26
-    关键词：Scholarship, Sociology, Agency (philosophy), Autoethnography, Pedagogy
-    DOI：https://doi.org/10.1080/03075079.2026.2769021
+    关键词：Workforce, Curriculum, Situated, Sociology, Pedagogy
+    DOI：https://doi.org/10.1080/14703297.2026.2769329
     🔓 开放获取
 
-[24] Thematic diversity of examples aids university students in recognizing instances of abstract concepts beyond the domains of the examples
-    期刊：Instructional Science (JIF: 2.1)
-    作者：Verónica Sofía D’Angelo, Máximo Trench
+[12] Digital Literacies as Ecological Accomplishment: Insights from Rural English Language Teachers in China
+    期刊：Asia-Pacific Education Researcher (JIF: 4.6)
+    作者：Hao Wang, Meng Huat Chau
+    日期：2026-11-27
+    关键词：Rurality, Digital literacy, Sociology, Pedagogy, Competence (human resources)
+    DOI：https://doi.org/10.1007/s40299-026-01146-6
+
+[13] Editorial Board
+    期刊：Thinking Skills and Creativity (JIF: 4.5)
+    日期：2026-11-27
+    DOI：https://doi.org/10.1016/j.tsc.2026.102437
+
+[14] Second Language Input Variability Compensates for Working Memory Differences: An Aptitude–Treatment Interaction in Learners Postconcussion
+    期刊：Language Learning (JIF: 4.2)
+    作者：Manuel F. Pulido, Kasandra Cessna
     日期：2026-11-26
-    关键词：Educational psychology, Variation (astronomy), Comprehension, Flexibility (engineering), Diversity (politics)
-    DOI：https://doi.org/10.1007/s11251-026-09830-2
+    关键词：working memory, concussion, aptitude-treatment interaction, individual differences, Alternative Learning System
+    DOI：https://doi.org/10.1111/lang.70071
+    🔓 开放获取
+
+[15] Is Claude Opus 4.5 More Effective at Adapting Texts to Lower or Higher Levels? A Lexical and Syntactic Comparison With Human Adaptation Across Levels
+    期刊：Language Teaching Research (JIF: 3.8)
+    作者：Yaqian Shi
+    日期：2026-11-27
+    关键词：Linguistics, Vocabulary, Adaptation (eye), Computer science, Natural language processing
+    DOI：https://doi.org/10.1177/13621688261504959
+
+[16] An Experimental Study on Imagery Strategy Instruction in Chinese Language Education
+    期刊：Language Teaching Research (JIF: 3.8)
+    作者：Xiaoxue Liu, Julie K. Mattiske, Gretchen H. Geng
+    日期：2026-11-26
+    关键词：Psychology, Intervention (counseling), Control (management), Character (mathematics), Chinese language
+    DOI：https://doi.org/10.1177/13621688261503764
+    🔓 开放获取
+
+[17] Climate Change Educator Identity as Meshwork of Becoming: A Multidimensional Framework for Transformative Teacher Development
+    期刊：Science Education (JIF: 3.4)
+    作者：Amal Ibourk, Sukanya Chakraborty, Patrick Sonde
+    日期：2026-11-27
+    关键词：Identity (music), Transformative learning, Sociology, Narrative, Politics
+    DOI：https://doi.org/10.1002/sce.70115
+    🔓 开放获取
+
+[18] Effect of Web 2.0 technologies on grade eight students’ fruit juice production and functionalisation of knowledge
+    期刊：Technology Pedagogy and Education (JIF: 2.5)
+    作者：Miloš S. Kozić, Dragica Trivić
+    日期：2026-11-27
+    关键词：Relevance (law), Production (economics), Fruit juice, Food science, Chemistry
+    DOI：https://doi.org/10.1080/1475939x.2026.2764894
+
+[19] The effect of dialogic online peer feedback on middle school students' performance and motivation
+    期刊：International Journal of Educational Research (JIF: 2.5)
+    作者：Kübra Kesik, Yasemin Karal
+    日期：2026-11-27
+    关键词：Dialogic, Peer feedback, Psychology, Dialogical self, Perception
+    DOI：https://doi.org/10.1016/j.ijer.2026.103167
+
+[20] Beyond satisfaction: Perceived contribution to learning as a mediator between supervisory relationships and students' self‐reported research competence
+    期刊：British Educational Research Journal (JIF: 2.1)
+    作者：Mei Cheng, Xinyi Liu, Yanjuan Hu
+    日期：2026-11-26
+    关键词：Psychology, Supervisor, Competence (human resources), Social psychology, Discipline
+    DOI：https://doi.org/10.1002/berj.70317
+    🔓 开放获取

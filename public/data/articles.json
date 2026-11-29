@@ -1,5 +1,317 @@
 [
   {
+    "id": "https://openalex.org/W7240247535",
+    "title": "Automated assessment of L2 German writing proficiency: A multidimensional linguistic complexity approach",
+    "authors": [
+      "Peiyu Yang",
+      "Wenqian Huang",
+      "Guangyuan Yao"
+    ],
+    "journal": "Assessing Writing",
+    "jif": 5.5,
+    "published_date": "2026-11-27",
+    "doi": "10.1016/j.asw.2026.101153",
+    "url": "https://doi.org/10.1016/j.asw.2026.101153",
+    "abstract": "",
+    "keywords": [
+      "German",
+      "Overfitting",
+      "Computer science",
+      "Artificial intelligence",
+      "Natural language processing"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:42:45.835678"
+  },
+  {
+    "id": "https://openalex.org/W7240219721",
+    "title": "Interactions between POE and NPEM in AR-supported STEM education: evidence from quantitative and behavioral pattern analysis",
+    "authors": [
+      "Jia‐Hua Zhao",
+      "Xianyong Wu",
+      "Luo Xin-ru",
+      "Qifan Yang",
+      "Gwo‐Jen Hwang"
+    ],
+    "journal": "Education and Information Technologies",
+    "jif": 5.4,
+    "published_date": "2026-11-27",
+    "doi": "10.1007/s10639-026-14187-7",
+    "url": "https://doi.org/10.1007/s10639-026-14187-7",
+    "abstract": "",
+    "keywords": [
+      "Affordance",
+      "Experiential learning",
+      "Psychology",
+      "Metacognition",
+      "Cognition"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:42:47.333491"
+  },
+  {
+    "id": "https://openalex.org/W7240227876",
+    "title": "Childlike curiosity by generative AI: a child-simulation chatbot for training preservice teachers’ scaffolding skills to naive science questions",
+    "authors": [
+      "Jiseong Baek",
+      "Jiwon Lee"
+    ],
+    "journal": "Education and Information Technologies",
+    "jif": 5.4,
+    "published_date": "2026-11-27",
+    "doi": "10.1007/s10639-026-14183-x",
+    "url": "https://doi.org/10.1007/s10639-026-14183-x",
+    "abstract": "",
+    "keywords": [
+      "Psychology",
+      "Chatbot",
+      "Scaffold",
+      "Curiosity",
+      "Exploratory research"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:42:47.333505"
+  },
+  {
+    "id": "https://openalex.org/W7240250464",
+    "title": "Beyond technology acceptance: design thinking and teachers’ pedagogical use of generative artificial intelligence",
+    "authors": [
+      "Ngoc-Giang Nguyen",
+      "Tạ Thanh Trung",
+      "Viết Dương Nguyễn",
+      "Hai Tuong Duy",
+      "Nguyễn Thanh Nga"
+    ],
+    "journal": "Education and Information Technologies",
+    "jif": 5.4,
+    "published_date": "2026-11-27",
+    "doi": "10.1007/s10639-026-14190-y",
+    "url": "https://doi.org/10.1007/s10639-026-14190-y",
+    "abstract": "",
+    "keywords": [
+      "Psychology",
+      "Expectancy theory",
+      "Variance (accounting)",
+      "Structural equation modeling",
+      "Association (psychology)"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:42:47.333510"
+  },
+  {
+    "id": "https://openalex.org/W7240267610",
+    "title": "Emotional intelligence, digital technologies and sustainable value creation readiness within higher education: insights from a SEM–ANN analysis",
+    "authors": [
+      "Carlos-Antonio Gamarra-Chavez",
+      "Virginia Fernández‐Pérez",
+      "Rosaura Fernández-Pascual"
+    ],
+    "journal": "Education and Information Technologies",
+    "jif": 5.4,
+    "published_date": "2026-11-27",
+    "doi": "10.1007/s10639-026-14180-0",
+    "url": "https://doi.org/10.1007/s10639-026-14180-0",
+    "abstract": "",
+    "keywords": [
+      "Knowledge management",
+      "Emotional intelligence",
+      "Value (mathematics)",
+      "Structural equation modeling",
+      "Sustainable development"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:42:47.333514"
+  },
+  {
+    "id": "https://openalex.org/W7240208710",
+    "title": "Self-regulated learning, research intrinsic motivation, and GenAI career anxiety: a dual-theory investigation of AI-enabled innovation among business undergraduates",
+    "authors": [
+      "Peng Shao",
+      "Xiaojie Qiu",
+      "Shan Shi"
+    ],
+    "journal": "Interactive Learning Environments",
+    "jif": 5.3,
+    "published_date": "2026-11-27",
+    "doi": "10.1080/10494820.2026.2769925",
+    "url": "https://doi.org/10.1080/10494820.2026.2769925",
+    "abstract": "Generative artificial intelligence (GenAI) is reshaping business education, yet the psychological mechanisms underlying students' AI-enabled innovation behavioral intention remain underexplored. Drawing on Self-Determination Theory and Cognitive Appraisal Theory, this study used partial least squares structural equation modeling (PLS-SEM) to examine how self-regulated learning (SL), research intrinsic motivation (RM), and GenAI career anxiety (GA) are associated with AI-enabled in novation abili",
+    "keywords": [
+      "Psychology",
+      "Structural equation modeling",
+      "Anxiety",
+      "Association (psychology)",
+      "Autonomy"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:42:48.084005"
+  },
+  {
+    "id": "https://openalex.org/W7240240904",
+    "title": "Digital Literacies as Ecological Accomplishment: Insights from Rural English Language Teachers in China",
+    "authors": [
+      "Hao Wang",
+      "Meng Huat Chau"
+    ],
+    "journal": "Asia-Pacific Education Researcher",
+    "jif": 4.6,
+    "published_date": "2026-11-27",
+    "doi": "10.1007/s40299-026-01146-6",
+    "url": "https://doi.org/10.1007/s40299-026-01146-6",
+    "abstract": "",
+    "keywords": [
+      "Rurality",
+      "Digital literacy",
+      "Sociology",
+      "Pedagogy",
+      "Competence (human resources)"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:42:54.381967"
+  },
+  {
+    "id": "https://openalex.org/W7240233467",
+    "title": "Editorial Board",
+    "authors": [],
+    "journal": "Thinking Skills and Creativity",
+    "jif": 4.5,
+    "published_date": "2026-11-27",
+    "doi": "10.1016/j.tsc.2026.102437",
+    "url": "https://doi.org/10.1016/j.tsc.2026.102437",
+    "abstract": "",
+    "keywords": [],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "paratext",
+    "fetched_at": "2026-11-29T02:42:56.452189"
+  },
+  {
+    "id": "https://openalex.org/W7240238454",
+    "title": "Is Claude Opus 4.5 More Effective at Adapting Texts to Lower or Higher Levels? A Lexical and Syntactic Comparison With Human Adaptation Across Levels",
+    "authors": [
+      "Yaqian Shi"
+    ],
+    "journal": "Language Teaching Research",
+    "jif": 3.8,
+    "published_date": "2026-11-27",
+    "doi": "10.1177/13621688261504959",
+    "url": "https://doi.org/10.1177/13621688261504959",
+    "abstract": "The emergence of large language models (LLMs) has opened up new possibilities for automatic text adaptation. Existing studies have focused primarily on evaluating how LLMs adapt texts to a single difficulty level. Less attention has been paid to whether they can adapt texts across multiple difficulty levels and how such texts compare with those adapted by humans. To address it, the study analyzes texts adapted by Claude Opus 4.5 (referred to as Claude 4.5) across four difficulty levels and compa",
+    "keywords": [
+      "Linguistics",
+      "Vocabulary",
+      "Adaptation (eye)",
+      "Computer science",
+      "Natural language processing"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:43:03.726473"
+  },
+  {
+    "id": "https://openalex.org/W7240247188",
+    "title": "Climate Change Educator Identity as Meshwork of Becoming: A Multidimensional Framework for Transformative Teacher Development",
+    "authors": [
+      "Amal Ibourk",
+      "Sukanya Chakraborty",
+      "Patrick Sonde"
+    ],
+    "journal": "Science Education",
+    "jif": 3.4,
+    "published_date": "2026-11-27",
+    "doi": "10.1002/sce.70115",
+    "url": "https://doi.org/10.1002/sce.70115",
+    "abstract": "Climate change education demands teachers who can weave together scientific understanding, justice commitments, emotional engagement, and political insight. Existing approaches address beliefs, content knowledge, or emotional regulation in isolation; each is necessary but insufficient, and none explains how these capacities develop into a unified professional identity. Drawing on sociocultural identity theory, narrative identity scholarship, climate education research, emotions in climate and en",
+    "keywords": [
+      "Identity (music)",
+      "Transformative learning",
+      "Sociology",
+      "Narrative",
+      "Politics"
+    ],
+    "open_access": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/sce.70115",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:43:07.924618"
+  },
+  {
+    "id": "https://openalex.org/W7240244269",
+    "title": "Effect of Web 2.0 technologies on grade eight students’ fruit juice production and functionalisation of knowledge",
+    "authors": [
+      "Miloš S. Kozić",
+      "Dragica Trivić"
+    ],
+    "journal": "Technology Pedagogy and Education",
+    "jif": 2.5,
+    "published_date": "2026-11-27",
+    "doi": "10.1080/1475939x.2026.2764894",
+    "url": "https://doi.org/10.1080/1475939x.2026.2764894",
+    "abstract": "The aim of this study was to examine the effects of using Padlet with teaching materials and activities designed around the industrial production of fruit juice on the integration and functionalisation of knowledge in chemistry and other subjects. A quasi-experimental study employing a one-group pre-test–post-test design was conducted in 2023 with 195 eighth-grade students aged 14. The results showed changes in students’ functionalisation of chemistry knowledge and in the integration of their kn",
+    "keywords": [
+      "Relevance (law)",
+      "Production (economics)",
+      "Fruit juice",
+      "Food science",
+      "Chemistry"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:43:17.587182"
+  },
+  {
+    "id": "https://openalex.org/W7240224408",
+    "title": "The effect of dialogic online peer feedback on middle school students' performance and motivation",
+    "authors": [
+      "Kübra Kesik",
+      "Yasemin Karal"
+    ],
+    "journal": "International Journal of Educational Research",
+    "jif": 2.5,
+    "published_date": "2026-11-27",
+    "doi": "10.1016/j.ijer.2026.103167",
+    "url": "https://doi.org/10.1016/j.ijer.2026.103167",
+    "abstract": "",
+    "keywords": [
+      "Dialogic",
+      "Peer feedback",
+      "Psychology",
+      "Dialogical self",
+      "Perception"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:43:18.286385"
+  },
+  {
     "id": "https://openalex.org/W7240057505",
     "title": "Generative AI acceptance and university students' digital entrepreneurial intention moderated by entrepreneurship education: an integrated TPB–TAM framework",
     "authors": [
@@ -24,6 +336,197 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-11-28T03:37:27.175606"
+  },
+  {
+    "id": "https://openalex.org/W7240226237",
+    "title": "Cautious or dependent? The relationship between DHH students' GenAI use behaviours and digital literacy development",
+    "authors": [
+      "Jianxin Shang",
+      "Wei Wang",
+      "Jingwen Wang",
+      "Xiaohui Chen"
+    ],
+    "journal": "British Journal of Educational Technology",
+    "jif": 8.1,
+    "published_date": "2026-11-26",
+    "doi": "10.1111/bjet.70103",
+    "url": "https://doi.org/10.1111/bjet.70103",
+    "abstract": "Generative artificial intelligence (GenAI) offers new opportunities for inclusive learning in special education. However, little is known about how deaf or hard of hearing (DHH) students engage with GenAI and how their engagement relates to digital literacy development. This study investigated the relationship between GenAI use behaviours and digital literacy gains among hearing‐impaired students following a four‐week blended learning intervention combining video‐based self‐directed learning and",
+    "keywords": [
+      "Metacognition",
+      "Digital literacy",
+      "Psychology",
+      "Literacy",
+      "Mathematics education"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:42:39.505845"
+  },
+  {
+    "id": "https://openalex.org/W7240074178",
+    "title": "Beyond narrative vs. expository: Genre and topic effects on incidental vocabulary learning from reading",
+    "authors": [
+      "Gaia Oikawa",
+      "Takumi Uchihara"
+    ],
+    "journal": "System",
+    "jif": 5.6,
+    "published_date": "2026-11-26",
+    "doi": "10.1016/j.system.2026.104222",
+    "url": "https://doi.org/10.1016/j.system.2026.104222",
+    "abstract": "This study examined differences in second language (L2) incidental vocabulary learning from reading across text conditions varying in genre and topic. Moving beyond the traditional narrative–expository distinction, we operationalized input variability in terms of genre differences and topical variation within a genre, while considering learner-related variables (text comprehension, topic familiarity, and prior vocabulary knowledge). Seventy-four Japanese university EFL learners read three texts ",
+    "keywords": [
+      "incidental vocabulary learning",
+      "second language reading",
+      "textual genres",
+      "topic familiarity",
+      "meaning recall"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1016/j.system.2026.104222",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:42:45.155324"
+  },
+  {
+    "id": "https://openalex.org/W7240216454",
+    "title": "The rise of dialogue as authentic assessment for professional recognition",
+    "authors": [
+      "Christopher J. L. Little",
+      "Kirsteen Aubrey",
+      "Gladson Chikwa",
+      "Valeria Ruiz Vargas",
+      "Orlagh McCabe"
+    ],
+    "journal": "Innovations In Education and Teaching International",
+    "jif": 4.9,
+    "published_date": "2026-11-26",
+    "doi": "10.1080/14703297.2026.2768382",
+    "url": "https://doi.org/10.1080/14703297.2026.2768382",
+    "abstract": "This study explores the experiences of colleagues who gained Advance HE Senior Fellowship (SFHEA) recognition at a UK university via a professional dialogue application route. Using service statistics and research data, the article examines the experiences of colleagues who gained SFHEA via professional dialogue. Findings reveal a significant shift in engagement from viewing a dialogic route as a time-efficient alternative to written applications, to being experienced as a more authentic and tra",
+    "keywords": [
+      "Dialogic",
+      "Transformative learning",
+      "Authentic assessment",
+      "Pedagogy",
+      "Professional development"
+    ],
+    "open_access": true,
+    "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/14703297.2026.2768382?needAccess=true",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:42:49.555899"
+  },
+  {
+    "id": "https://openalex.org/W7240227341",
+    "title": "Theorising simulation based Learning: A simulation-integrated Career Readiness Framework",
+    "authors": [
+      "Andrew Wilson",
+      "Fujia Li",
+      "Melissa Schuessler",
+      "Ashley McCoy"
+    ],
+    "journal": "Innovations In Education and Teaching International",
+    "jif": 4.9,
+    "published_date": "2026-11-26",
+    "doi": "10.1080/14703297.2026.2769329",
+    "url": "https://doi.org/10.1080/14703297.2026.2769329",
+    "abstract": "This paper introduces the Simulation‑Integrated Career Readiness (SICR) Framework, addressing gaps between higher education (HE) curricula and labour market demands. Integrating Situated Learning Theory (SLT), Boundary Crossing Theory (BCT), and the Graduate Capital Model (GCM), it explains how simulation‑based learning (SBL) supports authentic, adaptive, and multidimensional employability. SBL immerses students in realistic, problem‑oriented environments, enabling theory application, cross‑doma",
+    "keywords": [
+      "Workforce",
+      "Curriculum",
+      "Situated",
+      "Sociology",
+      "Pedagogy"
+    ],
+    "open_access": true,
+    "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/14703297.2026.2769329?needAccess=true",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:42:49.555936"
+  },
+  {
+    "id": "https://openalex.org/W7167249713",
+    "title": "Second Language Input Variability Compensates for Working Memory Differences: An Aptitude–Treatment Interaction in Learners Postconcussion",
+    "authors": [
+      "Manuel F. Pulido",
+      "Kasandra Cessna"
+    ],
+    "journal": "Language Learning",
+    "jif": 4.2,
+    "published_date": "2026-11-26",
+    "doi": "10.1111/lang.70071",
+    "url": "https://doi.org/10.1111/lang.70071",
+    "abstract": "Previous research on second language (L2) learning often assumes that optimized input benefits all learners equally. The aptitude–treatment interaction (ATI) framework suggests, however, that optimal conditions may depend on how input matches learners’ cognitive resources, such as working memory (WM). We investigated how temporary deficits in WM (caused by a recent concussion) may be compensated for through the engagement of alternative learning pathways. In a Spanish construction learning task ",
+    "keywords": [
+      "working memory",
+      "concussion",
+      "aptitude-treatment interaction",
+      "individual differences",
+      "Alternative Learning System"
+    ],
+    "open_access": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/lang.70071",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:42:59.206111"
+  },
+  {
+    "id": "https://openalex.org/W7240236777",
+    "title": "An Experimental Study on Imagery Strategy Instruction in Chinese Language Education",
+    "authors": [
+      "Xiaoxue Liu",
+      "Julie K. Mattiske",
+      "Gretchen H. Geng"
+    ],
+    "journal": "Language Teaching Research",
+    "jif": 3.8,
+    "published_date": "2026-11-26",
+    "doi": "10.1177/13621688261503764",
+    "url": "https://doi.org/10.1177/13621688261503764",
+    "abstract": "Based on the Zone of Proximal Development, this study developed an Imagery Strategy with the goal of improving language teaching and learning. A total of 67 Year 6 students learning Chinese as a foreign language participated in this experimental study on Imagery Strategy. The effectiveness of the Imagery Strategy was evaluated by comparing a treatment group, which received the Imagery Strategy instruction, with a control group, which used their own preferred strategies. Chinese character product",
+    "keywords": [
+      "Psychology",
+      "Intervention (counseling)",
+      "Control (management)",
+      "Character (mathematics)",
+      "Chinese language"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1177/13621688261503764",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:43:03.726522"
+  },
+  {
+    "id": "https://openalex.org/W7240258995",
+    "title": "Beyond satisfaction: Perceived contribution to learning as a mediator between supervisory relationships and students' self‐reported research competence",
+    "authors": [
+      "Mei Cheng",
+      "Xinyi Liu",
+      "Yanjuan Hu"
+    ],
+    "journal": "British Educational Research Journal",
+    "jif": 2.1,
+    "published_date": "2026-11-26",
+    "doi": "10.1002/berj.70317",
+    "url": "https://doi.org/10.1002/berj.70317",
+    "abstract": "The expansion of master's education, alongside digital‐native learners and AI‐supported academic training, has created new demands for supervisor–student relationships. Existing evidence on how such relationships shape student development remains inconclusive. This study moves beyond linear models to examine how two relational dimensions, supervisory affiliation (i.e. emotional closeness) and supervisory influence (i.e. supervisor direction/control), shape the self‐reported research competence o",
+    "keywords": [
+      "Psychology",
+      "Supervisor",
+      "Competence (human resources)",
+      "Social psychology",
+      "Discipline"
+    ],
+    "open_access": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/berj.70317",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:43:18.975708"
   },
   {
     "id": "https://openalex.org/W7240037807",
@@ -565,6 +1068,34 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-11-27T03:51:11.325584"
+  },
+  {
+    "id": "https://openalex.org/W7239419173",
+    "title": "Frictionless tools, regulated minds: Designing GenAI diagnostic scaffolding for self-regulated learning in higher education",
+    "authors": [
+      "Jun Xu",
+      "Chengliang Wang",
+      "Yuying Luo",
+      "杨海亮",
+      "Huina Wu"
+    ],
+    "journal": "Internet and Higher Education",
+    "jif": 6.8,
+    "published_date": "2026-11-25",
+    "doi": "10.1016/j.iheduc.2026.101125",
+    "url": "https://doi.org/10.1016/j.iheduc.2026.101125",
+    "abstract": "",
+    "keywords": [
+      "generative AI",
+      "student self-regulation",
+      "higher education",
+      "student metacognition"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-11-29T02:42:41.625389"
   },
   {
     "id": "https://openalex.org/W7240031246",
@@ -44660,136 +45191,5 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-09-01T23:38:05.993287"
-  },
-  {
-    "id": "https://openalex.org/W7204832877",
-    "title": "Understanding Speaking Demotivation in Iranian EFL Contexts: A Self-Determination Theory Analysis of Learner and Teacher Perspectives",
-    "authors": [
-      "Maedeh Davari",
-      "Arash Javadinejad"
-    ],
-    "journal": "Language Teaching Research",
-    "jif": 3.8,
-    "published_date": "2026-08-30",
-    "doi": "10.1177/13621688261472368",
-    "url": "https://doi.org/10.1177/13621688261472368",
-    "abstract": "This study investigates how speaking demotivation is experienced and interpreted by Iranian English as a Foreign Language learners and teachers through the lens of Self-Determination Theory (SDT), with particular attention to autonomy, competence, and relatedness. Thirty participants (15 learners and 15 teachers) from two private language institutes in Iran took part in semi-structured interviews. Data were analysed using theory-informed thematic analysis. The findings indicate that speaking dem",
-    "keywords": [
-      "Thematic analysis",
-      "Grounded theory",
-      "Process (computing)",
-      "Foreign language",
-      "English as a foreign language"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1177/13621688261472368",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-01T23:37:51.803585"
-  },
-  {
-    "id": "https://openalex.org/W7204771846",
-    "title": "Beyond parents and educators: Older siblings as influential figures in nonformal engineering contexts",
-    "authors": [
-      "Amber Simpson",
-      "Sawsan Werfelli",
-      "Kelli Paul"
-    ],
-    "journal": "Journal of Engineering Education",
-    "jif": 3.4,
-    "published_date": "2026-08-30",
-    "doi": "10.1002/jee.70083",
-    "url": "https://doi.org/10.1002/jee.70083",
-    "abstract": "Abstract Background Given the growing need for a well‐prepared engineering workforce, strategic investments must extend beyond formal education to include nonformal learning environments. While prior research highlights the role of parents, educators, and mentors in shaping young children's engineering development, siblings remain an understudied yet influential force. Purpose This study examined older siblings' roles when interacting with their younger siblings on engineering design tasks withi",
-    "keywords": [
-      "Naturalism",
-      "Engineering education",
-      "Leverage (statistics)",
-      "Sibling",
-      "Variety (cybernetics)"
-    ],
-    "open_access": true,
-    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jee.70083",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-01T23:37:57.423315"
-  },
-  {
-    "id": "https://openalex.org/W7204710535",
-    "title": "Conceptions of GenAI-assisted learning among university students with different levels of self-perceived AI literacy: a drawing-based content analysis and epistemic network analysis",
-    "authors": [
-      "Xia Luo",
-      "Wei Zhou",
-      "Chunjie Zhang",
-      "Rui Zhang"
-    ],
-    "journal": "Interactive Learning Environments",
-    "jif": 5.3,
-    "published_date": "2026-08-30",
-    "doi": "10.1080/10494820.2026.2721390",
-    "url": "https://doi.org/10.1080/10494820.2026.2721390",
-    "abstract": "As generative artificial intelligence (GenAI) becomes increasingly prevalent in higher education, understanding how students conceptualize its role in learning has become an important issue in AI education research. Existing studies have examined learning outcomes, usage intentions, and technology acceptance, but less is known about how students visually represent GenAI-supported learning and how these representations differ across levels of self-perceived AI literacy. This study combined drawin",
-    "keywords": [
-      "Exploratory analysis",
-      "Competence (human resources)",
-      "Content analysis",
-      "Literacy",
-      "Generative grammar"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-01T00:51:09.986514"
-  },
-  {
-    "id": "https://openalex.org/W7204693243",
-    "title": "The narcissism of small distinctions? Reflecting on ‘The significance of disciplinary differences’ by Tony Becher (1994)",
-    "authors": [
-      "David Mills"
-    ],
-    "journal": "Studies In Higher Education",
-    "jif": 3.2,
-    "published_date": "2026-08-30",
-    "doi": "10.1080/03075079.2026.2724218",
-    "url": "https://doi.org/10.1080/03075079.2026.2724218",
-    "abstract": "",
-    "keywords": [
-      "Narcissism",
-      "Discipline",
-      "Higher education",
-      "Graduate students",
-      "Qualitative research"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-01T00:51:37.959779"
-  },
-  {
-    "id": "https://openalex.org/W7204737198",
-    "title": "From individual to collective: Post‐return agency among internationally educated Mongolian graduates",
-    "authors": [
-      "Ariunaa Enkhtur"
-    ],
-    "journal": "British Educational Research Journal",
-    "jif": 2.1,
-    "published_date": "2026-08-30",
-    "doi": "10.1002/berj.70275",
-    "url": "https://doi.org/10.1002/berj.70275",
-    "abstract": "Abstract This study investigates how internationally educated Mongolian graduates pursue professional projects after returning to Mongolian higher education and how some of these projects develop from individual academic agency into collective action. It draws on semi‐structured interviews with 30 graduates trained in Japan, South Korea, China, Taiwan, Germany, Czech, Hungary, the United Kingdom and the United States, across engineering and technology, agriculture, natural sciences, health and m",
-    "keywords": [
-      "Agency (philosophy)",
-      "Professional development",
-      "Higher education",
-      "Professional association",
-      "Action (physics)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-01T00:51:44.137294"
   }
 ]
