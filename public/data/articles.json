@@ -1,5 +1,349 @@
 [
   {
+    "id": "https://openalex.org/W7242590231",
+    "title": "Designing an international online interprofessional student challenge for global health: a qualitative instructional design study",
+    "authors": [
+      "Marike C. de Ruiter",
+      "Siu L. Chan",
+      "Arturo E Grau",
+      "Yasna K. Palmeiro-Silva",
+      "Lynne Janette Hazell"
+    ],
+    "journal": "International Journal of Sustainability In Higher Education",
+    "jif": 3.4,
+    "published_date": "2026-12-07",
+    "doi": "10.1108/ijshe-04-2025-0253",
+    "url": "https://doi.org/10.1108/ijshe-04-2025-0253",
+    "abstract": "Purpose Climate change poses risks to population health. Health professionals are well-positioned to address these issues through a transdisciplinary approach. Higher education must provide the future health workforce with sustainability literacy and global health competence. This paper aims to outline an Instructional Design study of an international online interprofessional challenge for pre-registration students from health and social domains named U21 Student Challenge. Design/methodology/ap",
+    "keywords": [
+      "interprofessional education",
+      "global health education",
+      "challenge-based learning",
+      "sustainability literacy",
+      "climate change and health"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-07T02:56:17.158898"
+  },
+  {
+    "id": "https://openalex.org/W7242593439",
+    "title": "From pedagogical principles to organisational infrastructure: design learning from a sustainability-oriented challenge-based learning Erasmus+ Blended Intensive Programme in CHARM-EU alliance",
+    "authors": [
+      "Yuanfei Huang",
+      "Clémentine Colomer",
+      "Patricia Cucchi",
+      "Ádám Tóth",
+      "Roland Thaler"
+    ],
+    "journal": "International Journal of Sustainability In Higher Education",
+    "jif": 3.4,
+    "published_date": "2026-12-07",
+    "doi": "10.1108/ijshe-08-2025-1005",
+    "url": "https://doi.org/10.1108/ijshe-08-2025-1005",
+    "abstract": "Purpose Achieving the 17 Sustainable Development Goals (SDGs) outlined in the United Nations’ Agenda 2030 requires Higher Education Institutions (HEIs) to play a pivotal role in preparing future generations to address sustainability challenges. In this context, the HEIs increasingly use sustainability-oriented challenge-based learning (CBL) to operationalise education for sustainable development (ESD), yet little empirical work describes how such pedagogical principles are translated into workab",
+    "keywords": [
+      "challenge-based learning",
+      "sustainability education",
+      "organisational infrastructure",
+      "design learning",
+      "inter-institutional collaboration"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-07T02:56:17.159030"
+  },
+  {
+    "id": "https://openalex.org/W7243506531",
+    "title": "Less convenience, more agency: A randomised trial of productive friction in GenAI-assisted writing",
+    "authors": [
+      "Xiao Fei",
+      "Yi Xia",
+      "Peiyu Yang",
+      "Wenqian Huang",
+      "Lily Tan"
+    ],
+    "journal": "System",
+    "jif": 5.6,
+    "published_date": "2026-12-05",
+    "doi": "10.1016/j.system.2026.104228",
+    "url": "https://doi.org/10.1016/j.system.2026.104228",
+    "abstract": "",
+    "keywords": [
+      "Argumentative",
+      "Agency (philosophy)",
+      "Psychology",
+      "Intervention (counseling)",
+      "Generative grammar"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-07T02:55:49.420548"
+  },
+  {
+    "id": "https://openalex.org/W7243198372",
+    "title": "Peer Tutoring in Preschool Problem-Solving: Process Insights",
+    "authors": [
+      "Zuzana Petrová",
+      "Marek Urban",
+      "Kamila Urban"
+    ],
+    "journal": "Learning and Instruction",
+    "jif": 4.9,
+    "published_date": "2026-12-05",
+    "doi": "10.1016/j.learninstruc.2026.102519",
+    "url": "https://doi.org/10.1016/j.learninstruc.2026.102519",
+    "abstract": "",
+    "keywords": [
+      "Process (computing)",
+      "Psychology",
+      "Peer tutor",
+      "Mathematics education",
+      "Computer science"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-07T02:55:57.302062"
+  },
+  {
+    "id": "https://openalex.org/W7243370402",
+    "title": "Academic Reading, Cultural and Linguistic Diversity, and Equity in Teacher Education: A Speculative Pedagogies of Qualitative Inquiry Project",
+    "authors": [
+      "Zheng Zhang",
+      "Sandra Poczobut",
+      "Liz Akiwenzie",
+      "Emma Cooper",
+      "Guofang Li"
+    ],
+    "journal": "Teaching and Teacher Education",
+    "jif": 3.9,
+    "published_date": "2026-12-05",
+    "doi": "10.1016/j.tate.2026.105950",
+    "url": "https://doi.org/10.1016/j.tate.2026.105950",
+    "abstract": "",
+    "keywords": [
+      "Pedagogy",
+      "Sociology",
+      "Equity (law)",
+      "Transformative learning",
+      "Literacy"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-07T02:56:08.482842"
+  },
+  {
+    "id": "https://openalex.org/W7243776943",
+    "title": "What Shapes Teachers’ Development of Digital Skills? Teacher-Level and School-Level Correlates of Professional Development Patterns: A Multilevel Latent Class Analysis",
+    "authors": [
+      "Дворецкая Ирина Владимировна",
+      "Татьяна Анатольевна Мерцалова"
+    ],
+    "journal": "Teaching and Teacher Education",
+    "jif": 3.9,
+    "published_date": "2026-12-05",
+    "doi": "10.1016/j.tate.2026.105949",
+    "url": "https://doi.org/10.1016/j.tate.2026.105949",
+    "abstract": "",
+    "keywords": [
+      "Latent class model",
+      "Class (philosophy)",
+      "Professional development",
+      "Mathematics education",
+      "Psychology"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-07T02:56:08.482857"
+  },
+  {
+    "id": "https://openalex.org/W7244601613",
+    "title": "The Symbiosis and Struggle: Artificial Intelligence and University Teachers’ Knowledge Hiding Behavior in Pervasive Human-Machine Environments",
+    "authors": [
+      "Daiqiao Lan",
+      "Shu Zhang"
+    ],
+    "journal": "Teaching and Teacher Education",
+    "jif": 3.9,
+    "published_date": "2026-12-05",
+    "doi": "10.1016/j.tate.2026.105937",
+    "url": "https://doi.org/10.1016/j.tate.2026.105937",
+    "abstract": "",
+    "keywords": [
+      "Relative deprivation",
+      "Situational ethics",
+      "Psychology",
+      "Structural equation modeling",
+      "Social psychology"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-07T02:56:08.482862"
+  },
+  {
+    "id": "https://openalex.org/W7242936693",
+    "title": "Book review",
+    "authors": [
+      "Yunyun Chen",
+      "Lianrui Yang"
+    ],
+    "journal": "Journal of English For Academic Purposes",
+    "jif": 3.4,
+    "published_date": "2026-12-05",
+    "doi": "10.1016/j.jeap.2026.101818",
+    "url": "https://doi.org/10.1016/j.jeap.2026.101818",
+    "abstract": "",
+    "keywords": [],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "book-review",
+    "fetched_at": "2026-12-07T02:56:13.972596"
+  },
+  {
+    "id": "https://openalex.org/W7243762949",
+    "title": "Do PhD graduates get what they want? Employment pathways, job-relatedness, and early-career job-value fit",
+    "authors": [
+      "Lechen Li"
+    ],
+    "journal": "Studies In Higher Education",
+    "jif": 3.2,
+    "published_date": "2026-12-05",
+    "doi": "10.1080/03075079.2026.2774195",
+    "url": "https://doi.org/10.1080/03075079.2026.2774195",
+    "abstract": "As PhD graduates’ careers diversify across academic and nonacademic pathways, employment pathway alone provides an incomplete measure of their career outcomes. This study examines the alignment between the job attributes PhD graduates consider important and their satisfaction with those same attributes – job-valuefit. Using the 2023 Survey of Doctorate Recipients, I analyze 13397 employed early-career science, engineering, and health (SEH) PhD graduates and examine how employment pathways and jo",
+    "keywords": [
+      "Career Pathways",
+      "Higher education",
+      "Job satisfaction",
+      "Psychology",
+      "Medical education"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-07T02:56:21.064183"
+  },
+  {
+    "id": "https://openalex.org/W7244647455",
+    "title": "Revisiting Two‐Decade Innovation of Personalised Mobile‐Assisted Language Learning in the Era of Artificial Intelligence: A Comparative Survey",
+    "authors": [
+      "Rui Fang Li"
+    ],
+    "journal": "Journal of Computer Assisted Learning",
+    "jif": 4.6,
+    "published_date": "2026-12-04",
+    "doi": "10.1002/jcal.70397",
+    "url": "https://doi.org/10.1002/jcal.70397",
+    "abstract": "Background Despite the significant attention given to personalised mobile‐assisted language learning (PMALL), current knowledge of its research trends over the past two decades remains limited, which calls for a systematic review of its evolution over this period. Objectives In response to the swift development in artificial intelligence (AI)‐driven personalised language learning technologies, this study provides a novel, two‐decade comparative review of PMALL that distinguishes itself from prio",
+    "keywords": [
+      "Computer science",
+      "Language acquisition",
+      "Foreign language",
+      "Citation",
+      "Language learning strategies"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-07T02:56:01.384286"
+  },
+  {
+    "id": "https://openalex.org/W7242966010",
+    "title": "Mapping General‐Purpose Generative Artificial Intelligence (GenAI) Chatbots in Language Education: A Systematic Domain‐Based Comparison",
+    "authors": [
+      "Y Wang",
+      "Simon Walsh",
+      "Edward Palmer"
+    ],
+    "journal": "Modern Language Journal",
+    "jif": 4.0,
+    "published_date": "2026-12-04",
+    "doi": "10.1111/modl.70104",
+    "url": "https://doi.org/10.1111/modl.70104",
+    "abstract": "While claims suggest generative artificial intelligence (GenAI) can change language education, its capabilities and limitations across different learning tasks remain poorly defined. It is consequently difficult for learners and teachers to assess the usefulness and trustworthiness of GenAI chatbots, hindering systematic understanding of their pedagogical readiness. This study develops and applies a pedagogy‐oriented framework to map the pedagogical readiness of general‐purpose GenAI chatbots fo",
+    "keywords": [
+      "Chatbot",
+      "Computer science",
+      "German",
+      "Natural language processing",
+      "Language acquisition"
+    ],
+    "open_access": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/modl.70104",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-07T02:56:07.577658"
+  },
+  {
+    "id": "https://openalex.org/W7243086704",
+    "title": "How preschool teachers negotiate their teacher identities in the context of accountability: A case study in mainland China",
+    "authors": [
+      "Ting Liu",
+      "Jocelyn L. N. Wong"
+    ],
+    "journal": "British Educational Research Journal",
+    "jif": 2.1,
+    "published_date": "2026-12-04",
+    "doi": "10.1002/berj.70323",
+    "url": "https://doi.org/10.1002/berj.70323",
+    "abstract": "Accountability practices have become a central focus in global early childhood education (ECE) reforms. However, there has been limited discussion of preschool teachers' identity negotiation within these reform contexts, especially through the lens of teacher agency. Teacher identity is central to teacher development and mediates how teachers interpret and respond to educational reforms. Drawing on Archer's social realist perspective of agency and identity, this qualitative case study investigat",
+    "keywords": [
+      "Accountability",
+      "Identity (music)",
+      "Pedagogy",
+      "Sociology",
+      "Context (archaeology)"
+    ],
+    "open_access": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/berj.70323",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-07T02:56:27.226647"
+  },
+  {
+    "id": "https://openalex.org/W7244798738",
+    "title": "Navigating expectations, stereotypes and support: Contrasting recollections of school among care‐experienced academics",
+    "authors": [
+      "Simon Benham‐Clarke",
+      "Neil Harrison"
+    ],
+    "journal": "British Educational Research Journal",
+    "jif": 2.1,
+    "published_date": "2026-12-04",
+    "doi": "10.1002/berj.70286",
+    "url": "https://doi.org/10.1002/berj.70286",
+    "abstract": "In this article, we explore the significant role played by school in the lives of children who are ‘in care’, usually due to neglect, maltreatment or bereavement in their birth family. Previous work in this area has generally examined this question through the contemporaneous perspectives of young people or the professionals working with them. Instead, we focus on the recollections of lecturers, researchers and other academics who themselves experienced care in childhood. This unique perspective",
+    "keywords": [
+      "Perspective (graphical)",
+      "Pedagogy",
+      "Sociology",
+      "Focus group",
+      "Psychology"
+    ],
+    "open_access": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/berj.70286",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-07T02:56:27.226709"
+  },
+  {
     "id": "https://openalex.org/W7242625752",
     "title": "Editorial Board",
     "authors": [],
@@ -1890,6 +2234,33 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-12-02T17:04:58.075604"
+  },
+  {
+    "id": "https://openalex.org/W7244476474",
+    "title": "Multimodal Practices in Higher Education: Analyzing and Teaching Diverse Genres",
+    "authors": [
+      "Kaixuan Li",
+      "Yawen Han",
+      "Juan Dong"
+    ],
+    "journal": "System",
+    "jif": 5.6,
+    "published_date": "2026-12-01",
+    "doi": "10.1016/j.system.2026.104236",
+    "url": "https://doi.org/10.1016/j.system.2026.104236",
+    "abstract": "",
+    "keywords": [
+      "Computer science",
+      "Linguistics",
+      "Higher education",
+      "Mathematics education",
+      "Sociology"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "book-review",
+    "fetched_at": "2026-12-07T02:55:49.420577"
   },
   {
     "id": "https://openalex.org/W7242609041",
@@ -46512,458 +46883,5 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-09-09T23:37:07.465977"
-  },
-  {
-    "id": "https://openalex.org/W7211962145",
-    "title": "Peer feedback leads, GenAI complements: tracing revision patterns in undergraduate projects",
-    "authors": [
-      "Maya Usher",
-      "Montathar Faraon"
-    ],
-    "journal": "Interactive Learning Environments",
-    "jif": 5.3,
-    "published_date": "2026-09-07",
-    "doi": "10.1080/10494820.2026.2713629",
-    "url": "https://doi.org/10.1080/10494820.2026.2713629",
-    "abstract": "Generative artificial intelligence (GenAI) is increasingly used to provide formative feedback in higher education, yet less is known about how students translate AI-generated suggestions into enacted revisions, particularly compared with peer feedback. This mixed-methods study examined how 184 undergraduate students working in small groups revised course projects after receiving formative feedback from peers and ChatGPT, and whether revision behavior varied according to initial project quality. ",
-    "keywords": [
-      "Formative assessment",
-      "Peer feedback",
-      "Tracing",
-      "Summative assessment",
-      "Quality (philosophy)"
-    ],
-    "open_access": true,
-    "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/10494820.2026.2713629?needAccess=true",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-09T23:36:42.631554"
-  },
-  {
-    "id": "https://openalex.org/W7211962385",
-    "title": "A Scientometric Analysis of Research on Artificial Intelligence for Social–Emotional Learning From 2004 to 2025",
-    "authors": [
-      "Zihan Wang",
-      "Haoran Cui",
-      "Kejun Zhang",
-      "Yihe Ji",
-      "Xinghua Wang"
-    ],
-    "journal": "Educational Researcher",
-    "jif": 4.9,
-    "published_date": "2026-09-07",
-    "doi": "10.3102/0013189x261483650",
-    "url": "https://doi.org/10.3102/0013189x261483650",
-    "abstract": "This study conducts a comprehensive analysis of research on artificial intelligence (AI) for social–emotional learning (SEL) from 2004 to 2025. Using Bibliometrix and VOSviewer, it examined 465 publications from the Web of Science database to track development trends, research hotspots, and research foci. Findings reveal a notable rise in publications, underscoring increasing scholarly attention to integrating AI in SEL. Key domains identified include machine learning–based emotion recognition, ",
-    "keywords": [
-      "Key (lock)",
-      "Applications of artificial intelligence",
-      "Educational research",
-      "Web intelligence",
-      "Track (disk drive)"
-    ],
-    "open_access": true,
-    "oa_url": "https://journals.sagepub.com/doi/pdf/10.3102/0013189X261483650?download=true",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-09T23:36:45.136397"
-  },
-  {
-    "id": "https://openalex.org/W7211973447",
-    "title": "Keepin’ It Legit: On Abolitionist Studies “in a Nice Field Like Education”",
-    "authors": [
-      "Brian Cabral"
-    ],
-    "journal": "Educational Researcher",
-    "jif": 4.9,
-    "published_date": "2026-09-07",
-    "doi": "10.3102/0013189x261482106",
-    "url": "https://doi.org/10.3102/0013189x261482106",
-    "abstract": "This essay provides a concise historical overview of U.S.-based abolition within a longue durée of struggle, paired with its conceptual and theoretical refashioning in subsequent centuries. I then interrogate the nearly nascent, yet robust, abolition theorizing and the attempted linguistic cementing of it within education research. Ultimately, I make a heretical case for continued fomenting of abolitionist studies in education, keepin’ it legit, and doing so through an echo of intellectual deman",
-    "keywords": [
-      "Field (mathematics)",
-      "Politics",
-      "Nice",
-      "Conceptual history",
-      "Echo (communications protocol)"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.3102/0013189x261482106",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-09T23:36:45.136421"
-  },
-  {
-    "id": "https://openalex.org/W7211929656",
-    "title": "Modelling the Impact of Artificial Intelligence Generated Content ( AIGC ) on Critical Thinking and Emotional Learning: The Moderating Role of Intrinsic Motivation in Higher Education",
-    "authors": [
-      "Muhammad Younas",
-      "Timothy Teo",
-      "Aras Bozkurt",
-      "Meng Xiong"
-    ],
-    "journal": "European Journal of Education",
-    "jif": 3.6,
-    "published_date": "2026-09-07",
-    "doi": "10.1111/ejed.70867",
-    "url": "https://doi.org/10.1111/ejed.70867",
-    "abstract": "ABSTRACT This study investigated the impact of Artificial Intelligence‐Generated Content (AIGC) tools, such as ChatGPT, on higher education students' intrinsic motivation, emotional learning, development of critical thinking and transformation of emotional learning. By designing a conceptual framework grounded in Self‐Determination Theory, the study explored how the use of AIGC tools shapes learning outcomes through both direct and moderating effects of intrinsic motivation. A survey was adminis",
-    "keywords": [
-      "Moderation",
-      "Intrinsic motivation",
-      "Structural equation modeling",
-      "Higher education",
-      "Self-determination theory"
-    ],
-    "open_access": true,
-    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ejed.70867",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-09T23:36:59.196665"
-  },
-  {
-    "id": "https://openalex.org/W7211977199",
-    "title": "Transfer composition: An exploration of transfer student access in engineering",
-    "authors": [
-      "Dustin Grote",
-      "David B. Knight"
-    ],
-    "journal": "Journal of Engineering Education",
-    "jif": 3.4,
-    "published_date": "2026-09-07",
-    "doi": "10.1002/jee.70080",
-    "url": "https://doi.org/10.1002/jee.70080",
-    "abstract": "Abstract Background Bolstering transfer pathways within engineering has the potential to expand and diversify the engineering workforce. This manuscript investigates the extent of stable accessibility of transfer enrollments in undergraduate engineering, a preliminary step for institutions seeking to be receptive of transfer students. Purpose We examine the landscape of access for transfer students in engineering at 4‐year institutions by analyzing enrollment rates of engineering transfer studen",
-    "keywords": [
-      "Transfer (computing)",
-      "Composition (language)",
-      "Engineering education",
-      "Technology transfer",
-      "Variety (cybernetics)"
-    ],
-    "open_access": true,
-    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jee.70080",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-09T23:37:01.732119"
-  },
-  {
-    "id": "https://openalex.org/W7211889828",
-    "title": "Editorial Board",
-    "authors": [],
-    "journal": "Internet and Higher Education",
-    "jif": 6.8,
-    "published_date": "2026-09-07",
-    "doi": "10.1016/s1096-7516(26)00037-0",
-    "url": "https://doi.org/10.1016/s1096-7516(26)00037-0",
-    "abstract": "",
-    "keywords": [],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "paratext",
-    "fetched_at": "2026-09-08T23:43:36.241444"
-  },
-  {
-    "id": "https://openalex.org/W7211865739",
-    "title": "Editorial Board",
-    "authors": [],
-    "journal": "System",
-    "jif": 5.6,
-    "published_date": "2026-09-07",
-    "doi": "10.1016/s0346-251x(26)00183-1",
-    "url": "https://doi.org/10.1016/s0346-251x(26)00183-1",
-    "abstract": "",
-    "keywords": [],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "paratext",
-    "fetched_at": "2026-09-08T23:43:39.901099"
-  },
-  {
-    "id": "https://openalex.org/W4213218244",
-    "title": "IEEE Transactions on Learning Technologies",
-    "authors": [],
-    "journal": "IEEE Transactions on Learning Technologies",
-    "jif": 4.9,
-    "published_date": "2026-09-07",
-    "doi": "10.1109/tlt.4620076",
-    "url": "https://doi.org/10.1109/tlt.4620076",
-    "abstract": "",
-    "keywords": [
-      "Computer science",
-      "Multimedia",
-      "Artificial intelligence",
-      "Human–computer interaction"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 132,
-    "type": "paratext",
-    "fetched_at": "2026-09-08T23:43:48.129033"
-  },
-  {
-    "id": "https://openalex.org/W7211916014",
-    "title": "Metacomprehension accuracy with multiple texts: a comprehensive approach",
-    "authors": [
-      "Huib K. Tabbers",
-      "Carolin Hahnel",
-      "Marloes L. Nederhand",
-      "Daniel Schiffner",
-      "Cornelia Schoor"
-    ],
-    "journal": "Metacognition and Learning",
-    "jif": 4.8,
-    "published_date": "2026-09-07",
-    "doi": "10.1007/s11409-026-09494-w",
-    "url": "https://doi.org/10.1007/s11409-026-09494-w",
-    "abstract": "Abstract This study investigated metacomprehension accuracy for university students reading multiple texts about the same topic, using a Dutch translation of a German multiple document comprehension instrument. Based on research with single texts, we expected students’ performance estimates to have relatively low accuracy, as well as being associated with several student-related and task-related variables. Moreover, we expected metacomprehension accuracy to be related to students’ ability and co",
-    "keywords": [
-      "Reading comprehension",
-      "Metacognition",
-      "Task (project management)",
-      "Comprehension",
-      "Cohesion (chemistry)"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1007/s11409-026-09494-w",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-08T23:43:48.992694"
-  },
-  {
-    "id": "https://openalex.org/W7211886095",
-    "title": "Does foreign language peace of mind shape AI-mediated informal digital learning of English (AI-IDLE) and L2 willingness to communicate? The moderating role of multilingualism",
-    "authors": [
-      "Kun Yin",
-      "Guangxiang Liu"
-    ],
-    "journal": "Innovation In Language Learning and Teaching",
-    "jif": 4.6,
-    "published_date": "2026-09-07",
-    "doi": "10.1080/17501229.2026.2729894",
-    "url": "https://doi.org/10.1080/17501229.2026.2729894",
-    "abstract": "",
-    "keywords": [
-      "Multilingualism",
-      "Willingness to communicate",
-      "Foreign language",
-      "English as a foreign language",
-      "Translanguaging"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-08T23:43:50.566435"
-  },
-  {
-    "id": "https://openalex.org/W7211876031",
-    "title": "Bridging the Gap: Investigating Students' Self‐Reported AI ‐Literacy and Perceived Employability Competencies for an AI ‐Enabled Workforce",
-    "authors": [
-      "Areej ElSayary",
-      "Karim Ragab"
-    ],
-    "journal": "Journal of Computer Assisted Learning",
-    "jif": 4.6,
-    "published_date": "2026-09-07",
-    "doi": "10.1002/jcal.70327",
-    "url": "https://doi.org/10.1002/jcal.70327",
-    "abstract": "ABSTRACT Background The integration of artificial intelligence (AI) into the global economy requires higher education institutions to equip graduates with AI literacy. However, there is limited empirical research on the relationship between AI literacy and employability, particularly within the rapidly transforming context of the Middle East and Gulf regions. Objectives This study aimed to: (1) assess the self‐reported AI literacy and perceived employability competencies of university students i",
-    "keywords": [
-      "Employability",
-      "Bridging (networking)",
-      "Workforce",
-      "Literacy",
-      "Context (archaeology)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-08T23:43:51.513695"
-  },
-  {
-    "id": "https://openalex.org/W7211917509",
-    "title": "Utilising Gamification With Badges and Leaderboards in a Secondary EFL Course: Effects on Student Interest, Self‐Efficacy, Performance and Gender Differences",
-    "authors": [
-      "Chunqi Li",
-      "Yuchun Zhong",
-      "Luke K. Fryer",
-      "Alex Shum"
-    ],
-    "journal": "Journal of Computer Assisted Learning",
-    "jif": 4.6,
-    "published_date": "2026-09-07",
-    "doi": "10.1002/jcal.70320",
-    "url": "https://doi.org/10.1002/jcal.70320",
-    "abstract": "ABSTRACT Background Properly designed badges and leaderboards may support English learning by fostering interest and self‐efficacy. Badges are visual symbols acknowledging individual achievements. Leaderboards display one's performance relative to others. Prior research has suggested that gender may influence students' perceptions of badges and leaderboards and their subsequent learning outcomes, although the findings are not universally consistent. Despite growing attention to potential gender ",
-    "keywords": [
-      "Perception",
-      "Affect (linguistics)",
-      "Test (biology)",
-      "Sample (material)",
-      "Intervention (counseling)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-08T23:43:51.513789"
-  },
-  {
-    "id": "https://openalex.org/W7211874530",
-    "title": "Dimensions of Lexical Mastery and Their Relationships with Listening and Reading Proficiency Among Beginner‐to‐Low‐Intermediate Learners of French",
-    "authors": [
-      "Amber Dudley",
-      "Emma Marsden"
-    ],
-    "journal": "Language Learning",
-    "jif": 4.2,
-    "published_date": "2026-09-07",
-    "doi": "10.1111/lang.70056",
-    "url": "https://doi.org/10.1111/lang.70056",
-    "abstract": "Abstract The extent to which lexical mastery consists of interrelated types of lexical knowledge has been widely discussed. Yet, few studies have explored whether the lexical dimensions of knowledge and processing are relatively independent or investigated how these two dimensions contribute to listening and reading among beginner‐to‐low‐intermediate learners of languages other than English. Acknowledging these gaps, our study examines the extent to which lexical knowledge and processing are rel",
-    "keywords": [
-      "Active listening",
-      "Reading (process)",
-      "Vocabulary",
-      "Lexical decision task",
-      "Lexical item"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1111/lang.70056",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-08T23:43:55.417957"
-  },
-  {
-    "id": "https://openalex.org/W7211883013",
-    "title": "World language teacher leadership: To what end? Perspectives of teacher educators",
-    "authors": [
-      "William S. Davis",
-      "Brianna Janssen Sánchez"
-    ],
-    "journal": "Teaching and Teacher Education",
-    "jif": 3.9,
-    "published_date": "2026-09-07",
-    "doi": "10.1016/j.tate.2026.105823",
-    "url": "https://doi.org/10.1016/j.tate.2026.105823",
-    "abstract": "",
-    "keywords": [
-      "Language teacher",
-      "Teacher education",
-      "Language education",
-      "Language assessment",
-      "Teaching method"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-08T23:43:58.360529"
-  },
-  {
-    "id": "https://openalex.org/W7211915669",
-    "title": "A Sociocultural Perspective for Tracing the Development of Formative Assessment Teacher Cognition: Making a Case for Transformative L2 Teacher Education",
-    "authors": [
-      "Dilara Somuncu",
-      "Nuray Alagözlü"
-    ],
-    "journal": "Language Teaching Research",
-    "jif": 3.8,
-    "published_date": "2026-09-07",
-    "doi": "10.1177/13621688261480291",
-    "url": "https://doi.org/10.1177/13621688261480291",
-    "abstract": "Grounded in sociocultural theory, this study examines how the formative assessment teacher cognition (FATC) of a pre-service English as a foreign language teacher developed within a teacher education context. Adopting a longitudinal single-case design, the study traces the trajectory of one focal participant, Ela, across a 10-month teaching practicum. Multiple qualitative data sources were triangulated, including interviews, reflective journals, lesson plans, classroom observations, and pre- and",
-    "keywords": [
-      "Formative assessment",
-      "Transformative learning",
-      "Coursework",
-      "Teacher education",
-      "Dialogic"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-08T23:43:59.814513"
-  },
-  {
-    "id": "https://openalex.org/W7211868449",
-    "title": "Citizenship Education‐Based Political Thinking Skills: Thinking About the Refugee Issue",
-    "authors": [
-      "Selda Şan"
-    ],
-    "journal": "European Journal of Education",
-    "jif": 3.6,
-    "published_date": "2026-09-07",
-    "doi": "10.1111/ejed.70864",
-    "url": "https://doi.org/10.1111/ejed.70864",
-    "abstract": "ABSTRACT This study employs action research, a qualitative research design, to enhance political thinking skills (PTS) of social studies teacher candidates studying at Ege University in Türkiye. In this context, a needs analysis was conducted, leading to the redesign of the political literacy course. Data were collected through 2N form, interviews, observations, and student reflective diaries and were analyzed in a cyclical manner. It has been concluded that a significant development has occurre",
-    "keywords": [
-      "Refugee",
-      "Citizenship",
-      "Politics",
-      "Action (physics)",
-      "Democracy"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1111/ejed.70864",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-08T23:44:03.076356"
-  },
-  {
-    "id": "https://openalex.org/W7211901159",
-    "title": "From textile waste to transformative learning: how infrastructural conditions shape sustainability pedagogy in fashion design education",
-    "authors": [
-      "Anika Kozlowski",
-      "Lauren Street"
-    ],
-    "journal": "International Journal of Sustainability In Higher Education",
-    "jif": 3.4,
-    "published_date": "2026-09-07",
-    "doi": "10.1108/ijshe-12-2025-1663",
-    "url": "https://doi.org/10.1108/ijshe-12-2025-1663",
-    "abstract": "Purpose Sustainable fashion education increasingly incorporates sustainability concepts, yet how textile waste (TW) management initiatives and textile recycling (TR) programs are implemented in undergraduate fashion design education remains understudied. This study aims to examine the range of TW/TR initiatives used across fashion programs and explores the factors shaping their pedagogical value and viability. Design/methodology/approach A mixed methods design combined faculty surveys and semist",
-    "keywords": [
-      "Grassroots",
-      "Sustainability",
-      "Transformative learning",
-      "Action research",
-      "Participatory action research"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-08T23:44:07.312118"
-  },
-  {
-    "id": "https://openalex.org/W7211876277",
-    "title": "Implicit Philosophies of Science: Academics’ Divergent Views of Subjectivity in Scientific Practice",
-    "authors": [
-      "Susan Ramlo"
-    ],
-    "journal": "Science & Education",
-    "jif": 2.5,
-    "published_date": "2026-09-07",
-    "doi": "10.1007/s11191-026-00780-2",
-    "url": "https://doi.org/10.1007/s11191-026-00780-2",
-    "abstract": "Abstract Assumptions about the role of subjectivity in science shape how knowledge is constructed, validated, and communicated, yet these assumptions are often implicit, particularly within the natural sciences, which are frequently characterized as objective. This study examines how academics conceptualize the role of subjectivity in the natural sciences and whether shared understandings exist. Using Q methodology, participants sorted a set of statements derived in part from Evelyn Fox Keller’s",
-    "keywords": [
-      "Subjectivity",
-      "Objectivity (philosophy)",
-      "Context (archaeology)",
-      "Identification (biology)",
-      "Philosophy of science"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1007/s11191-026-00780-2",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-08T23:44:14.946521"
   }
 ]
