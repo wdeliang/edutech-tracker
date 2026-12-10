@@ -1,201 +1,183 @@
-📅 运行时间：2026-12-09 06:15
-📊 本次新增文章：24 篇
-📚 数据库总文章数：1755 篇
-🔍 查询范围：2026-12-02 至 2026-12-09
+📅 运行时间：2026-12-10 10:02
+📊 本次新增文章：21 篇
+📚 数据库总文章数：1747 篇
+🔍 查询范围：2026-12-03 至 2026-12-10
 
 📊 各期刊新增统计：
 ----------------------------------------
-  • International Journal of Stem Education: 3 篇
-  • Educational Review: 3 篇
-  • Innovations In Education and Teaching International: 2 篇
-  • International Journal of Sustainability In Higher Education: 2 篇
-  • Studies In Higher Education: 2 篇
-  • British Educational Research Journal: 2 篇
-  • British Journal of Educational Technology: 1 篇
-  • Education and Information Technologies: 1 篇
-  • Interactive Learning Environments: 1 篇
+  • European Journal of Education: 3 篇
+  • Science Education: 3 篇
+  • Interactive Learning Environments: 2 篇
+  • International Journal of Educational Technology in Higher Education: 1 篇
+  • International Journal of Computer-Supported Collaborative Learning: 1 篇
+  • System: 1 篇
   • Learning and Instruction: 1 篇
+  • Metacognition and Learning: 1 篇
   • Innovation In Language Learning and Teaching: 1 篇
-  • Thinking Skills and Creativity: 1 篇
-  • European Journal of Education: 1 篇
+  • Journal of Computer Assisted Learning: 1 篇
+  • Physical Review Physics Education Research: 1 篇
+  • International Journal of Sustainability In Higher Education: 1 篇
+  • Education and Training: 1 篇
+  • Studies In Higher Education: 1 篇
+  • Learning Media and Technology: 1 篇
   • European Journal of Teacher Education: 1 篇
-  • Professional Development In Education: 1 篇
-  • Science & Education: 1 篇
 
 ==================================================
 📝 新增文章详情：
 ==================================================
 
-[1] Students' multimodal participation patterns in GenAI ‐assisted collaborative problem solving: A comparison of well‐structured and ill‐structured tasks
-    期刊：British Journal of Educational Technology (JIF: 8.1)
-    作者：Siyou Wu, Shihui Feng
-    日期：2026-12-06
-    关键词：collaborative problem solving, generative AI, student participation, cognitive participation, dialogue
-    DOI：https://doi.org/10.1111/bjet.70104
-
-[2] Code similarity does not establish incompetence: longitudinal evidence from generative AI-assisted programming
-    期刊：International Journal of Stem Education (JIF: 8.0)
-    作者：Yiran Du
-    日期：2026-12-07
-    关键词：code similarity, student competence assessment, word similarity, structural similarity, peer comparison
-    DOI：https://doi.org/10.1186/s40594-026-00667-2
+[1] When disclosures add up: privacy risks and safeguards for LLM use in higher education
+    期刊：International Journal of Educational Technology in Higher Education (JIF: 16.7)
+    作者：Zhenxin Zhang, Kanghua Mo, Ziyu Ding 等(5人)
+    日期：2026-12-08
+    关键词：large language models, privacy disclosure, privacy safeguards, higher education advising, student privacy
+    DOI：https://doi.org/10.1186/s41239-026-00650-5
     🔓 开放获取
 
-[3] Sociodemographic and sociocognitive influences on the formation of study relationships in STEM: a social network analysis approach
-    期刊：International Journal of Stem Education (JIF: 8.0)
-    作者：Trevion Shamir Henderson, Takeshia Pierre, Greses Anabell Perez 等(5人)
-    日期：2026-12-07
-    关键词：gender homophily, international students, sense of belonging, equity in STEM education, structural diversity
-    DOI：https://doi.org/10.1186/s40594-026-00662-7
+[2] From computer support to collaborative learning: three contributions emerging from CSCL 2024
+    期刊：International Journal of Computer-Supported Collaborative Learning (JIF: 5.7)
+    作者：Jun Oshima, Xiaoqing Gu, Sadhana Puntambekar
+    日期：2026-12-08
+    关键词：computer-supported collaborative learning, social annotation, re-annotation, collaborative knowledge construction, immersive learning environments
+    DOI：https://doi.org/10.1007/s11412-026-09500-y
     🔓 开放获取
 
-[4] Collaboration as organizational infrastructure: mentoring, induction, and professional development as correlates of STEM teachers’ collaborative pedagogical practice across 49 education systems
-    期刊：International Journal of Stem Education (JIF: 8.0)
-    作者：Jinkun Shen, Yingtao Jiang
+[3] Same coin, different sides? A dual-round Q methodology investigation of L2 vis-à-vis disciplinary willingness to communicate across EAP and EMI
+    期刊：System (JIF: 5.6)
+    作者：Qianqian Zhou, Qingyang Sun, Yangxu Shen 等(4人)
     日期：2026-12-07
-    关键词：STEM teachers, teacher collaboration, collaborative pedagogical practices, mentoring, teacher induction
-    DOI：https://doi.org/10.1186/s40594-026-00666-3
-    🔓 开放获取
+    关键词：willingness to communicate, English-medium instruction, English for academic purposes, disciplinary communication, academic self-efficacy
+    DOI：https://doi.org/10.1016/j.system.2026.104241
 
-[5] Effects of socially shared metacognitive intervention on cognitive processes: a multimodal data analysis across prior knowledge levels
-    期刊：Education and Information Technologies (JIF: 5.4)
-    作者：Ying Zhang, Xu Du, Jui-Long Hung 等(5人)
-    日期：2026-12-07
-    关键词：metacognitive intervention, generative AI in education, prior knowledge level, inter-brain synchrony, cognitive engagement
-    DOI：https://doi.org/10.1007/s10639-026-14197-5
-
-[6] How graduate students make sense of Generative AI: a theory-driven, experience-based metaphor analysis
+[4] Changing attitudes toward AI but not problematic digital device use: a quasi-experimental evaluation of an online digital self-regulation programme with a generative AI component for preservice early childhood teachers
     期刊：Interactive Learning Environments (JIF: 5.3)
-    作者：Gürhan Durak, Gizem Yağlı, Leyla Gül Doğan 等(4人)
+    作者：Münire Çiftçi, Işıl Taş, Tolga Topçubaşı
     日期：2026-12-07
-    关键词：generative AI, graduate students, metaphor analysis, technology acceptance model, diffusion of innovations
-    DOI：https://doi.org/10.1080/10494820.2026.2774925
+    关键词：generative AI, digital self-regulation, pre-service early childhood teachers, attitudes toward AI, AI self-efficacy
+    DOI：https://doi.org/10.1080/10494820.2026.2774927
 
-[7] The role of student-centred learning practices in enhancing graduates’ career-related transferable skills at Sino‑UK international joint universities
-    期刊：Innovations In Education and Teaching International (JIF: 4.9)
-    作者：Angela Chen Chen
+[5] Generative AI interaction quality, psychological need satisfaction, and university students’ motivation for GenAI-Supported learning
+    期刊：Interactive Learning Environments (JIF: 5.3)
+    作者：Lin Hou, Yan Wan, Yifan Zhang
     日期：2026-12-07
-    关键词：student-centered learning, transferable skills, graduate employability, career skills, international higher education partnerships
-    DOI：https://doi.org/10.1080/14703297.2026.2774129
+    关键词：generative AI, AI-assisted learning, student motivation, intrinsic motivation, extrinsic motivation
+    DOI：https://doi.org/10.1080/10494820.2026.2775582
 
-[8] Peer-generated information sharing in synchronous online learning: An exploratory study of a FoMO informed WSQC design
-    期刊：Innovations In Education and Teaching International (JIF: 4.9)
-    作者：Chang-Yi Kao
-    日期：2026-12-07
-    关键词：fear of missing out, synchronous online learning, instructional design, knowledge sharing, student motivation
-    DOI：https://doi.org/10.1080/14703297.2026.2774121
-
-[9] Learners’ Emotion Regulation Strategies and Perceptions of Their Effectiveness to Influence Emotions and Perceived Performance During Team-Based Medical Simulations
+[6] Talking to Oneself: Cognitive Private Speech and Testing–Optimizing Across Repeated Engineering Problem-Solving Tasks
     期刊：Learning and Instruction (JIF: 4.9)
-    作者：Keerat Grewal, Sayed Azher, Matthew V. Moreno 等(5人)
-    日期：2026-12-07
-    关键词：emotion regulation, medical residents, perceived performance, ERAS model, situation modification
-    DOI：https://doi.org/10.1016/j.learninstruc.2026.102516
+    作者：Michelle Gäckle, Miriam Leuchter, Jonas Schäfer 等(4人)
+    日期：2026-12-08
+    关键词：engineering problem solving, preschool children, self-regulation, solution quality, receptive vocabulary
+    DOI：https://doi.org/10.1016/j.learninstruc.2026.102517
     🔓 开放获取
 
-[10] Tracing L2 speaking development in GenAI-supported and textbook-based multimodal instruction: a complex dynamic systems perspective
+[7] Targeted metamemory control eliminates the inconsistency effect in schema-based source memory
+    期刊：Metacognition and Learning (JIF: 4.8)
+    作者：Marie Luisa Schaper, Carolin V Hey, Ute Johanna Bayen
+    日期：2026-12-09
+    关键词：source memory, source monitoring, belief updating, attention allocation, self-paced learning
+    DOI：https://doi.org/10.1007/s11409-026-09505-w
+    🔓 开放获取
+
+[8] AI-augmented voice blogging and multimodal feedback for EFL speaking fluency: a mixed-methods investigation of performance, motivated behaviour, and momentary affective dynamics
     期刊：Innovation In Language Learning and Teaching (JIF: 4.6)
-    作者：Jihua Dong, Mengmeng Zhang, LIU Ye
-    日期：2026-12-06
-    关键词：generative AI in language learning, multimodal teaching, textbook-based instruction, complexity, accuracy, and fluency, complex dynamic systems theory
-    DOI：https://doi.org/10.1080/17501229.2026.2771975
+    作者：Jalil Fathi, Mohsen Shirazizadeh
+    日期：2026-12-08
+    关键词：speaking anxiety, willingness to communicate, large language models, speech recognition, personalized feedback
+    DOI：https://doi.org/10.1080/17501229.2026.2770697
 
-[11] Editorial Board
-    期刊：Thinking Skills and Creativity (JIF: 4.5)
-    日期：2026-12-07
-    DOI：https://doi.org/10.1016/j.tsc.2026.102457
+[9] Meta‐Awareness of Mind Wandering: Examining Effects of Self‐Regulated Learning, Interpolated Testing and Self‐Explanation
+    期刊：Journal of Computer Assisted Learning (JIF: 4.6)
+    作者：Daniel Ebbert, Alrike Claassen, Natasha J. Wilson 等(5人)
+    日期：2026-12-09
+    关键词：mind wandering, meta-awareness, student self-regulation, self-explanation, metacognitive monitoring
+    DOI：https://doi.org/10.1002/jcal.70392
     🔓 开放获取
 
-[12] How Is Teachers' AI Literacy Associated With Work Engagement? A Job Demands–Resources Theory Perspective on Sequential Indirect Associations
+[10] Mechanisms of partnership: Illustrating how students and faculty pursue programmatic change
+    期刊：Physical Review Physics Education Research (JIF: 3.6)
+    作者：Robert P. Dalka, Chandra Turpen
+    日期：2026-12-08
+    关键词：student-faculty partnership, physics departments, departmental change, collaborative sensemaking, relational agency
+    DOI：https://doi.org/10.1103/6315-y6xm
+    🔓 开放获取
+
+[11] Exploring Multisystemic School Leader Resilience: Insights From Leaders' Experiences in England
     期刊：European Journal of Education (JIF: 3.6)
-    作者：Mengting Qian
-    日期：2026-12-06
-    关键词：AI literacy, work engagement, job demands-resources model, innovation ability, teacher self-efficacy
-    DOI：https://doi.org/10.1111/ejed.70964
-
-[13] Exploring educators’ responsible well-being in rural contexts: teacher agency and institutional support in northeastern Türkiye
-    期刊：Educational Review (JIF: 3.4)
-    作者：Servet Çelïk
-    日期：2026-12-07
-    关键词：teacher well-being, teacher agency, institutional support, rural education, rural teachers
-    DOI：https://doi.org/10.1080/00131911.2026.2768554
-
-[14] Uncovering responsible wellbeing in China’s formal and shadow education: insights from EFL educators through a Perezhivanie lens
-    期刊：Educational Review (JIF: 3.4)
-    作者：Yonghua Yoka Wang, Cong Zhang, Yiran Xing 等(4人)
-    日期：2026-12-07
-    关键词：shadow education, formal education, perezhivanie, teacher professional development, teacher autonomy
-    DOI：https://doi.org/10.1080/00131911.2026.2769141
-
-[15] Suspended futures: transforming racial inequities in school discipline
-    期刊：Educational Review (JIF: 3.4)
-    作者：Madeline Grimes
-    日期：2026-12-07
-    关键词：student discipline, racial inequity, disciplinary differences, racial inequality in education, student suspension and expulsion
-    DOI：https://doi.org/10.1080/00131911.2026.2752770
-
-[16] Embedding sustainability in university laboratories: evidence from South Africa’s Faculty of Natural and Agricultural Sciences at a South African university
-    期刊：International Journal of Sustainability In Higher Education (JIF: 3.4)
-    作者：Shanece RAMKISSON, Michiel Christiaan Bekker
+    作者：C.S.-H Yeh, K Chang, J.S Ravalier
     日期：2026-12-08
-    关键词：university laboratories, sustainability adoption, stakeholder perspectives, resource-constrained higher education, barriers to sustainability
-    DOI：https://doi.org/10.1108/ijshe-11-2025-1366
+    关键词：self-determination theory, school leadership, COVID-19 pandemic, school staff, school community
+    DOI：https://doi.org/10.1111/ejed.70966
     🔓 开放获取
 
-[17] From sustainability awareness to action: environmental volunteering among university students in Jordan
-    期刊：International Journal of Sustainability In Higher Education (JIF: 3.4)
-    作者：Jwan H. Ibbini, Ra’ed Ali Mohammaed Al-Khamaiseh, Richard  Peter Bailey
+[12] Bridging the Gap Between Global Challenges and Human Rights Education: The Mediating Role of Critical Thinking in Teacher Education
+    期刊：European Journal of Education (JIF: 3.6)
+    作者：Muhammed Eken, Kerim Gündoğdu, Tuba Gökmenoğlu 等(4人)
     日期：2026-12-08
-    关键词：environmental volunteering, sustainability awareness, environmental engagement, university students, experiential learning
-    DOI：https://doi.org/10.1108/ijshe-11-2025-1342
-
-[18] A systematic review on peer teaching in higher education: training, types of instruction, and outcomes
-    期刊：Studies In Higher Education (JIF: 3.2)
-    作者：Marieke C. G. Thurlings, Izaak Dekker, Laurie E. C. Delnoij 等(4人)
-    日期：2026-12-06
-    关键词：near-peer teaching, peer-assisted learning, learning outcomes, teacher confidence, medical education
-    DOI：https://doi.org/10.1080/03075079.2026.2771296
+    关键词：human rights education, critical thinking, pre-service teachers, teacher professional development, indirect association
+    DOI：https://doi.org/10.1111/ejed.70973
     🔓 开放获取
 
-[19] Pedagogical configurations and competence development in interdisciplinary higher education: a curriculum-analytic study of AgTech programmes across Europe
-    期刊：Studies In Higher Education (JIF: 3.2)
-    作者：Valentina Giovanelli, Marco Medici
-    日期：2026-12-06
-    关键词：competence development, interdisciplinary teaching, higher education curriculum, agricultural technology, curriculum evaluation
-    DOI：https://doi.org/10.1080/03075079.2026.2767763
+[13] The Role of Diversified Teaching Methods on Students' Academic Self‐Efficacy and Motivation: A Latent Growth Curve Modelling
+    期刊：European Journal of Education (JIF: 3.6)
+    作者：Dongxu Yang, Weiya Zhang
+    日期：2026-12-08
+    关键词：diversified teaching methods, academic self-efficacy, student motivation, self-determination theory, cooperative learning
+    DOI：https://doi.org/10.1111/ejed.70975
+    🔓 开放获取
 
-[20] An ethics of care for the human receivers of AI‑mediated work in teacher education
+[14] How Do Multilingual Learners Support One Another's Science Engagement? Exploring Connective and Productive Disciplinary Engagement to Support Science Learning in an Afterschool STEM Program
+    期刊：Science Education (JIF: 3.4)
+    作者：Mavreen Rose S. Tuvilla, Casey Elizabeth Wright, Minjung Ryu
+    日期：2026-12-08
+    关键词：multilingual learners, refugee students, translanguaging, multimodality, disciplinary practices
+    DOI：https://doi.org/10.1002/sce.70116
+
+[15] Issue Information
+    期刊：Science Education (JIF: 3.4)
+    日期：2026-12-08
+    DOI：https://doi.org/10.1002/sce.70120
+
+[16] Orienting, Refining, and Supporting: How Discipline‐Specific Probes Shape Academically Productive Science Talk
+    期刊：Science Education (JIF: 3.4)
+    作者：Liru Hu, Jiajun Wu, Ying Zhang 等(5人)
+    日期：2026-12-08
+    关键词：teacher responsiveness, teacher utterances, simulated classroom, student misconceptions, pre-service teachers
+    DOI：https://doi.org/10.1002/sce.70118
+
+[17] Analysis of the skills to develop in engineering students for sustainable leadership: an international perspective
+    期刊：International Journal of Sustainability In Higher Education (JIF: 3.4)
+    作者：Emilia Ahumada Tapia, Izabela Simon Rampasso, Tiago F. A. C. Sigahi 等(4人)
+    日期：2026-12-10
+    关键词：sustainable leadership, engineering students, skill development, engineering education, Sustainable Development Goals
+    DOI：https://doi.org/10.1108/ijshe-09-2024-0612
+
+[18] Supporting researchers' entrepreneurial development in higher education: institutional support, individual entrepreneurial orientation and perceived environmental uncertainty
+    期刊：Education and Training (JIF: 3.2)
+    作者：Claudio Petti, Huy Khanh Nguyen, Thuy Dam Luong Hoang 等(5人)
+    日期：2026-12-09
+    关键词：university entrepreneurship, institutional support, entrepreneurial orientation, perceived environmental uncertainty, prospect theory
+    DOI：https://doi.org/10.1108/et-07-2026-1212
+
+[19] The case for artisanal doctoral supervision
+    期刊：Studies In Higher Education (JIF: 3.2)
+    作者：Igor Martins
+    日期：2026-12-09
+    关键词：doctoral supervision, study plan, progress review
+    DOI：https://doi.org/10.1080/03075079.2026.2775036
+    🔓 开放获取
+
+[20] Digitalisation of work in early childhood education and implications for educators’ practice
+    期刊：Learning Media and Technology (JIF: 3.1)
+    作者：Erin Harper, Rachel Wilson, Susan McGrath‐Champ 等(4人)
+    日期：2026-12-07
+    关键词：digitalization of work, early childhood education, educator-child interaction, work intensification, teacher responsibility
+    DOI：https://doi.org/10.1080/17439884.2026.2773375
+    🔓 开放获取
+
+[21] How pre-service teachers use music in everyday life: motivational dimensions and their relevance for initial teacher education
     期刊：European Journal of Teacher Education (JIF: 3.1)
-    作者：Benjamin Luke Moorhouse, Manuela Heinz, Müzeyyen Nazlı Güngör
-    日期：2026-12-06
-    关键词：care ethics, generative AI, teacher professional development, large language models, AI-generated text
-    DOI：https://doi.org/10.1080/02619768.2026.2768629
-    🔓 开放获取
-
-[21] Seeing the unseen: a pilot study of a comic-based professional development on student homelessness
-    期刊：Professional Development In Education (JIF: 3.1)
-    作者：Shanea L. Neal, Shanae Neal, Alexandra E. Pavlakis
-    日期：2026-12-06
-    关键词：student homelessness, andragogy, transformative learning, pre-service and in-service teachers, educational leadership
-    DOI：https://doi.org/10.1080/19415257.2026.2771238
-
-[22] Editorial Note: December 2026
-    期刊：Science & Education (JIF: 2.5)
-    作者：Cristiano B. Moura
-    日期：2026-12-07
-    DOI：https://doi.org/10.1007/s11191-026-00804-x
-
-[23] How do parents understand autistic teachers? Leveraging parental support to facilitate inclusion and diversity in schools
-    期刊：British Educational Research Journal (JIF: 2.1)
-    作者：Rebecca Wood, Francesca Happé, Laura Crane 等(5人)
-    日期：2026-12-07
-    关键词：parental attitudes, parental support, inclusive education
-    DOI：https://doi.org/10.1002/berj.70315
-    🔓 开放获取
-
-[24] What can a construct explain? The case of teacher efficacy (a commentary)
-    期刊：British Educational Research Journal (JIF: 2.1)
-    作者：Pedro De Bruyckere, Iliass El Hadioui
-    日期：2026-12-06
-    关键词：teacher self-efficacy, construct validity
-    DOI：https://doi.org/10.1002/berj.70321
+    作者：Ana Martínez-Hernández, Víctor León Carrascosa
+    日期：2026-12-08
+    关键词：pre-service teachers, music use, initial teacher education, early childhood educators, primary school teachers
+    DOI：https://doi.org/10.1080/02619768.2026.2774823
