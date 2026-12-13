@@ -1,5 +1,61 @@
 [
   {
+    "id": "https://openalex.org/W7250726747",
+    "title": "Punjab’s teacher e-transfer policy: Efficiency and distributional consequences",
+    "authors": [
+      "Masooma Habib",
+      "Muhammad Farooq Naseer",
+      "Yasira Waqar",
+      "Ayesha Irfan",
+      "Omar Zahid"
+    ],
+    "journal": "International Journal of Educational Research",
+    "jif": 2.5,
+    "published_date": "2026-12-12",
+    "doi": "10.1016/j.ijer.2026.103184",
+    "url": "https://doi.org/10.1016/j.ijer.2026.103184",
+    "abstract": "",
+    "keywords": [
+      "teacher transfer",
+      "teacher mobility",
+      "policy efficiency",
+      "distributional effects",
+      "Punjab"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-13T09:20:20.064181"
+  },
+  {
+    "id": "https://openalex.org/W4404329547",
+    "title": "Planetary Health Education",
+    "authors": [
+      "Hunter Gehlbach",
+      "Lucius Shepard",
+      "Samuel S. Myers"
+    ],
+    "journal": "Educational Researcher",
+    "jif": 4.9,
+    "published_date": "2026-12-11",
+    "doi": "10.3102/0013189x261490289",
+    "url": "https://doi.org/10.3102/0013189x261490289",
+    "abstract": "The planet’s health is inextricably linked to people’s health. Yet, humanity’s current trajectory of behaviors will tax Earth’s resources and systems to the point of catastrophic impacts. We conceptualize the task of getting all global citizens to understand that human health depends on a healthy planet as a fundamentally educational challenge. Thus, educators—researchers, practitioners, and policymakers—will play pivotal roles in changing the attitudes, behaviors, and policies that have given r",
+    "keywords": [
+      "planetary health",
+      "planetary health education",
+      "sustainable living",
+      "environmental sustainability",
+      "pedagogical tensions"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.3102/0013189x261490289",
+    "cited_by_count": 1,
+    "type": "article",
+    "fetched_at": "2026-12-13T09:19:50.719971"
+  },
+  {
     "id": "https://openalex.org/W7250359945",
     "title": "Editorial Board",
     "authors": [],
@@ -46504,113 +46560,5 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-09-15T00:03:12.442802"
-  },
-  {
-    "id": "https://openalex.org/W7212443172",
-    "title": "“I learned a lot, but…”: preservice elementary teachers’ integrated STEM teaching self-efficacy and perceived challenges",
-    "authors": [
-      "Deepika Menon",
-      "Jeanna R. Wieselmann",
-      "Sarah Haines",
-      "Sumreen Asim",
-      "Allison E. Johnson"
-    ],
-    "journal": "International Journal of Stem Education",
-    "jif": 8.0,
-    "published_date": "2026-09-13",
-    "doi": "10.1186/s40594-026-00645-8",
-    "url": "https://doi.org/10.1186/s40594-026-00645-8",
-    "abstract": "",
-    "keywords": [
-      "Science education",
-      "Educational technology",
-      "Technology integration",
-      "Teaching method",
-      "Electronic learning"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1186/s40594-026-00645-8",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T00:02:45.726555"
-  },
-  {
-    "id": "https://openalex.org/W7212426766",
-    "title": "Assessing Computational Thinking in Early Childhood: A Systematic Review of Instruments, Constructs and Psychometric Evidence",
-    "authors": [
-      "Chungsoo Na",
-      "Jody Clarke‐Midura",
-      "Wilhelmina van Dijk",
-      "Lingna Xu"
-    ],
-    "journal": "Journal of Computer Assisted Learning",
-    "jif": 4.6,
-    "published_date": "2026-09-13",
-    "doi": "10.1002/jcal.70326",
-    "url": "https://doi.org/10.1002/jcal.70326",
-    "abstract": "ABSTRACT Background As computational thinking (CT) becomes an essential component of early childhood education, there is a growing demand for valid and developmentally appropriate assessment tools. Yet, while the availability of assessments has increased, researchers have yet to establish psychometric rigour and fairness in assessment design and implementation. Objectives This systematic review synthesises the landscape of early childhood CT assessments by examining the constructs measured, the ",
-    "keywords": [
-      "Rigour",
-      "Construct (python library)",
-      "Construct validity",
-      "Psychometrics",
-      "Systematic review"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "review",
-    "fetched_at": "2026-09-15T00:02:59.598439"
-  },
-  {
-    "id": "https://openalex.org/W7212441390",
-    "title": "Classroom Implementation of AI ‐Assisted Fraction Instruction for Students With Mild Autism",
-    "authors": [
-      "Georgios Polydoros",
-      "Alexandros Antoniou"
-    ],
-    "journal": "Journal of Computer Assisted Learning",
-    "jif": 4.6,
-    "published_date": "2026-09-13",
-    "doi": "10.1002/jcal.70333",
-    "url": "https://doi.org/10.1002/jcal.70333",
-    "abstract": "ABSTRACT Background Fractions challenge students with autism spectrum disorder (ASD) because they require coordinating part‐whole reasoning, symbol‐magnitude mapping, and proportional thinking. Objective To examine pre‐post change and classroom feasibility during participation in AI‐assisted fraction instruction among sixth graders with mild ASD (FSIQ ≥ 85). Methods A 12‐week, classroom‐embedded, one‐group pretest‐posttest implementation study ( n = 33) used AI Lobe lessons integrating virtual m",
-    "keywords": [
-      "Autism spectrum disorder",
-      "Fidelity",
-      "Autism",
-      "Moderation",
-      "Computer-Assisted Instruction"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T00:02:59.598517"
-  },
-  {
-    "id": "https://openalex.org/W7212436600",
-    "title": "Covering the gaps: Teaching assistants, lesson cover, workforce pressure and displaced support in mainstream schools",
-    "authors": [
-      "Rob Webster"
-    ],
-    "journal": "British Educational Research Journal",
-    "jif": 2.1,
-    "published_date": "2026-09-13",
-    "doi": "10.1002/berj.70249",
-    "url": "https://doi.org/10.1002/berj.70249",
-    "abstract": "Abstract This article examines the deployment of teaching assistants (TAs) to cover classes in place of teachers in mainstream schools. Drawing on survey data from over 8000 support staff in England, the analysis focuses on the scale, character, reported reasons and consequences of TA‐led cover. The article conceptualises lesson cover as a site through which wider workforce pressures are absorbed and redistributed within schools. It uses the concept of ‘organisational triage’ to describe how sch",
-    "keywords": [
-      "Staffing",
-      "Mainstream",
-      "Workforce",
-      "Software deployment",
-      "Curriculum"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1002/berj.70249",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T00:03:20.712164"
   }
 ]
