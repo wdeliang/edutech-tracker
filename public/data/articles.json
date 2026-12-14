@@ -1,5 +1,328 @@
 [
   {
+    "id": "https://openalex.org/W7250266756",
+    "title": "Entrepreneurial readiness in higher education: a comparative study across gender, work experience and fields of study",
+    "authors": [
+      "Tomasz Skica",
+      "Ester Bernadó-Mansilla",
+      "Емил Велинов"
+    ],
+    "journal": "Education and Training",
+    "jif": 3.2,
+    "published_date": "2026-12-14",
+    "doi": "10.1108/et-02-2026-0223",
+    "url": "https://doi.org/10.1108/et-02-2026-0223",
+    "abstract": "Purpose This study aims to examine entrepreneurial readiness among higher education students by conceptualizing it as a multidimensional construct and analyzing how key psychological and behavioral traits influence entrepreneurial intention. It further explores how readiness varies across gender, academic discipline and work or startup experience. Design/methodology/approach A quantitative study was conducted with a sample of 1,526 undergraduate students from diverse fields of study. Data were c",
+    "keywords": [
+      "entrepreneurial readiness",
+      "entrepreneurial intention",
+      "university students",
+      "resilience",
+      "risk aversion"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:39.360030"
+  },
+  {
+    "id": "https://openalex.org/W7250348526",
+    "title": "AI-driven training and industry–institution collaboration: enhancing employability and entrepreneurial skills in the digital era",
+    "authors": [
+      "Lingavel Gurusamy"
+    ],
+    "journal": "Education and Training",
+    "jif": 3.2,
+    "published_date": "2026-12-14",
+    "doi": "10.1108/et-04-2025-0211",
+    "url": "https://doi.org/10.1108/et-04-2025-0211",
+    "abstract": "Purpose The purpose of this study is to explore the effects of AI-driven training on employability and entrepreneurship skills based on Artificial Intelligence (AI)'s technical, analytical and soft skills support. Design/methodology/approach This research employs an integrative mixed-methods design combining qualitative (surveys, interviews and focus groups) and quantitative (statistical modeling) methods. The research encompassed 650 respondents, including students, lecturers and professionals ",
+    "keywords": [
+      "artificial intelligence in education",
+      "employability",
+      "entrepreneurial skills",
+      "entrepreneurial readiness",
+      "non-cognitive skills"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:39.360099"
+  },
+  {
+    "id": "https://openalex.org/W7250917168",
+    "title": "GenAI or teachers? The role of critical thinking in writing feedback-seeking preferences",
+    "authors": [
+      "Jian Xu",
+      "Min Zou",
+      "Amy Wanyu Ou"
+    ],
+    "journal": "Assessing Writing",
+    "jif": 5.5,
+    "published_date": "2026-12-13",
+    "doi": "10.1016/j.asw.2026.101157",
+    "url": "https://doi.org/10.1016/j.asw.2026.101157",
+    "abstract": "",
+    "keywords": [
+      "generative AI",
+      "feedback-seeking behavior",
+      "critical thinking",
+      "second language writing",
+      "teacher feedback"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:10.417209"
+  },
+  {
+    "id": "https://openalex.org/W7251455973",
+    "title": "Exploring the factors influencing continuous use intention of extracurricular e-learning among university students: An empirical study using the UTAUT framework",
+    "authors": [
+      "Nuosi Wang",
+      "Zhenzhen Yong"
+    ],
+    "journal": "Innovations In Education and Teaching International",
+    "jif": 4.9,
+    "published_date": "2026-12-13",
+    "doi": "10.1080/14703297.2026.2775024",
+    "url": "https://doi.org/10.1080/14703297.2026.2775024",
+    "abstract": "Extracurricular online learning is a crucial avenue for enhancing academic performance among university students, yet research on its sustained engagement mechanisms remains insufficient. Based on the UTAUT theory, this study, through data analysis of 395 Chinese undergraduate students, reveals that performance expectations, effort expectations, social influence, facilitating conditions, and extracurricular time all exert a significant positive impact on sustained engagement. The research indica",
+    "keywords": [
+      "continuance intention",
+      "UTAUT",
+      "university students",
+      "performance expectancy",
+      "effort expectancy"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:14.329951"
+  },
+  {
+    "id": "https://openalex.org/W7250869827",
+    "title": "Investigating Medical Students’ Foreign Language Anxiety, Enjoyment, and Learning Engagement: A Study from Southern Medical University, China",
+    "authors": [
+      "Jin Luo",
+      "邹润"
+    ],
+    "journal": "Asia-Pacific Education Researcher",
+    "jif": 4.6,
+    "published_date": "2026-12-13",
+    "doi": "10.1007/s40299-026-01169-z",
+    "url": "https://doi.org/10.1007/s40299-026-01169-z",
+    "abstract": "",
+    "keywords": [
+      "foreign language anxiety",
+      "foreign language enjoyment",
+      "medical students",
+      "English as a foreign language",
+      "student grades"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:19.401682"
+  },
+  {
+    "id": "https://openalex.org/W7251213179",
+    "title": "The Development and Validation of an Educational Leadership Model for Effective AI Integration into Higher Education",
+    "authors": [
+      "Linrui Qiu",
+      "Yuting Zhang",
+      "Xuchun Hong"
+    ],
+    "journal": "Asia-Pacific Education Researcher",
+    "jif": 4.6,
+    "published_date": "2026-12-13",
+    "doi": "10.1007/s40299-026-01158-2",
+    "url": "https://doi.org/10.1007/s40299-026-01158-2",
+    "abstract": "",
+    "keywords": [
+      "educational leadership",
+      "artificial intelligence integration",
+      "higher education",
+      "transformational leadership",
+      "AI literacy"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:19.401698"
+  },
+  {
+    "id": "https://openalex.org/W7165141609",
+    "title": "Shared functions, contextual shifts: How lecturers construct professional identities through evaluative uses of “I” across teaching contexts",
+    "authors": [
+      "Yue Xiao"
+    ],
+    "journal": "Journal of English For Academic Purposes",
+    "jif": 3.4,
+    "published_date": "2026-12-13",
+    "doi": "10.1016/j.jeap.2026.101825",
+    "url": "https://doi.org/10.1016/j.jeap.2026.101825",
+    "abstract": "",
+    "keywords": [
+      "evaluative language",
+      "appraisal theory",
+      "didactic discourse",
+      "face-to-face lectures",
+      "teaching context"
+    ],
+    "open_access": true,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S1475158526001979/pdf",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:32.888933"
+  },
+  {
+    "id": "https://openalex.org/W7251057882",
+    "title": "Predicting meaningful experiences in physical education: The role of (de)motivating teaching approaches and sociodemographic variables",
+    "authors": [
+      "Carlos Mayo-Rota",
+      "Javier García-Cazorla",
+      "Zilia Villafaña-Samper",
+      "Ángel Abós",
+      "Luis García‐González"
+    ],
+    "journal": "European Physical Education Review",
+    "jif": 3.3,
+    "published_date": "2026-12-13",
+    "doi": "10.1177/1356336x261514070",
+    "url": "https://doi.org/10.1177/1356336x261514070",
+    "abstract": "This study, grounded in self-determination theory and the circumplex model, examined how (de)motivating teaching approaches and sociodemographic variables predict meaningful experiences in physical education (PE) (i.e. fun, challenge, social interaction, motor competence, and personally relevant learning). Participants were 322 secondary school students (M age = 14.41, SD = 1.42; 54.7% girls, 45.3% boys) who completed validated questionnaires assessing teaching approaches and meaningful experien",
+    "keywords": [
+      "meaningful experiences",
+      "physical education",
+      "teaching methods",
+      "self-determination theory",
+      "circumplex model"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:37.168825"
+  },
+  {
+    "id": "https://openalex.org/W7250714043",
+    "title": "Generative AI and higher-order thinking skills in education (GenAI-HOTS): an evidence framework from a systematic literature synthesis",
+    "authors": [
+      "Chengliang Wang",
+      "Xiaojiao Chen",
+      "Yuhao Feng",
+      "Rui-Qing Du",
+      "Wenxin Zhang"
+    ],
+    "journal": "Interactive Learning Environments",
+    "jif": 5.3,
+    "published_date": "2026-12-12",
+    "doi": "10.1080/10494820.2026.2774928",
+    "url": "https://doi.org/10.1080/10494820.2026.2774928",
+    "abstract": "The educational value of generative artificial intelligence (GenAI) depends on whether learners develop higher-order thinking skills (HOTS). This study systematically searched the Web of Science Core Collection, Scopus, and ERIC. Following screening and assessment, 118 articles published between 2023 and 2026 were included and used to construct an evidence framework. First, most studies were published in 2025–2026 and predominantly involved higher education and quasi-experimental designs, while ",
+    "keywords": [
+      "generative AI",
+      "higher-order thinking skills",
+      "evidence framework",
+      "student self-regulation",
+      "clinical reasoning"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:12.799400"
+  },
+  {
+    "id": "https://openalex.org/W7250736329",
+    "title": "Development of the Educational AI Feasibility Assessment Framework (EduAIF) for introducing educational AI systems in classrooms",
+    "authors": [
+      "Soah Gwak",
+      "Kimin Chung",
+      "Jeong‐Nam Kim",
+      "Sun-Yong Byun",
+      "Soo-Young Lee"
+    ],
+    "journal": "Interactive Learning Environments",
+    "jif": 5.3,
+    "published_date": "2026-12-12",
+    "doi": "10.1080/10494820.2026.2774926",
+    "url": "https://doi.org/10.1080/10494820.2026.2774926",
+    "abstract": "Educational AI systems are increasingly used in K–12 classrooms, yet teachers lack criteria for evaluating their suitability. Existing guidelines emphasise ethical principles and policy-level governance, offering limited support for teachers’ instructional decision-making. We developed the Educational AI Feasibility Assessment Framework (EduAIF), a teacher-oriented framework for reviewing educational AI systems before classroom use. Development drew on a literature review, analysis of eight educ",
+    "keywords": [
+      "artificial intelligence in education",
+      "K-12 classrooms",
+      "responsible AI",
+      "instructional decision-making",
+      "teacher agency"
+    ],
+    "open_access": true,
+    "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/10494820.2026.2774926?needAccess=true",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:12.799459"
+  },
+  {
+    "id": "https://openalex.org/W7250732115",
+    "title": "Teacher Wellbeing in Protracted Crises: Individual and Contextual Factors in Rwanda and the Democratic Republic of Congo",
+    "authors": [
+      "Susanne Ress",
+      "Frederick F. Njobati",
+      "Anja Schultze‐Krumbholz"
+    ],
+    "journal": "Teaching and Teacher Education",
+    "jif": 3.9,
+    "published_date": "2026-12-12",
+    "doi": "10.1016/j.tate.2026.105956",
+    "url": "https://doi.org/10.1016/j.tate.2026.105956",
+    "abstract": "The present study examined how individual and contextual factors jointly affect the wellbeing of teachers in protracted crises. Participants were 231 teachers from Rwanda and the Democratic Republic of Congo (DRC) who completed a survey. Using Bronfenbrenner's Ecology Model as theoretical framework, we conducted stepwise regression analyses to assess the individual contribution of the different contextual levels. Age, gender, and self-efficacy were not significant beyond individual level. Member",
+    "keywords": [
+      "teacher well-being",
+      "protracted crises",
+      "armed conflict",
+      "humanitarian crisis",
+      "teacher support groups"
+    ],
+    "open_access": true,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005809/pdf",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:27.428167"
+  },
+  {
+    "id": "https://openalex.org/W7250715979",
+    "title": "Behavioral and discourse patterns in pair programming with productive failure among primary school students",
+    "authors": [
+      "AN Fu-hai",
+      "Yunfan Li"
+    ],
+    "journal": "Instructional Science",
+    "jif": 2.1,
+    "published_date": "2026-12-12",
+    "doi": "10.1007/s11251-026-09832-0",
+    "url": "https://doi.org/10.1007/s11251-026-09832-0",
+    "abstract": "",
+    "keywords": [
+      "productive failure",
+      "pair programming",
+      "elementary school students",
+      "programming education",
+      "cognitive engagement"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:47.144045"
+  },
+  {
     "id": "https://openalex.org/W7250726747",
     "title": "Punjab’s teacher e-transfer policy: Efficiency and distributional consequences",
     "authors": [
@@ -27,6 +350,86 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-12-13T09:20:20.064181"
+  },
+  {
+    "id": "https://openalex.org/W7117141848",
+    "title": "Tacit regulation in human–AI collaborative learning: How AI peer personas shape collaboration, performance, and safety",
+    "authors": [
+      "Lixiang Yan",
+      "Xibin Han",
+      "Yu Zhang",
+      "Samuel Greiff",
+      "Inge Molenaar"
+    ],
+    "journal": "Computers & Education",
+    "jif": 10.5,
+    "published_date": "2026-12-11",
+    "doi": "10.1016/j.compedu.2026.105813",
+    "url": "https://doi.org/10.1016/j.compedu.2026.105813",
+    "abstract": "Effective collaborative learning relies on balancing socio-cognitive conflict, the friction that can stimulate conceptual development, with psychological safety, the trust required for interpersonal risk-taking. In this large-scale mixed-design experiment ( N = 905 ), we investigated whether AI peers embedded in collaborative triads without explicit disclosure of their artificial identity can shape collaborative learning dynamics. Participants collaborated on analytical, creative, or ethical tas",
+    "keywords": [
+      "human-AI collaboration",
+      "cooperative learning",
+      "psychological safety",
+      "socio-cognitive conflict",
+      "AI disclosure"
+    ],
+    "open_access": true,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0360131526002538/pdf",
+    "cited_by_count": 3,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:02.134681"
+  },
+  {
+    "id": "https://openalex.org/W7250365452",
+    "title": "Unveiling developmental patterns of growth language mindset and their links to autonomous motivation, learner engagement, and academic achievement",
+    "authors": [
+      "Guoli Zhang",
+      "Junju Wang"
+    ],
+    "journal": "System",
+    "jif": 5.6,
+    "published_date": "2026-12-11",
+    "doi": "10.1016/j.system.2026.104245",
+    "url": "https://doi.org/10.1016/j.system.2026.104245",
+    "abstract": "",
+    "keywords": [
+      "developmental trajectories",
+      "autonomous motivation",
+      "student engagement",
+      "academic performance",
+      "university students"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:09.495704"
+  },
+  {
+    "id": "https://openalex.org/W7250737718",
+    "title": "Reclaiming the civic purpose of education through the civic teacher: Teacher agency and active citizenship in primary schools",
+    "authors": [
+      "Emily Lau"
+    ],
+    "journal": "British Educational Research Journal",
+    "jif": 2.1,
+    "published_date": "2026-12-11",
+    "doi": "10.1002/berj.70327",
+    "url": "https://doi.org/10.1002/berj.70327",
+    "abstract": "This article presents the relationship between teacher agency and civic purpose, exploring the perspectives of teachers and their experiences teaching civic education in primary schools in England with children aged 4 to 10 years old. Applying the concept of teacher agency, this article demonstrates how teachers' sense of civic purpose is both facilitated and constrained by their working environment, and how this influences their feelings about their professional purpose. Data were collected as ",
+    "keywords": [
+      "citizenship education",
+      "teacher agency",
+      "active citizenship",
+      "primary school teachers",
+      "school ethos"
+    ],
+    "open_access": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/berj.70327",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-14T09:44:46.353005"
   },
   {
     "id": "https://openalex.org/W4404329547",
@@ -45980,585 +46383,5 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-09-16T23:57:03.768507"
-  },
-  {
-    "id": "https://openalex.org/W7212683916",
-    "title": "Enhancing college students’ reflective thinking through online visualized collaborative argumentation: An exploratory study",
-    "authors": [
-      "Jia-Jia Yao",
-      "Qian-Hui Yan",
-      "Ming-Yue Liu",
-      "Yun-Fang Tu",
-      "Gwo-Jen Hwang"
-    ],
-    "journal": "Thinking Skills and Creativity",
-    "jif": 4.5,
-    "published_date": "2026-09-14",
-    "doi": "10.1016/j.tsc.2026.102378",
-    "url": "https://doi.org/10.1016/j.tsc.2026.102378",
-    "abstract": "",
-    "keywords": [
-      "Exploratory research",
-      "Reflective practice",
-      "Reflective thinking",
-      "Visualization",
-      "Reflection (computer programming)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-18T23:42:51.506239"
-  },
-  {
-    "id": "https://openalex.org/W7212893062",
-    "title": "Uncovering creative metacognition patterns in TVET innovation education: insight from an epistemic network analysis of students’ self-reflective assessments",
-    "authors": [
-      "Juan Wang",
-      "Liucheng Pan",
-      "Yanliang Jia",
-      "Huanxia Wang"
-    ],
-    "journal": "Thinking Skills and Creativity",
-    "jif": 4.5,
-    "published_date": "2026-09-14",
-    "doi": "10.1016/j.tsc.2026.102377",
-    "url": "https://doi.org/10.1016/j.tsc.2026.102377",
-    "abstract": "Technical and Vocational Education and Training (TVET) increasingly position creativity as a teachable competence in innovation and entrepreneurship education, yet little is known about how Creative Metacognition (CMC) elements are structurally interconnected and activated to facilitate creativity in TVET learners. To address this gap, this study provides an exploratory epistemic network analysis on structural mapping of CMC in TVET innovation and entrepreneurship course. Forty TVET learners com",
-    "keywords": [
-      "Metacognition",
-      "Network analysis",
-      "Intelligence analysis",
-      "Social network analysis",
-      "Task analysis"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.tsc.2026.102377",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-18T23:42:51.506452"
-  },
-  {
-    "id": "https://openalex.org/W7213252157",
-    "title": "Students’ social, cognitive, and affective experiences in immersive learning modules (MetaLabs): two descriptive cases in higher education",
-    "authors": [
-      "Anna Flavia Di Natale",
-      "Sabrina Bartolotta",
-      "Giuseppe Riva",
-      "Clelia Malighetti",
-      "Andrea Gaggioli"
-    ],
-    "journal": "Interactive Learning Environments",
-    "jif": 5.3,
-    "published_date": "2026-09-14",
-    "doi": "10.1080/10494820.2026.2732231",
-    "url": "https://doi.org/10.1080/10494820.2026.2732231",
-    "abstract": "Extended Reality (XR) technologies offer innovative learning experiences, yet their curricular integration remains challenging due to limited structured frameworks. The MetaLab framework addresses this gap, offering a psycho-pedagogical approach for designing XR-based learning modules (MetaLabs). This study presents the first application of this framework, adopting an exploratory case study design to describe students’ experiences across two MetaLabs conducted within an authentic university cour",
-    "keywords": [
-      "Curiosity",
-      "Cognition",
-      "Higher education",
-      "Exploratory research",
-      "Educational technology"
-    ],
-    "open_access": true,
-    "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/10494820.2026.2732231?needAccess=true",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-16T23:56:35.683633"
-  },
-  {
-    "id": "https://openalex.org/W7213276562",
-    "title": "The Disfluency Effect Revisited: Why Audiovisual Channel Manipulations Impair Motivation and Trigger Illusions Without Boosting Learning",
-    "authors": [
-      "Jingjing Xiao",
-      "Xueting Xiong",
-      "Boyang Cui",
-      "Lijuan Zhang",
-      "Lixian Yang"
-    ],
-    "journal": "Journal of Computer Assisted Learning",
-    "jif": 4.6,
-    "published_date": "2026-09-14",
-    "doi": "10.1002/jcal.70328",
-    "url": "https://doi.org/10.1002/jcal.70328",
-    "abstract": "ABSTRACT Background Previous research on multimedia learning has predominantly applied perceptual disfluency consistently across both visual and auditory channels within instructional materials. Such dual‐channel disfluency may impose excessive extraneous cognitive load (ECL), thereby undermining learning outcomes. The disfluency effect, however, posits that perceptual disruptions to processing fluency can, under specific conditions, facilitate learning. Nevertheless, empirical evidence regardin",
-    "keywords": [
-      "Cognitive load",
-      "Cognition",
-      "Perception",
-      "Metacognition",
-      "Fluency"
-    ],
-    "open_access": true,
-    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jcal.70328",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-16T23:56:42.918774"
-  },
-  {
-    "id": "https://openalex.org/W7213287952",
-    "title": "Cooperative Development as a Means for Supporting Ukrainian EFL Teachers During the War",
-    "authors": [
-      "Nataliia Krynska",
-      "William S. Pearson"
-    ],
-    "journal": "Language Teaching Research",
-    "jif": 3.8,
-    "published_date": "2026-09-14",
-    "doi": "10.1177/13621688261478919",
-    "url": "https://doi.org/10.1177/13621688261478919",
-    "abstract": "Set against the profound precarity and disruption of Ukrainian higher education during Russia’s war against Ukraine, this study examines how 9 university English as a foreign language (EFL) teachers sustained their professional lives and wellbeing through participation in a Cooperative Development (CD) initiative within a language teacher association. The study encompasses a secondary thematic analysis of transcripts from a 9-month online CD project comprising 10 structured, non-evaluative peer-",
-    "keywords": [
-      "Ukrainian",
-      "Narrative",
-      "Set (abstract data type)",
-      "Professional development",
-      "Thematic analysis"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1177/13621688261478919",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-16T23:56:50.099011"
-  },
-  {
-    "id": "https://openalex.org/W7213312894",
-    "title": "State Self-Esteem, Personal Investment, and Initial L2 Lexical Acquisition",
-    "authors": [
-      "Taghreed Qahl",
-      "Craig Lambert"
-    ],
-    "journal": "Language Teaching Research",
-    "jif": 3.8,
-    "published_date": "2026-09-14",
-    "doi": "10.1177/13621688261479331",
-    "url": "https://doi.org/10.1177/13621688261479331",
-    "abstract": "Self-esteem is critical to learning, but it is a multifaceted construct with complex effects. The present study investigates domain-specific self-esteem in memory for novel lexis and its interaction with self-reference effects. In total, 144 Saudi learners processed novel English trait adjectives in four conditions (referenced to themselves, an intimate other, a familiar other, or synonyms). They evaluated their self-esteem at the time each item was processed and later recalled the meaning of ea",
-    "keywords": [
-      "Lexis",
-      "Construct (python library)",
-      "Task (project management)",
-      "Meaning (existential)",
-      "Trait"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1177/13621688261479331",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-16T23:56:50.099060"
-  },
-  {
-    "id": "https://openalex.org/W7213288865",
-    "title": "Perceptions of School‐Based Health‐Preserving Practices and Health‐Related Learning Engagement Among Primary School Students in Kazakhstan",
-    "authors": [
-      "Aizhan Nurgaliyeva",
-      "Saniya Nurgaliyeva",
-      "Aziya Zhumabayeva",
-      "Assyl Arenova",
-      "S. Аbіldіnа"
-    ],
-    "journal": "European Journal of Education",
-    "jif": 3.6,
-    "published_date": "2026-09-14",
-    "doi": "10.1111/ejed.70878",
-    "url": "https://doi.org/10.1111/ejed.70878",
-    "abstract": "ABSTRACT The school period is critical for developing health‐related knowledge, attitudes and behaviours. However, evidence on primary school students' perceptions of school‐based health‐preserving practices and engagement with health‐related educational content remains limited in Kazakhstan. This cross‐sectional survey of 1750 primary school students aged 6–12 years in Kazakhstan assessed perceived health awareness, attitudes, perceived cognitive impact and health‐related learning engagement. P",
-    "keywords": [
-      "Perception",
-      "Path analysis (statistics)",
-      "Cognition",
-      "Structural equation modeling",
-      "Regression analysis"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1111/ejed.70878",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-16T23:56:52.683312"
-  },
-  {
-    "id": "https://openalex.org/W7213222248",
-    "title": "When women meet the abstract student: academic-family conflict among women pursuing doctoral studies",
-    "authors": [
-      "Soledad Martínez Labrín",
-      "Soledad Reyes-Pérez",
-      "Bruno Bivort Urrutia",
-      "Alejandra Segura-Navarrete"
-    ],
-    "journal": "Studies In Higher Education",
-    "jif": 3.2,
-    "published_date": "2026-09-14",
-    "doi": "10.1080/03075079.2026.2730167",
-    "url": "https://doi.org/10.1080/03075079.2026.2730167",
-    "abstract": "This study examines how female doctoral students navigate the tensions between academic demands and family responsibilities. Open-ended responses from an online questionnaire completed by 209 women doctoral students from 28 Chilean universities were analyzed using reflexive thematic analysis. Participants described academic-family conflict as being associated with demanding workloads, limited institutional support, caregiving responsibilities, reliance on family networks, and individual coping s",
-    "keywords": [
-      "Reflexivity",
-      "Higher education",
-      "Thematic analysis",
-      "Graduate students",
-      "Coping (psychology)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-16T23:56:59.214168"
-  },
-  {
-    "id": "https://openalex.org/W7213269035",
-    "title": "Students’ imaginative geographies and the geopolitics of knowledge: perceptions and positionings of a Chinese international branch campus in Malaysia",
-    "authors": [
-      "Jingran Yu",
-      "Jifeng Liu"
-    ],
-    "journal": "Studies In Higher Education",
-    "jif": 3.2,
-    "published_date": "2026-09-14",
-    "doi": "10.1080/03075079.2026.2731446",
-    "url": "https://doi.org/10.1080/03075079.2026.2731446",
-    "abstract": "China’s expanding overseas provision of transnational higher education has become increasingly significant yet remains underexplored. Drawing on 50 semi-structured interviews and ethnographic observations at a Chinese international branch campus (IBC) in Malaysia, this article examines how differently positioned student groups perceive and locate the IBC within shifting knowledge hierarchies. Malaysian Chinese students rework inherited imaginaries into regional re-routing, evaluating the IBC thr",
-    "keywords": [
-      "Geopolitics",
-      "Higher education",
-      "Foregrounding",
-      "Ethnography",
-      "Mainland China"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-16T23:56:59.214249"
-  },
-  {
-    "id": "https://openalex.org/W7212532249",
-    "title": "Designing a CTML-based animated learning video for botany: a comparison with text-based materials in learning outcomes and learning experience",
-    "authors": [
-      "Yiting Wang",
-      "Mingyue Wang",
-      "Ziyi Guo",
-      "Yifei Liang",
-      "Jinghua Han"
-    ],
-    "journal": "Education and Information Technologies",
-    "jif": 5.4,
-    "published_date": "2026-09-14",
-    "doi": "10.1007/s10639-026-14143-5",
-    "url": "https://doi.org/10.1007/s10639-026-14143-5",
-    "abstract": "",
-    "keywords": [
-      "Cognitive load",
-      "Cognition",
-      "Educational technology",
-      "Control (management)",
-      "Visual learning"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T23:47:37.793796"
-  },
-  {
-    "id": "https://openalex.org/W7212724154",
-    "title": "Happy or redundant? Retrieval practice enhances lasting learning in non-interactive teaching for low-quality explanations",
-    "authors": [
-      "Heike Russ",
-      "Tino Endres",
-      "Leonie Sibley",
-      "Salome Flegr",
-      "Jochen Kühn"
-    ],
-    "journal": "Learning and Instruction",
-    "jif": 4.9,
-    "published_date": "2026-09-14",
-    "doi": "10.1016/j.learninstruc.2026.102462",
-    "url": "https://doi.org/10.1016/j.learninstruc.2026.102462",
-    "abstract": "Background Supporting lasting learning is a central goal in education, particularly in schools where long-term retention is crucial for students' academic success. Generative learning helps construct meaningful mental representations, while retrieval practice supports consolidation and long-term retention. Combining both strategies may foster learning; however, research remains scarce. Aims We investigated how combining generative activities and retrieval practice affects students' conceptual kn",
-    "keywords": [
-      "Generative grammar",
-      "Construct (python library)",
-      "Class (philosophy)",
-      "Quality (philosophy)",
-      "Meaningful learning"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.learninstruc.2026.102462",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T23:47:44.591763"
-  },
-  {
-    "id": "https://openalex.org/W7212759903",
-    "title": "Ethical legitimacy and pedagogical activation: generational sensemaking of GenAI in language teaching",
-    "authors": [
-      "Sun Qian",
-      "Heng Zhang",
-      "Li Ruyang",
-      "Hedi Ye"
-    ],
-    "journal": "ETR&D-Educational Technology Research and Development",
-    "jif": 4.2,
-    "published_date": "2026-09-14",
-    "doi": "10.1007/s11423-026-10712-0",
-    "url": "https://doi.org/10.1007/s11423-026-10712-0",
-    "abstract": "",
-    "keywords": [
-      "Sensemaking",
-      "Competence (human resources)",
-      "Legitimacy",
-      "Legitimation",
-      "Discipline"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T23:47:51.598121"
-  },
-  {
-    "id": "https://openalex.org/W7212817631",
-    "title": "A meta-analysis of English proficiency and academic achievement in English-medium instruction",
-    "authors": [
-      "Doğan Yüksel"
-    ],
-    "journal": "Journal of English For Academic Purposes",
-    "jif": 3.4,
-    "published_date": "2026-09-14",
-    "doi": "10.1016/j.jeap.2026.101781",
-    "url": "https://doi.org/10.1016/j.jeap.2026.101781",
-    "abstract": "English-medium instruction (EMI) has expanded on the assumption that students’ English proficiency underpins their academic success, yet primary evidence is strikingly inconsistent. This study reports a random-effects correlational meta-analysis of the zero-order association between English proficiency and academic achievement across 29 studies ( N = 8396) in EMI higher education in six country/context groupings, with every effect size verified against its primary report and the evidence base cu",
-    "keywords": [
-      "Language proficiency",
-      "Academic achievement",
-      "Association (psychology)",
-      "Limited English proficiency",
-      "English for academic purposes"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.jeap.2026.101781",
-    "cited_by_count": 0,
-    "type": "review",
-    "fetched_at": "2026-09-15T23:48:02.085933"
-  },
-  {
-    "id": "https://openalex.org/W7213190504",
-    "title": "Teaching practices for incorporating sustainability into industrial engineering curriculum: a systemic and strategic approach",
-    "authors": [
-      "Jeffson Veríssimo de Oliveira",
-      "Daniel Pacheco Lacerda",
-      "Lucila Maria de Souza Campos"
-    ],
-    "journal": "International Journal of Sustainability In Higher Education",
-    "jif": 3.4,
-    "published_date": "2026-09-14",
-    "doi": "10.1108/ijshe-08-2025-1015",
-    "url": "https://doi.org/10.1108/ijshe-08-2025-1015",
-    "abstract": "Purpose Higher education institutions (HEIs) play a significant role in achieving the Sustainable Development Goals (SDGs). To incorporate sustainability into engineering education, many HEIs promote the development of pedagogical strategies and the application of teaching practices. This study aims to identify teaching practices applied in the engineering curriculum and propose a prioritisation model for industrial engineering (IE) courses based on the degree of importance and the causal relati",
-    "keywords": [
-      "Sustainability",
-      "Curriculum",
-      "Sustainable development",
-      "Engineering education",
-      "Field (mathematics)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T23:48:05.609731"
-  },
-  {
-    "id": "https://openalex.org/W7212769419",
-    "title": "Enhancing Students’ Argumentation Skills: Comparing Generative AI with Peer Support",
-    "authors": [
-      "Xiaoming Shi",
-      "Chao‐Qing Dai"
-    ],
-    "journal": "Science & Education",
-    "jif": 2.5,
-    "published_date": "2026-09-14",
-    "doi": "10.1007/s11191-026-00784-y",
-    "url": "https://doi.org/10.1007/s11191-026-00784-y",
-    "abstract": "",
-    "keywords": [
-      "Argumentation theory",
-      "Affordance",
-      "Argument (complex analysis)",
-      "Dialogic",
-      "Generative grammar"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T23:48:13.748454"
-  },
-  {
-    "id": "https://openalex.org/W7213009775",
-    "title": "Evaluating Argumentation Quality with Regard to Genetic Testing: Insights from College Students",
-    "authors": [
-      "Hadar Vinograd-Byk",
-      "Merav Siani",
-      "Orit Ben‐Zvi Assaraf"
-    ],
-    "journal": "Science & Education",
-    "jif": 2.5,
-    "published_date": "2026-09-14",
-    "doi": "10.1007/s11191-026-00782-0",
-    "url": "https://doi.org/10.1007/s11191-026-00782-0",
-    "abstract": "",
-    "keywords": [
-      "Argumentation theory",
-      "Context (archaeology)",
-      "Argument (complex analysis)",
-      "Quality (philosophy)",
-      "Construct (python library)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T23:48:13.748470"
-  },
-  {
-    "id": "https://openalex.org/W7212618023",
-    "title": "Rapid response to unexpected instructional changes: SRL online training programme for secondary schools",
-    "authors": [
-      "Anat Cohen",
-      "G S Cohen",
-      "Orit Ezra",
-      "Hagit Gabbay",
-      "Danny Glick"
-    ],
-    "journal": "Technology Pedagogy and Education",
-    "jif": 2.5,
-    "published_date": "2026-09-14",
-    "doi": "10.1080/1475939x.2026.2726239",
-    "url": "https://doi.org/10.1080/1475939x.2026.2726239",
-    "abstract": "",
-    "keywords": [
-      "Electronic learning",
-      "Technology integration",
-      "Qualitative research",
-      "Educational technology",
-      "Computer-Assisted Instruction"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1080/1475939x.2026.2726239",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T23:48:14.628896"
-  },
-  {
-    "id": "https://openalex.org/W7212601470",
-    "title": "Why should I leave? - The development of teacher attrition intentions in Dutch secondary schools",
-    "authors": [
-      "Neline de Jong-Kroon",
-      "Emmy Vrieling",
-      "Marjan Vermeulen"
-    ],
-    "journal": "International Journal of Educational Research",
-    "jif": 2.5,
-    "published_date": "2026-09-14",
-    "doi": "10.1016/j.ijer.2026.103119",
-    "url": "https://doi.org/10.1016/j.ijer.2026.103119",
-    "abstract": "Teacher attrition is a major challenge for secondary education as it threatens school stability and the continuity of high-quality teaching. Drawing on the Job Demands-Resources (JD-R) model, the development of secondary teachers’ attrition intentions over time and the school-level job demands and resources associated with these developments were examined in a qualitative longitudinal follow-up interview study. Twelve Dutch secondary school teachers who had previously reported high attrition int",
-    "keywords": [
-      "Attrition",
-      "Workload",
-      "Qualitative research",
-      "Narrative",
-      "Unintended consequences"
-    ],
-    "open_access": true,
-    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0883035526001904/pdf",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T23:48:15.640967"
-  },
-  {
-    "id": "https://openalex.org/W7213141479",
-    "title": "Profiles of academic burnout: A person-oriented analysis among primary school students in China",
-    "authors": [
-      "Ruijun Song",
-      "Linli Zhu",
-      "Wangcheng Wang",
-      "Xichen Qin",
-      "Jingjing Yang"
-    ],
-    "journal": "International Journal of Educational Research",
-    "jif": 2.5,
-    "published_date": "2026-09-14",
-    "doi": "10.1016/j.ijer.2026.103116",
-    "url": "https://doi.org/10.1016/j.ijer.2026.103116",
-    "abstract": "A substantial body of research has demonstrated that academic burnout is negatively associated with students’ academic and psychosocial adjustment. However, limited attention has been given to differentiating primary school students based on dimensions of academic burnout through a person-centered approach. This study utilized latent profile analysis to identify distinct academic burnout profiles and examine the roles of meaning in life and academic achievement. The study involved a sample of 96",
-    "keywords": [
-      "Burnout",
-      "Meaning (existential)",
-      "Academic achievement",
-      "China",
-      "Psychosocial"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.ijer.2026.103116",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T23:48:15.641016"
-  },
-  {
-    "id": "https://openalex.org/W7212442482",
-    "title": "The impact of immersive 360-degree virtual reality via head-mounted displays on motivation and attitudes in secondary science education: a longitudinal quasi-experimental study",
-    "authors": [
-      "Masoud Akbari",
-      "Abolghasem Yaghoobi",
-      "Afshin Afzali",
-      "Hossein Zangeneh",
-      "Kambiz Karimi"
-    ],
-    "journal": "Education and Information Technologies",
-    "jif": 5.4,
-    "published_date": "2026-09-14",
-    "doi": "10.1007/s10639-026-14151-5",
-    "url": "https://doi.org/10.1007/s10639-026-14151-5",
-    "abstract": "",
-    "keywords": [
-      "Longitudinal study",
-      "Virtual reality",
-      "Educational technology",
-      "Electronic learning",
-      "Computer-Assisted Instruction"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T00:02:51.891571"
-  },
-  {
-    "id": "https://openalex.org/W7212437010",
-    "title": "Higher education students’ perceptions of the sustainable development goals in Taiwan: a survey of knowledge, attitudes, behaviors, and participation intentions",
-    "authors": [
-      "Kun‐Hung Cheng"
-    ],
-    "journal": "International Journal of Sustainability In Higher Education",
-    "jif": 3.4,
-    "published_date": "2026-09-14",
-    "doi": "10.1108/ijshe-10-2025-1253",
-    "url": "https://doi.org/10.1108/ijshe-10-2025-1253",
-    "abstract": "Purpose This study aims to examine Taiwanese higher education students’ perceptions of the Sustainable Development Goals (SDGs) using the knowledge, attitudes, behaviors and intention to participate (KABIP) framework, which builds on the traditional KAP model (knowledge, attitudes and practice) by distinguishing behavioral practice into observable behavior and intention to participate. It also explored how gender and learning background influence these perceptions and how the four constructs int",
-    "keywords": [
-      "Perception",
-      "Sustainability",
-      "Higher education",
-      "Sustainable development",
-      "Poverty"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-15T00:03:12.442802"
   }
 ]
