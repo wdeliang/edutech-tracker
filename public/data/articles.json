@@ -1,5 +1,443 @@
 [
   {
+    "id": "https://openalex.org/W7252938577",
+    "title": "In times of unprecedented change, we can count on the stability of one thing: STEM instructors lecturing",
+    "authors": [
+      "Naneh Apkarian",
+      "Talia LaTona-Tequida",
+      "Estrella Johnson",
+      "Kathleen Melhuish"
+    ],
+    "journal": "International Journal of Stem Education",
+    "jif": 8.0,
+    "published_date": "2026-12-18",
+    "doi": "10.1186/s40594-026-00672-5",
+    "url": "https://doi.org/10.1186/s40594-026-00672-5",
+    "abstract": "Higher education teaching practices, largely unchanged for decades, were substantially disrupted in the spring of 2020 due to the COVID-19 pandemic. On a large scale, instruction shifted to online settings forcing instructors to adapt quickly and modify their practices. During this time, some in higher education believed that instructional practice might fundamentally shift in ways that would be maintained after the crisis had passed; others predicted a return to old practices. In this study, we",
+    "keywords": [
+      "didactic lectures",
+      "instructional practices",
+      "COVID-19 pandemic",
+      "online learning",
+      "chemistry education"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1186/s40594-026-00672-5",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:13:43.453397"
+  },
+  {
+    "id": "https://openalex.org/W7252856933",
+    "title": "Exploring the impact of differences in category use between human and automated raters",
+    "authors": [
+      "Stefanie A. Wind",
+      "Wei Huang"
+    ],
+    "journal": "Assessing Writing",
+    "jif": 5.5,
+    "published_date": "2026-12-18",
+    "doi": "10.1016/j.asw.2026.101155",
+    "url": "https://doi.org/10.1016/j.asw.2026.101155",
+    "abstract": "",
+    "keywords": [
+      "human raters",
+      "scoring patterns",
+      "range restriction",
+      "centrality",
+      "rater reliability"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:13:50.019495"
+  },
+  {
+    "id": "https://openalex.org/W7252944994",
+    "title": "Unpacking the Efficacy of Virtual Simulations for Chemistry Learning: A Three-Level Meta-Analysis of Effects and Moderators",
+    "authors": [
+      "陈洪发",
+      "Peiyao Tian",
+      "Yanhua Fan",
+      "Yunfan Zhao",
+      "Daner Sun"
+    ],
+    "journal": "Journal of Science Education and Technology",
+    "jif": 5.5,
+    "published_date": "2026-12-18",
+    "doi": "10.1007/s10956-026-10378-6",
+    "url": "https://doi.org/10.1007/s10956-026-10378-6",
+    "abstract": "",
+    "keywords": [
+      "virtual simulation",
+      "chemistry learning",
+      "simulation-based training",
+      "learning effectiveness"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "review",
+    "fetched_at": "2026-12-20T00:13:50.911907"
+  },
+  {
+    "id": "https://openalex.org/W7252859921",
+    "title": "Unboxing physics: A journey from intimidation to intrigue in everyday science",
+    "authors": [
+      "Sameena Shah Zaman",
+      "Jamshed Arslan",
+      "Humaira Jamshed"
+    ],
+    "journal": "Innovations In Education and Teaching International",
+    "jif": 4.9,
+    "published_date": "2026-12-18",
+    "doi": "10.1080/14703297.2026.2781312",
+    "url": "https://doi.org/10.1080/14703297.2026.2781312",
+    "abstract": "Undergraduate physics courses can appear inaccessible to non-major students, particularly those from Arts, Humanities, and Social Sciences backgrounds. This scholarship-of-teaching-and-learning examines Physics Unboxed, a context-based, active-learning elective designed to improve conceptual access without presenting as a substitute for a mathematics-intensive physics sequence. Evidence comprised 62 anonymous course-evaluations across three offerings and one post-course interview. In the two Fal",
+    "keywords": [
+      "non-science majors",
+      "active learning",
+      "student perceptions",
+      "course evaluation",
+      "student engagement"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:13:54.163408"
+  },
+  {
+    "id": "https://openalex.org/W7252528915",
+    "title": "Spontaneous Focusing on Numerical Magnitude and its Relation to Mathematics Achievement",
+    "authors": [
+      "Nydia Vurdah",
+      "Léa Chrétien",
+      "Grégoire Borst",
+      "Arnaud Viarouge"
+    ],
+    "journal": "Learning and Instruction",
+    "jif": 4.9,
+    "published_date": "2026-12-18",
+    "doi": "10.1016/j.learninstruc.2026.102522",
+    "url": "https://doi.org/10.1016/j.learninstruc.2026.102522",
+    "abstract": "Background Much research has identified the tendency to spontaneously focus on exact number (SFON) as an important predictor of early and later math abilities in children. However, few studies have examined the tendency to spontaneously focus on number in the context of larger numerosities beyond the subitizing or counting range, or how it compares to the spontaneous focus on other dimensions of magnitude. Aims The present study investigated age-group differences in the tendency to spontaneously",
+    "keywords": [
+      "number magnitude",
+      "spontaneous attention",
+      "mathematics achievement",
+      "number sense"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1016/j.learninstruc.2026.102522",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:13:57.368309"
+  },
+  {
+    "id": "https://openalex.org/W7252921144",
+    "title": "The Colorblind Mirror: Minority Status, Performance and the Value of Growth Mindset in French Higher Education",
+    "authors": [
+      "Kévin Rigaud",
+      "Gábor Orosz",
+      "Aymeric Parant",
+      "Janos Salamon",
+      "Camille Amoura"
+    ],
+    "journal": "Learning and Instruction",
+    "jif": 4.9,
+    "published_date": "2026-12-18",
+    "doi": "10.1016/j.learninstruc.2026.102520",
+    "url": "https://doi.org/10.1016/j.learninstruc.2026.102520",
+    "abstract": "",
+    "keywords": [
+      "growth mindset intervention",
+      "colorblind ideology",
+      "academic performance",
+      "first-generation college students",
+      "academic beliefs"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:13:57.368324"
+  },
+  {
+    "id": "https://openalex.org/W7252938602",
+    "title": "Enhancing Computational Thinking and Academic Achievement With Generative Artificial Intelligence and Personalized Recommendations",
+    "authors": [
+      "Longjiang Guo",
+      "Guowei Liu",
+      "Bin Jing",
+      "Jie Yang",
+      "Hongliang Ma"
+    ],
+    "journal": "Journal of Computer Assisted Learning",
+    "jif": 4.6,
+    "published_date": "2026-12-18",
+    "doi": "10.1002/jcal.70399",
+    "url": "https://doi.org/10.1002/jcal.70399",
+    "abstract": "Background Although project‐based learning (PjBL) effectively promotes students' ability development, PjBL often faces implementation challenges due to the difficulty of providing personalized guidance in real classrooms. While generative artificial intelligence (AI) is increasingly used in education, its combined effect with personalized recommendations on enhancing learning engagement, computational thinking (CT), and academic achievement (AA) remains understudied. Objectives This study aims t",
+    "keywords": [
+      "generative AI",
+      "personalized recommendation",
+      "computational thinking",
+      "academic performance",
+      "student engagement"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:01.399102"
+  },
+  {
+    "id": "https://openalex.org/W7252850532",
+    "title": "Different Routes to Differentiated Instruction (DI): Teacher Beliefs and Classroom Practice in Secondary Education",
+    "authors": [
+      "Berber Nadia Langelaan",
+      "Izaak Dekker",
+      "Wouter Smets",
+      "Lisa Gaikhorst"
+    ],
+    "journal": "Teaching and Teacher Education",
+    "jif": 3.9,
+    "published_date": "2026-12-18",
+    "doi": "10.1016/j.tate.2026.105960",
+    "url": "https://doi.org/10.1016/j.tate.2026.105960",
+    "abstract": "Differentiated instruction (DI) is widely promoted, yet its classroom uptake remains uneven. This study explores how 16 secondary school teachers made sense of DI during a school-wide professional development initiative. Drawing on semi-structured interviews, we analyzed the interplay between teachers' reported DI practices and their underlying beliefs. DI enactment varied along two intersecting dimensions: teachers' educational beliefs, ranging from human flourishing to evidence-informed, and t",
+    "keywords": [
+      "differentiated instruction",
+      "teacher beliefs",
+      "teacher professional development",
+      "secondary school teachers",
+      "teaching practice"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1016/j.tate.2026.105960",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:08.247648"
+  },
+  {
+    "id": "https://openalex.org/W7252901881",
+    "title": "Opening Spaces for Critical Digital Literacy Practices for Pre-Service and Current Teachers in Higher Education Courses",
+    "authors": [
+      "Olivia G. Stewart"
+    ],
+    "journal": "Teaching and Teacher Education",
+    "jif": 3.9,
+    "published_date": "2026-12-18",
+    "doi": "10.1016/j.tate.2026.105957",
+    "url": "https://doi.org/10.1016/j.tate.2026.105957",
+    "abstract": "",
+    "keywords": [
+      "critical digital literacy",
+      "critical media literacy",
+      "pre-service teachers",
+      "in-service teachers",
+      "teacher professional development"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:08.247664"
+  },
+  {
+    "id": "https://openalex.org/W7252840592",
+    "title": "Short-Term Boost or Long-Term Gain: Understanding the Value-Added Benefits of Oral Continuation and Peer Interaction on Incidental Vocabulary Learning",
+    "authors": [
+      "Peijian Paul Sun",
+      "Jiayi Zhang",
+      "Menglu Lou"
+    ],
+    "journal": "Language Teaching Research",
+    "jif": 3.8,
+    "published_date": "2026-12-18",
+    "doi": "10.1177/13621688261515013",
+    "url": "https://doi.org/10.1177/13621688261515013",
+    "abstract": "The benefits of continuation tasks on second or foreign language (L2) vocabulary learning have been theoretically and empirically recognised. However, previous research has mainly examined reading-to-writing continuation tasks, whereas reading-to-speaking continuation tasks, referred to as oral continuation tasks, have received less attention. This mixed-methods quasi-experimental study investigated the value-added benefits of oral continuation and adding peer interaction before it for incidenta",
+    "keywords": [
+      "peer interaction",
+      "incidental vocabulary learning",
+      "second language vocabulary",
+      "vocabulary retention",
+      "meaning recall"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:09.970084"
+  },
+  {
+    "id": "https://openalex.org/W7161007855",
+    "title": "Gendered perceptions of group mate contributions to physics lab roles",
+    "authors": [
+      "Matthew Dew",
+      "Andrew Loveridge",
+      "Natasha G. Holmes"
+    ],
+    "journal": "Physical Review Physics Education Research",
+    "jif": 3.6,
+    "published_date": "2026-12-18",
+    "doi": "10.1103/jy3k-z18z",
+    "url": "https://doi.org/10.1103/jy3k-z18z",
+    "abstract": "Recognition is critical to developing students’ physics identity, particularly for students from under-represented backgrounds. Prior research has found that women receive less recognition than men in physics courses. Other work has found that women graduate students report receiving recognition only when they take on roles perceived as feminine, such as note-taking and managing. In this study, we seek to understand how students in introductory and sophomore project-based physics labs perceive c",
+    "keywords": [
+      "gender perception",
+      "group work",
+      "peer contribution",
+      "physics laboratory",
+      "student role"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1103/jy3k-z18z",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:12.451744"
+  },
+  {
+    "id": "https://openalex.org/W7252899335",
+    "title": "What drives students’ intentions to use evaluation strategies in physics problem solving: A perspective from the theory of planned behavior",
+    "authors": [
+      "Mathias Buckinx",
+      "Mieke De Cock",
+      "Tom Schrijvers",
+      "Tinne De Laet"
+    ],
+    "journal": "Physical Review Physics Education Research",
+    "jif": 3.6,
+    "published_date": "2026-12-18",
+    "doi": "10.1103/34nq-f9lm",
+    "url": "https://doi.org/10.1103/34nq-f9lm",
+    "abstract": "Evaluation strategies, such as unit analysis and special-case analysis, are a key component of expert-like physics problem solving, yet students rarely use them spontaneously. While prior research has documented students’’ limited use of these strategies, considerably less is known about why students choose to engage in them. This study applies the Theory of Planned Behavior (TPB) to investigate students’’ intentions and beliefs regarding the use of evaluation strategies in physics problem solvi",
+    "keywords": [
+      "assessment methods",
+      "physics problem solving",
+      "theory of planned behavior",
+      "student intention",
+      "unit analysis"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1103/34nq-f9lm",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:12.451791"
+  },
+  {
+    "id": "https://openalex.org/W7252927641",
+    "title": "Graduate teaching assistant experiences in remote asynchronous and in-person introductory physics laboratories",
+    "authors": [
+      "Erin C. Aji",
+      "Angela M. Kelly"
+    ],
+    "journal": "Physical Review Physics Education Research",
+    "jif": 3.6,
+    "published_date": "2026-12-18",
+    "doi": "10.1103/ng4b-frcr",
+    "url": "https://doi.org/10.1103/ng4b-frcr",
+    "abstract": "This qualitative case study explored the beliefs, experiences, preparation, and teaching practices of graduate teaching assistants (GTAs) teaching in introductory undergraduate physics laboratories. These courses were offered in multiple modes of instruction, including traditional in-person, asynchronous remote hands-on, and studio physics. The conceptual framework was rooted in expectancy-value theory, which suggests that GTA motivation is shaped by both their expectations of teaching success a",
+    "keywords": [
+      "graduate teaching assistants",
+      "introductory physics laboratory",
+      "teaching assistant training",
+      "expectancy-value theory",
+      "teaching practice"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1103/ng4b-frcr",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:12.451819"
+  },
+  {
+    "id": "https://openalex.org/W7252952903",
+    "title": "Academic self-concept and attributions among successful and failing physics olympians",
+    "authors": [
+      "Eva Treiber",
+      "Irene Neumann",
+      "Aiso Heinze"
+    ],
+    "journal": "Physical Review Physics Education Research",
+    "jif": 3.6,
+    "published_date": "2026-12-18",
+    "doi": "10.1103/m8hd-np1v",
+    "url": "https://doi.org/10.1103/m8hd-np1v",
+    "abstract": "Science competitions are a means to promote talented students. But what if talented students fail? The present study examined possible negative effects of not qualifying for the next round (i.e., “failing”) in a science competition among students who participated in the German national selection competition for the International Physics Olympiad. We measured students’ attribution of their result as well as their academic self-concept before and after they learned about their result. Given that t",
+    "keywords": [
+      "academic self-concept",
+      "attribution bias",
+      "self-serving bias",
+      "physics olympiad",
+      "science competitions"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1103/m8hd-np1v",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:12.451843"
+  },
+  {
+    "id": "https://openalex.org/W7252876938",
+    "title": "The Structure and Function of an Asset‐Based Supplemental General Chemistry Course at a Highly Diverse University",
+    "authors": [
+      "Klaudja Caushi",
+      "Tamari Kakhoidze",
+      "Hannah Sevian"
+    ],
+    "journal": "Science Education",
+    "jif": 3.4,
+    "published_date": "2026-12-18",
+    "doi": "10.1002/sce.70121",
+    "url": "https://doi.org/10.1002/sce.70121",
+    "abstract": "Many universities take a “weeding out the weak” approach to general chemistry. While the nation experiences expanding STEM workforce needs, this “gatekeeping” is associated with nearly one‐third of STEM majors switching out of STEM within their first year of a degree program. Substantial disparities occur in who is weeded out, with sorting occurring by race, first‐generation status, immigration status, gender, and socioeconomics. The most common approach to addressing shortcomings in gatekeeper ",
+    "keywords": [
+      "asset-based pedagogy",
+      "general chemistry",
+      "remediation",
+      "student attrition",
+      "first-generation college students"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1002/sce.70121",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:14.921310"
+  },
+  {
+    "id": "https://openalex.org/W7252912549",
+    "title": "Let’s get to know each other and strengthen ties: Self-reported funds of knowledge experiences of preschool teachers working with refugee children",
+    "authors": [
+      "Zeliha Demirci Ünal",
+      "Ayşenur Mumcuoğlu",
+      "Tuba ÖZGÜL",
+      "Elif Naz Altaş",
+      "Hasibe Özlen Demircan"
+    ],
+    "journal": "International Journal of Educational Research",
+    "jif": 2.5,
+    "published_date": "2026-12-18",
+    "doi": "10.1016/j.ijer.2026.103185",
+    "url": "https://doi.org/10.1016/j.ijer.2026.103185",
+    "abstract": "",
+    "keywords": [
+      "funds of knowledge",
+      "preschool teachers",
+      "refugee children",
+      "refugee families",
+      "culturally responsive teaching"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:26.810507"
+  },
+  {
     "id": "https://openalex.org/W7252701685",
     "title": "Embedding UN Sustainable Development Goals into architectural education: an evidence-based hybrid framework from Türkiye",
     "authors": [
@@ -24,6 +462,191 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-12-19T00:57:09.693280"
+  },
+  {
+    "id": "https://openalex.org/W7252817489",
+    "title": "Testing to play: retrieval-gated game design with generative AI in vocabulary learning",
+    "authors": [
+      "Yujong Park"
+    ],
+    "journal": "Innovation In Language Learning and Teaching",
+    "jif": 4.6,
+    "published_date": "2026-12-17",
+    "doi": "10.1080/17501229.2026.2779909",
+    "url": "https://doi.org/10.1080/17501229.2026.2779909",
+    "abstract": "Repeated retrieval supports vocabulary learning, but sustaining learners’ willingness to practice remains a challenge. This Innovative Practice paper describes a retrieval-gated design cycle in which a perfect vocabulary quiz score unlocks a browser-based game and an opportunity to redesign it. The learner proposes changes in everyday language, and a generative AI assistant implements them. Retrieval practice, constructionism and self-determination theory inform the routine, which combines repea",
+    "keywords": [
+      "retrieval practice",
+      "vocabulary acquisition",
+      "game design",
+      "generative AI",
+      "constructionism"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:00.453734"
+  },
+  {
+    "id": "https://openalex.org/W7252826986",
+    "title": "Co-adaptive dynamics in online tutoring: an idiodynamic study of dyadic alignment and divergence",
+    "authors": [
+      "Michael Li",
+      "Huan Huang"
+    ],
+    "journal": "Innovation In Language Learning and Teaching",
+    "jif": 4.6,
+    "published_date": "2026-12-17",
+    "doi": "10.1080/17501229.2026.2775460",
+    "url": "https://doi.org/10.1080/17501229.2026.2775460",
+    "abstract": "Purpose While WTC is recognized as dynamic, how tutors and learners perceive each other's communicative readiness moment-by-moment level during interaction remains a methodological and theoretical blind spot. This study investigates how tutor-learner dyads dynamically co-construct, misread, and renegotiate their perceptions of learner WTC in synchronous online Chinese tutoring.Design/methodology/approach A mixed-methods design centered on the idiodynamic method was employed with four tutor-learn",
+    "keywords": [
+      "willingness to communicate",
+      "online tutoring",
+      "synchronous interaction",
+      "Chinese as a second language",
+      "learner perceptions"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:00.453772"
+  },
+  {
+    "id": "https://openalex.org/W7252821053",
+    "title": "Can Large Language Models Achieve Human‐Level Accuracy in Classroom Dialogue Coding?",
+    "authors": [
+      "Xiaoqing Zhang",
+      "Zengyi Yu",
+      "Mingzi Zhang",
+      "Hao Zheng",
+      "Yifan Pan"
+    ],
+    "journal": "Journal of Computer Assisted Learning",
+    "jif": 4.6,
+    "published_date": "2026-12-17",
+    "doi": "10.1002/jcal.70398",
+    "url": "https://doi.org/10.1002/jcal.70398",
+    "abstract": "Background Classroom dialogue coding supports teaching analysis and improvement, but manual annotation is time‐consuming. Automated systems also struggle to identify the pedagogical functions of classroom dialogue without context. Objectives This study investigates whether the Depth Width Voting Framework (DWVF), a simple technical workflow, can improve the accuracy and stability of large language models (LLMs) in coarse‐grained and fine‐grained classroom dialogue coding through prompt guidance,",
+    "keywords": [
+      "large language models",
+      "automatic annotation",
+      "Flanders Interaction Analysis System",
+      "prompt strategies",
+      "dialogue context"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:01.399179"
+  },
+  {
+    "id": "https://openalex.org/W7252838012",
+    "title": "Developmental Trajectories of Students’ Social-Emotional Competencies Across Grades 4 to 12: Longitudinal Evidence Before and During COVID-19",
+    "authors": [
+      "Yang Caroline Wang"
+    ],
+    "journal": "American Educational Research Journal",
+    "jif": 3.6,
+    "published_date": "2026-12-17",
+    "doi": "10.3102/00028312261511504",
+    "url": "https://doi.org/10.3102/00028312261511504",
+    "abstract": "Using large-scale longitudinal data, we examine developmental trajectories of students’ social-emotional competencies across grades 4–12 and assess how COVID-19 altered these patterns. We analyze survey data from 22,000 students in pre-COVID cohorts (2014–15 to 2017–18) and 27,000 students in COVID-interrupted cohorts (2018–19 to 2021–22) using multilevel growth-curve models for self-management, growth mindset, self-efficacy, and social awareness. Social-emotional competencies did not follow mon",
+    "keywords": [
+      "socioemotional skills",
+      "developmental trajectories",
+      "COVID-19 pandemic",
+      "self-management",
+      "growth mindset"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:11.489941"
+  },
+  {
+    "id": "https://openalex.org/W7252904268",
+    "title": "Projecting Teacher Agency in Global Englishes Language Teaching in Basic Education: Pre‐Service Teachers' Voices From Resource‐Constrained Ecology",
+    "authors": [
+      "Xiaowen Xie",
+      "Jian‐E Peng",
+      "Juntao (Laura) Luo"
+    ],
+    "journal": "European Journal of Education",
+    "jif": 3.6,
+    "published_date": "2026-12-17",
+    "doi": "10.1111/ejed.70987",
+    "url": "https://doi.org/10.1111/ejed.70987",
+    "abstract": "The global spread of English necessitates innovations in English Language Teaching (ELT), yet basic education remains assessment‐driven and oriented towards Standard English, especially in resource‐constrained settings. Global Englishes Language Teaching (GELT) supports multidimensional curriculum innovation, but teacher agency in GELT implementation in resource‐constrained basic education remains underexplored. This qualitative research is based on a top‐tier teacher‐education university in Chi",
+    "keywords": [
+      "teacher agency",
+      "pre-service teachers",
+      "resource-limited settings",
+      "basic education",
+      "English language teaching"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1111/ejed.70987",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:13.377377"
+  },
+  {
+    "id": "https://openalex.org/W7252938174",
+    "title": "Beyond Technology Acceptance: Classroom Contexts and Multiple Pathways to Students' Use of AI for Language Learning",
+    "authors": [
+      "Zhongkai Cao",
+      "Zaihong Zhang"
+    ],
+    "journal": "European Journal of Education",
+    "jif": 3.6,
+    "published_date": "2026-12-17",
+    "doi": "10.1111/ejed.70996",
+    "url": "https://doi.org/10.1111/ejed.70996",
+    "abstract": "This study examines how environmental, cognitive, and agentic factors shape Chinese university students' engagement in AI‐supported language learning. Drawing on Social Cognitive Theory, it integrates teacher support, classroom climate, perceived ease of use, perceived usefulness, intention to use, and actual use within a unified framework. Survey data from 842 undergraduates were analysed using structural equation modelling and fuzzy‐set qualitative comparative analysis. The SEM results showed ",
+    "keywords": [
+      "AI-assisted language learning",
+      "technology acceptance",
+      "teacher support",
+      "classroom climate",
+      "perceived usefulness"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1111/ejed.70996",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:13.377399"
+  },
+  {
+    "id": "https://openalex.org/W7252881820",
+    "title": "Never judge a book by its cover? Understanding employability signals in graduate hiring in China",
+    "authors": [
+      "Huan Li",
+      "Rongwei Li",
+      "Fei Cao"
+    ],
+    "journal": "British Educational Research Journal",
+    "jif": 2.1,
+    "published_date": "2026-12-17",
+    "doi": "10.1002/berj.70326",
+    "url": "https://doi.org/10.1002/berj.70326",
+    "abstract": "Graduate employability has attracted growing academic and policy attention in increasingly difficult labour markets. Yet, much higher education research remains supply‐side in orientation, focusing on the attributes that graduates need to develop rather than on how employers recognise and value them. Addressing this gap, this study examines the signals that Chinese employers commonly prioritise when evaluating graduate job seekers. Drawing on Capital Theory, Signalling Theory and Systemic Identi",
+    "keywords": [
+      "graduate employability",
+      "graduate recruitment",
+      "internships",
+      "appearance",
+      "local embeddedness"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:27.685769"
   },
   {
     "id": "https://openalex.org/W7252706435",
@@ -1014,6 +1637,60 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-12-18T01:03:41.102317"
+  },
+  {
+    "id": "https://openalex.org/W7252407970",
+    "title": "Constrained inference: a cognitive-computational framework for understanding creativity",
+    "authors": [
+      "Nicola Pensiero",
+      "Yin Wang"
+    ],
+    "journal": "Thinking Skills and Creativity",
+    "jif": 4.5,
+    "published_date": "2026-12-15",
+    "doi": "10.1016/j.tsc.2026.102471",
+    "url": "https://doi.org/10.1016/j.tsc.2026.102471",
+    "abstract": "Creative thinking must find, among constructions that grow explosively with the number of elements and the depth of composition, the few that are both novel and coherent, often from sparse clues. Many computational accounts take the elements and their meanings as given, or treat creativity as a sequence of operations: select elements, remap them, combine them. Even those that let the operations interact do not, to our knowledge, formulate all three as probabilistic inference over one nested cons",
+    "keywords": [
+      "creativity",
+      "creative thinking",
+      "constrained inference",
+      "probabilistic inference",
+      "Merge operation"
+    ],
+    "open_access": true,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S1871187126003457/pdf",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:02.316623"
+  },
+  {
+    "id": "https://openalex.org/W7252416084",
+    "title": "Updating accounts for the overlap between critical and creative thinking: Behavioral and EEG evidence",
+    "authors": [
+      "Shuangshuang Li",
+      "Mengting Chen",
+      "Jin Tian",
+      "Jiahui Li"
+    ],
+    "journal": "Thinking Skills and Creativity",
+    "jif": 4.5,
+    "published_date": "2026-12-15",
+    "doi": "10.1016/j.tsc.2026.102473",
+    "url": "https://doi.org/10.1016/j.tsc.2026.102473",
+    "abstract": "",
+    "keywords": [
+      "critical thinking",
+      "creative thinking",
+      "executive function",
+      "working memory updating",
+      "inhibition"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-20T00:14:02.316627"
   },
   {
     "id": "https://openalex.org/W7251691545",
@@ -45909,115 +46586,5 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-09-22T23:54:17.128652"
-  },
-  {
-    "id": "https://openalex.org/W7213900700",
-    "title": "Generative AI feedback in EFL writing instruction: a mixed-methods study on performance, motivation, and self-regulated learning",
-    "authors": [
-      "Weihong Zhou",
-      "Yanlei Yang"
-    ],
-    "journal": "Interactive Learning Environments",
-    "jif": 5.3,
-    "published_date": "2026-09-20",
-    "doi": "10.1080/10494820.2026.2732233",
-    "url": "https://doi.org/10.1080/10494820.2026.2732233",
-    "abstract": "With the rapid development of generative artificial intelligence, AI feedback in EFL writing instruction has gained increasing attention. Grounded in social cognitive theory and self-regulated learning theory, this mixed-methods study compared AI-mediated and teacher-mediated feedback delivery modes and examined their relationships with writing performance, learning motivation, and self-regulated learning among 120 s-year English majors at Henan Normal University. A 16-week quasi-experimental pr",
-    "keywords": [
-      "Mediation",
-      "Context (archaeology)",
-      "Cognition",
-      "Generative grammar",
-      "Thematic analysis"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-22T23:53:48.295856"
-  },
-  {
-    "id": "https://openalex.org/W7213887842",
-    "title": "Constructing higher education on social media: evidence from student content creators in the UK and Estonia",
-    "authors": [
-      "Rille Raaper",
-      "Katrin Tiidenberg",
-      "Mariann Hardey",
-      "Tiina Hiob",
-      "Kerli Kirch Schneider"
-    ],
-    "journal": "Learning Media and Technology",
-    "jif": 3.1,
-    "published_date": "2026-09-20",
-    "doi": "10.1080/17439884.2026.2733023",
-    "url": "https://doi.org/10.1080/17439884.2026.2733023",
-    "abstract": "",
-    "keywords": [
-      "Higher education",
-      "Content analysis",
-      "Qualitative research",
-      "Electronic learning",
-      "Computer-mediated communication"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1080/17439884.2026.2733023",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-22T23:54:12.086376"
-  },
-  {
-    "id": "https://openalex.org/W7213758436",
-    "title": "Unlocking literacy with AI: ChatGPT-supported morphological awareness for word reading and reading comprehension of Turkish second-graders",
-    "authors": [
-      "Halil Ibrahim Öksüz",
-      "Tuğçe Afyoncu",
-      "Seçkin Gök",
-      "Tuğba Yıldırım",
-      "Kasım Yıldırım"
-    ],
-    "journal": "Interactive Learning Environments",
-    "jif": 5.3,
-    "published_date": "2026-09-20",
-    "doi": "10.1080/10494820.2026.2734314",
-    "url": "https://doi.org/10.1080/10494820.2026.2734314",
-    "abstract": "",
-    "keywords": [
-      "Turkish",
-      "Reading comprehension",
-      "Reading (process)",
-      "Comprehension",
-      "Literacy"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-22T00:20:06.989591"
-  },
-  {
-    "id": "https://openalex.org/W7213745927",
-    "title": "In support of collective teacher efficacy: tapping into sources of efficacy in a practitioner inquiry community",
-    "authors": [
-      "Yun-chen Yen",
-      "Rachel Wolkenhauer"
-    ],
-    "journal": "Professional Development In Education",
-    "jif": 3.1,
-    "published_date": "2026-09-20",
-    "doi": "10.1080/19415257.2026.2734909",
-    "url": "https://doi.org/10.1080/19415257.2026.2734909",
-    "abstract": "Recent research has indicated the significance of collective teacher efficacy (CTE), with publications highlighting CTE’s positive association with teachers’ good job- and health-related outcomes. Although teacher professional learning is recognised as a key contributor to the development of CTE, there has not been much investigation into the specific efficacy-shaping sources in professional learning settings. This case study explores sources of CTE in a practitioner inquiry community within a s",
-    "keywords": [
-      "Professional learning community",
-      "General partnership",
-      "Persuasion",
-      "Professional development",
-      "Qualitative research"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1080/19415257.2026.2734909",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-22T00:20:36.880657"
   }
 ]
