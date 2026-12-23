@@ -1,5 +1,278 @@
 [
   {
+    "id": "https://openalex.org/W7253831545",
+    "title": "Navigating the intersection of sustainability practices and university rankings through the lens of signalling theory: a systematic literature review",
+    "authors": [
+      "Hiruni Rathwatta",
+      "Nuwan Gunarathne",
+      "Chalaka Fernando",
+      "W. N. Hettiarachchi"
+    ],
+    "journal": "International Journal of Sustainability In Higher Education",
+    "jif": 3.4,
+    "published_date": "2026-12-22",
+    "doi": "10.1108/ijshe-04-2025-0312",
+    "url": "https://doi.org/10.1108/ijshe-04-2025-0312",
+    "abstract": "Purpose Due to global environmental issues and intense competition, Higher Education Institutions (HEIs) are increasingly adopting costly internal sustainability practices (unobservable quality). HEIs participate in university sustainability rankings as external metrics or observable signals to demonstrate their commitment to external stakeholders. However, this interplay between internal practices and external metrics in the competitive environment remains conceptually underexamined. This paper",
+    "keywords": [
+      "signaling theory",
+      "higher education institutions",
+      "sustainable practices",
+      "costly signaling",
+      "stakeholder perspectives"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "review",
+    "fetched_at": "2026-12-23T01:51:21.034608"
+  },
+  {
+    "id": "https://openalex.org/W7253919555",
+    "title": "The adoption of open educational resources in Spanish universities: faculty practices and institutional alignment with the UNESCO Recommendation on OER",
+    "authors": [
+      "Gema Santos-Hermosa",
+      "Jorge Fuentelsaz Franganillo",
+      "Ana Carballo-Garcia",
+      "Alexandre López‐Borrull",
+      "Rocío Serrano-Vicente"
+    ],
+    "journal": "International Journal of Educational Technology in Higher Education",
+    "jif": 16.7,
+    "published_date": "2026-12-21",
+    "doi": "10.1186/s41239-026-00648-z",
+    "url": "https://doi.org/10.1186/s41239-026-00648-z",
+    "abstract": "This study examines the approach taken to the adoption of Open Educational Resources (OER) in Spanish higher education within the normative framework of the 2019 UNESCO Recommendation on OER. Employing an exploratory and interpretive qualitative research design, the study investigates faculty experiences with OER adoption (creation, reuse, and sharing) and assesses institutional alignment across the Recommendation’s five action areas. Data was gathered by means of semi-structured in-depth interv",
+    "keywords": [
+      "open educational resources",
+      "faculty practices",
+      "institutional alignment",
+      "Spanish universities",
+      "OER reuse"
+    ],
+    "open_access": true,
+    "oa_url": "https://link.springer.com/content/pdf/10.1186/s41239-026-00648-z.pdf",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-23T01:50:41.623437"
+  },
+  {
+    "id": "https://openalex.org/W7253893864",
+    "title": "Calibrating reliance on ChatGPT-mediated written corrective feedback: evidence from individual and dyadic processing in a Jordanian EFL writing classroom",
+    "authors": [
+      "Hesham Abdel Karim Aldamen",
+      "Khuloud Aldamen",
+      "Mohamad Almashour",
+      "Marwan Ali Jarrah"
+    ],
+    "journal": "Computer Assisted Language Learning",
+    "jif": 6.6,
+    "published_date": "2026-12-21",
+    "doi": "10.1080/09588221.2026.2779046",
+    "url": "https://doi.org/10.1080/09588221.2026.2779046",
+    "abstract": "This mixed-methods classroom study examined how feedback source (teacher versus ChatGPT) and processing mode (individual versus dyad) shaped learners’ uptake decisions, revision outcomes, and AI-free performance in tertiary EFL writing. One hundred forty students were assigned to a 2 × 2 design and completed three feedback cycles followed by an AI-free post-test and an AI-free delayed transfer task. Item-anchored analyses linked feedback items to decision logs, revision change units, and outcome",
+    "keywords": [
+      "ChatGPT",
+      "written corrective feedback",
+      "generative AI in language teaching",
+      "EFL writing",
+      "peer feedback"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-23T01:50:48.050352"
+  },
+  {
+    "id": "https://openalex.org/W7253809160",
+    "title": "Immersive virtual reality for occupational safety training: a randomized comparison with lecture-based instruction",
+    "authors": [
+      "Mohammadreza Farrokhnia",
+      "Parastoo Alikhani",
+      "Caiwei Zhu",
+      "Pooya Sabeti",
+      "Mahnaz Dodangeh"
+    ],
+    "journal": "Interactive Learning Environments",
+    "jif": 5.3,
+    "published_date": "2026-12-21",
+    "doi": "10.1080/10494820.2026.2777776",
+    "url": "https://doi.org/10.1080/10494820.2026.2777776",
+    "abstract": "Immersive virtual reality (VR) allows workers to practise hazardous tasks in simulated environments, but evidence that it improves safety knowledge compared with lecture-based instruction remains mixed. This study primarily tested whether VR led to greater post-training knowledge acquisition than lecture-based instruction and, secondarily, explored associations among sense of presence (SoP), engagement, and knowledge within VR. Eighty-one gas-industry workers were randomly assigned to immersive ",
+    "keywords": [
+      "immersive virtual reality",
+      "occupational safety training",
+      "lecture method",
+      "presence",
+      "student engagement"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1080/10494820.2026.2777776",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-23T01:50:54.645490"
+  },
+  {
+    "id": "https://openalex.org/W7253884690",
+    "title": "Enhancing navigation accessibility for visually impaired students in MOOCs through chatbot integration",
+    "authors": [
+      "Nur Afini Natrah Mohd Ashril",
+      "Ken Nee Chee",
+      "Noraffandy Yahaya",
+      "Rafiza Abdul Razak"
+    ],
+    "journal": "Interactive Learning Environments",
+    "jif": 5.3,
+    "published_date": "2026-12-21",
+    "doi": "10.1080/10494820.2026.2769926",
+    "url": "https://doi.org/10.1080/10494820.2026.2769926",
+    "abstract": "MOOCs offer flexible access to education, yet learners who rely on assistive technologies face barriers navigating course structures and content. This study explored the design and learner experience of a voice-based conversational accessibility layer for MOOC navigation among visually impaired secondary school students. An exploratory sequential mixed-methods design comprising three phases. Phase 1 assessed the accessibility needs of 18 students (11 fully blind, 7 partially sighted), revealing ",
+    "keywords": [
+      "MOOCs",
+      "visually impaired students",
+      "chatbots",
+      "voice-based navigation",
+      "assistive technology"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-23T01:50:54.645543"
+  },
+  {
+    "id": "https://openalex.org/W7253907318",
+    "title": "Conceptualizing and measuring AI-guided tour service quality in museums: development and validation of a multidimensional scale in the Chinese context",
+    "authors": [
+      "Ruohan Mao",
+      "Junjie Jiang",
+      "Huijing Yu"
+    ],
+    "journal": "Interactive Learning Environments",
+    "jif": 5.3,
+    "published_date": "2026-12-21",
+    "doi": "10.1080/10494820.2026.2767861",
+    "url": "https://doi.org/10.1080/10494820.2026.2767861",
+    "abstract": "Museums increasingly deploy AI-guided tour services, yet existing evaluation frameworks, developed for human-led or conventional digital guides, cannot capture the distinctive uncertainties of generative AI or the institutional responsibilities of museums as public cultural and informal learning institutions, and no validated instrument currently exists for this purpose. This study develops and validates the Museum AI-Guided Tour Service Quality Scale (MAI-GQS) in the Chinese museum context. Fol",
+    "keywords": [
+      "museum service quality",
+      "generative AI",
+      "scale development",
+      "visitor satisfaction",
+      "tourist loyalty"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-23T01:50:54.645578"
+  },
+  {
+    "id": "https://openalex.org/W7253863520",
+    "title": "From AI dependence to AI agency: a latent transition and network analysis of learners’ responses to multimodal generative AI in EFL learning",
+    "authors": [
+      "Jing Li",
+      "Huiyi Jin"
+    ],
+    "journal": "Innovation In Language Learning and Teaching",
+    "jif": 4.6,
+    "published_date": "2026-12-21",
+    "doi": "10.1080/17501229.2026.2780762",
+    "url": "https://doi.org/10.1080/17501229.2026.2780762",
+    "abstract": "Multimodal GenAI in EFL learning can provide tailored assistance, yet it also raises concerns about cognitive reliance and learner agency. This study examined the relationships among AI literacy, GenAI affordances, student engagement, learner agency, cognitive offloading, and AI trust, as well as changes in learner profiles over time. The participants were 608 Chinese EFL learners from eight colleges and universities, surveyed at two time points (1,216 person-wave observations). Through confirma",
+    "keywords": [
+      "generative AI in education",
+      "EFL learning",
+      "learner agency",
+      "AI literacy",
+      "trust in AI"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-23T01:51:02.806897"
+  },
+  {
+    "id": "https://openalex.org/W7253867500",
+    "title": "How English-as-a-foreign-language teachers judge GenAI-mediated speaking resources: a factorial vignette study of situated instructional decisions",
+    "authors": [
+      "Huican Huo",
+      "Lawrence Jun Zhang"
+    ],
+    "journal": "Innovation In Language Learning and Teaching",
+    "jif": 4.6,
+    "published_date": "2026-12-21",
+    "doi": "10.1080/17501229.2026.2781985",
+    "url": "https://doi.org/10.1080/17501229.2026.2781985",
+    "abstract": "Purpose We examined how teachers of English as a foreign language (EFL) would respond to proposed uses of generative artificial intelligence (GenAI) in speaking lessons.Design/methodology/approach The final sample comprised 144 tertiary EFL teachers recruited through non-probability sampling from 10 institutions in mainland China. In a balanced 2 × 2 × 2 × 2 factorial vignette study, they made 1,142 choices among Use, Redesign, Check, and Withhold. We used multinomial logistic regression to esti",
+    "keywords": [
+      "generative AI",
+      "EFL teachers",
+      "teacher decision-making",
+      "speaking instruction",
+      "AI-generated feedback"
+    ],
+    "open_access": true,
+    "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/17501229.2026.2781985?needAccess=true",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-23T01:51:02.806952"
+  },
+  {
+    "id": "https://openalex.org/W7253818740",
+    "title": "Advancing sustainability through SDG mapping in engineering curriculum",
+    "authors": [
+      "Shivangi Viral Thakker",
+      "Abhijeet Uday Karmarkar",
+      "R. C. Desai"
+    ],
+    "journal": "International Journal of Sustainability In Higher Education",
+    "jif": 3.4,
+    "published_date": "2026-12-21",
+    "doi": "10.1108/ijshe-10-2025-1308",
+    "url": "https://doi.org/10.1108/ijshe-10-2025-1308",
+    "abstract": "Purpose This study aims to advance sustainability integration in engineering education by systematically mapping how various educational dimensions – curriculum, student projects, co-curricular activities and research work – align with the United Nations Sustainable Development Goals (SDGs). The objective is to identify strengths, gaps and opportunities for a more holistic implementation of sustainability principles in technical education. Design/methodology/approach A mixed-method approach was ",
+    "keywords": [
+      "Sustainable Development Goals",
+      "SDG mapping",
+      "engineering education",
+      "sustainability integration",
+      "curriculum alignment"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-23T01:51:21.034752"
+  },
+  {
+    "id": "https://openalex.org/W7253837441",
+    "title": "From scrolling to scrutiny: preservice teachers’ use of social media for instructional planning",
+    "authors": [
+      "Heather Bailie Schock"
+    ],
+    "journal": "Technology Pedagogy and Education",
+    "jif": 2.5,
+    "published_date": "2026-12-21",
+    "doi": "10.1080/1475939x.2026.2775386",
+    "url": "https://doi.org/10.1080/1475939x.2026.2775386",
+    "abstract": "Preservice teachers (PSTs) increasingly use social media to find lesson ideas, yet how they evaluate the credibility and instructional relevance of these resources remains unclear. Grounded in Technological Pedagogical Content Knowledge and critical digital literacy, this mixed-methods study examined the motivations, evaluative practices and digital literacy of 63 elementary PSTs in the United States. Platform-use data were integrated with thematic analysis of 288 open-ended responses. Participa",
+    "keywords": [
+      "pre-service teachers",
+      "social media",
+      "instructional planning",
+      "lesson ideas",
+      "credibility assessment"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-23T01:51:31.071321"
+  },
+  {
     "id": "https://openalex.org/W7252838857",
     "title": "Transformative pedagogies in higher education for sustainable development: a hybrid bibliometric and systematic review",
     "authors": [
@@ -26,6 +299,31 @@
     "cited_by_count": 0,
     "type": "review",
     "fetched_at": "2026-12-21T00:49:45.440495"
+  },
+  {
+    "id": "https://openalex.org/W7253896048",
+    "title": "Mathematics Teachers' Artificial Intelligence Literacy: A Convergent Mixed‐Methods Study",
+    "authors": [
+      "Ahsen Filiz"
+    ],
+    "journal": "Journal of Computer Assisted Learning",
+    "jif": 4.6,
+    "published_date": "2026-12-20",
+    "doi": "10.1002/jcal.70402",
+    "url": "https://doi.org/10.1002/jcal.70402",
+    "abstract": "Background The rapid development of artificial intelligence (AI) technologies can transform teaching and evaluation processes, particularly in mathematics education. In this context, teachers' AI literacy plays a critical role in using AI effectively and ethically. Objective This study aims to determine mathematics teachers' AI literacy levels and examine relationships among the dimensions of awareness, usage, ethics and evaluation. Method The study used a convergent mixed‐methods design. The st",
+    "keywords": [
+      "AI literacy",
+      "mathematics teachers",
+      "AI ethics",
+      "AI-assisted assessment",
+      "teacher professional development"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-23T01:51:03.803785"
   },
   {
     "id": "https://openalex.org/W7253439706",
@@ -80,6 +378,34 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-12-22T02:56:12.750733"
+  },
+  {
+    "id": "https://openalex.org/W7253872696",
+    "title": "The invisible co-author: Negotiating generative AI boundaries in collaborative educational technology research and publication",
+    "authors": [
+      "Linda Corrin",
+      "Christopher Charles Deneen",
+      "Henk Huijser",
+      "Feifei Han"
+    ],
+    "journal": "Australasian Journal of Educational Technology",
+    "jif": 4.2,
+    "published_date": "2026-12-19",
+    "doi": "10.14742/ajet.14501",
+    "url": "https://doi.org/10.14742/ajet.14501",
+    "abstract": "Generative artificial intelligence (AI) is increasingly being used by collaborative research teams in educational technology research, but what happens when a team member makes use of AI without the others’ knowledge and consent? This dilemma can result in serious ethical and quality implications for the research teams, as well as those who publish, read, and cite their works. However, there is currently limited guidance on how teams can have necessary conversations to reach consensus around AI ",
+    "keywords": [
+      "generative AI",
+      "collaborative research teams",
+      "AI use in research",
+      "informed consent",
+      "research ethics"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.14742/ajet.14501",
+    "cited_by_count": 0,
+    "type": "editorial",
+    "fetched_at": "2026-12-23T01:51:07.177376"
   },
   {
     "id": "https://openalex.org/W7253013199",
@@ -45083,591 +45409,5 @@
     "cited_by_count": 0,
     "type": "review",
     "fetched_at": "2026-09-26T00:14:34.215517"
-  },
-  {
-    "id": "https://openalex.org/W7214054393",
-    "title": "The power of varying more than one thing at a time",
-    "authors": [
-      "Lucas Lörch",
-      "Elizabeth Baraff Bonawitz",
-      "Garvin Brod"
-    ],
-    "journal": "Learning and Instruction",
-    "jif": 4.9,
-    "published_date": "2026-09-23",
-    "doi": "10.1016/j.learninstruc.2026.102478",
-    "url": "https://doi.org/10.1016/j.learninstruc.2026.102478",
-    "abstract": "Background Varying one thing at a time (VOTAT) is considered a universal approach for designing informative experiments. Its core idea is that controlled experiments can be designed by manipulating a single variable. However, we show that this single-manipulation heuristic can produce misleading evidence in contexts involving interrelated variables. We argue that varying more than one thing at a time (MOTAT) can be more informative when learners’ prior beliefs render alternative explanations imp",
-    "keywords": [
-      "Heuristic",
-      "SPHERES",
-      "Core (optical fiber)",
-      "Power (physics)",
-      "Test (biology)"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.learninstruc.2026.102478",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-29T01:19:53.868053"
-  },
-  {
-    "id": "https://openalex.org/W7214028483",
-    "title": "Developmental trends in subject length and complexity in Japanese learners’ English writing",
-    "authors": [
-      "Satoru UCHIDA",
-      "Misato USUKURA"
-    ],
-    "journal": "Assessing Writing",
-    "jif": 5.5,
-    "published_date": "2026-09-23",
-    "doi": "10.1016/j.asw.2026.101124",
-    "url": "https://doi.org/10.1016/j.asw.2026.101124",
-    "abstract": "This study investigates developmental changes in grammatical subjects in the English writing of Japanese learners, focusing on subject position as an index of syntactic growth. Previous L2 assessment research has emphasized clausal subordination and global complexity indices; noun phrase complexity has attracted growing attention, but the subject position itself has rarely been isolated as a unit of analysis. Drawing on a longitudinal corpus of 26,399 texts written by 1,086 Japanese high school ",
-    "keywords": [
-      "Subject (documents)",
-      "Error analysis",
-      "Writing system"
-    ],
-    "open_access": true,
-    "oa_url": "https://www.sciencedirect.com/science/article/pii/S1075293526001121/pdf",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-28T00:05:04.182820"
-  },
-  {
-    "id": "https://openalex.org/W7214241015",
-    "title": "Generative AI as a collaborative tool for CLIL lesson planning: a mixed-methods study with EFL teachers",
-    "authors": [
-      "Emrah Cinkara",
-      "Muhammed Emin Yüksel"
-    ],
-    "journal": "Innovation In Language Learning and Teaching",
-    "jif": 4.6,
-    "published_date": "2026-09-23",
-    "doi": "10.1080/17501229.2026.2737360",
-    "url": "https://doi.org/10.1080/17501229.2026.2737360",
-    "abstract": "This mixed-methods study examined how generative artificial intelligence (GenAI) functioned as a collaborative scaffold for Content and Language Integrated Learning (CLIL) lesson planning within a six-week professional development intervention in Türkiye. Six in-service EFL teachers produced 36 CLIL lesson plans across six disciplinary areas represented in the Grade 8 curriculum with GenAI support and reflected on the process through focus-group and stimulated-recall-informed interviews. Twenty-",
-    "keywords": [
-      "Affordance",
-      "Curriculum",
-      "Dependability",
-      "Generative grammar",
-      "Quality (philosophy)"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1080/17501229.2026.2737360",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T00:14:05.814005"
-  },
-  {
-    "id": "https://openalex.org/W7214154793",
-    "title": "Making Innovation Learning Accountable: Intellectual Property Governance and Integrity‐Oriented Judgement in University‐Industry Collaboration",
-    "authors": [
-      "Chuanyu Peng",
-      "Jie Dai",
-      "Li Jin"
-    ],
-    "journal": "European Journal of Education",
-    "jif": 3.6,
-    "published_date": "2026-09-23",
-    "doi": "10.1111/ejed.70884",
-    "url": "https://doi.org/10.1111/ejed.70884",
-    "abstract": "ABSTRACT University‐industry collaboration has become a central way through which higher education seeks to make innovation learning authentic, applied and professionally relevant. Yet the very authenticity of such collaboration changes the institutional condition of learning. When students participate in externally connected projects, incubators, sponsored work, entrepreneurial programmes or technology‐transfer environments, their learning becomes entangled with ownership claims, disclosure rul",
-    "keywords": [
-      "Judgement",
-      "Accountability",
-      "Cognitive reframing",
-      "Intellectual property",
-      "Corporate governance"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1111/ejed.70884",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T00:14:18.762532"
-  },
-  {
-    "id": "https://openalex.org/W7214105071",
-    "title": "Exploring the impact of generative AI chatbot support on students’ collaborative problem-solving in a university entrepreneurship course: insights from an epistemic network analysis",
-    "authors": [
-      "Liucheng Pan",
-      "Yanjie Song",
-      "Shen Ba"
-    ],
-    "journal": "Education and Information Technologies",
-    "jif": 5.4,
-    "published_date": "2026-09-23",
-    "doi": "10.1007/s10639-026-14105-x",
-    "url": "https://doi.org/10.1007/s10639-026-14105-x",
-    "abstract": "",
-    "keywords": [
-      "Chatbot",
-      "Entrepreneurship",
-      "Generative grammar",
-      "Perception",
-      "Collaborative learning"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:06:48.835288"
-  },
-  {
-    "id": "https://openalex.org/W7214073946",
-    "title": "Exploring epistemic vulnerability among university students with compulsive generative AI use based on media effects theory: the role of faith in intuition and inert thinking",
-    "authors": [
-      "Meng Sun",
-      "Jiutong Luo"
-    ],
-    "journal": "Interactive Learning Environments",
-    "jif": 5.3,
-    "published_date": "2026-09-23",
-    "doi": "10.1080/10494820.2026.2737739",
-    "url": "https://doi.org/10.1080/10494820.2026.2737739",
-    "abstract": "",
-    "keywords": [
-      "Intuition",
-      "Generative grammar",
-      "Faith",
-      "Vulnerability (computing)",
-      "Experiential learning"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:06:49.951866"
-  },
-  {
-    "id": "https://openalex.org/W7214114461",
-    "title": "Instructional design of adaptive interactive videos: a quasi-experimental mixed-methods evaluation",
-    "authors": [
-      "Syed Faraz Ahmed",
-      "Yanyan Li",
-      "Adnan Jalil"
-    ],
-    "journal": "Interactive Learning Environments",
-    "jif": 5.3,
-    "published_date": "2026-09-23",
-    "doi": "10.1080/10494820.2026.2724402",
-    "url": "https://doi.org/10.1080/10494820.2026.2724402",
-    "abstract": "",
-    "keywords": [
-      "Instructional design",
-      "Educational technology",
-      "Computer-Assisted Instruction",
-      "Teaching method",
-      "Interactive video"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:06:49.951880"
-  },
-  {
-    "id": "https://openalex.org/W7214106057",
-    "title": "Novice-User immersive VR exposure in primary EFL vocabulary recognition: exploratory field evidence from rural and township settings",
-    "authors": [
-      "XiaCheng Song",
-      "Lu Sun",
-      "Xiaojun Jiang",
-      "Jing Jin",
-      "Liu Nan"
-    ],
-    "journal": "Innovation In Language Learning and Teaching",
-    "jif": 4.6,
-    "published_date": "2026-09-23",
-    "doi": "10.1080/17501229.2026.2731460",
-    "url": "https://doi.org/10.1080/17501229.2026.2731460",
-    "abstract": "",
-    "keywords": [
-      "Vocabulary",
-      "Exploratory research",
-      "Field (mathematics)",
-      "Vocabulary development",
-      "Language acquisition"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:06:58.845815"
-  },
-  {
-    "id": "https://openalex.org/W7214107712",
-    "title": "GatherTown as a scaffold for ESP speaking: supporting low and high achievers in collaborative tasks",
-    "authors": [
-      "Yi-Chien Wu",
-      "Jun Chen Hsieh"
-    ],
-    "journal": "Innovation In Language Learning and Teaching",
-    "jif": 4.6,
-    "published_date": "2026-09-23",
-    "doi": "10.1080/17501229.2026.2737812",
-    "url": "https://doi.org/10.1080/17501229.2026.2737812",
-    "abstract": "",
-    "keywords": [
-      "Scaffold",
-      "Task (project management)",
-      "Collaborative learning",
-      "Teaching method"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:06:58.845825"
-  },
-  {
-    "id": "https://openalex.org/W7214121448",
-    "title": "Evaluating an AI-mediated English conversation system for enhancing junior high school students’ speaking performance and self-efficacy in under-resourced contexts",
-    "authors": [
-      "Xin Zhai",
-      "Siti Nazleen Abdul Rabu"
-    ],
-    "journal": "Innovation In Language Learning and Teaching",
-    "jif": 4.6,
-    "published_date": "2026-09-23",
-    "doi": "10.1080/17501229.2026.2736726",
-    "url": "https://doi.org/10.1080/17501229.2026.2736726",
-    "abstract": "Weak English proficiency is a significant challenge for junior high school students in China’s under-resourced areas, where educational resources are limited, largely due to the historical neglect of speaking instruction. This challenge is further compounded by assessment disparities as English-speaking ability has not been consistently evaluated across regions. While developed regions increasingly adopt integrated English-speaking components in senior high-school entrance exams, under-resourced",
-    "keywords": [
-      "Conversation",
-      "Competence (human resources)",
-      "Empirical research",
-      "Language proficiency",
-      "Qualitative research"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:06:58.846095"
-  },
-  {
-    "id": "https://openalex.org/W7214104258",
-    "title": "Enhancing literacy and numeracy through teacher dashboards and digital personalised learning: an A/B/C test in Kenyan early years education",
-    "authors": [
-      "Chen Sun",
-      "Louis Major",
-      "Rebecca Daltry",
-      "Lazar Obradovic",
-      "Aidan Friedberg"
-    ],
-    "journal": "ETR&D-Educational Technology Research and Development",
-    "jif": 4.2,
-    "published_date": "2026-09-23",
-    "doi": "10.1007/s11423-026-10703-1",
-    "url": "https://doi.org/10.1007/s11423-026-10703-1",
-    "abstract": "Abstract Although research indicates that Digital Personalised Learning (DPL) can improve aspects of early-years literacy and numeracy in low- and middle-income countries (LMICs), it is necessary to determine whether teacher-facing learning analytics dashboards further impact education outcomes. Specifically, there is a need to evaluate different dashboard designs to determine which design features best support pedagogical decision-making, given that evidence on how such dashboards are used in L",
-    "keywords": [
-      "Numeracy",
-      "Dashboard",
-      "Literacy",
-      "Kenya",
-      "Test (biology)"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1007/s11423-026-10703-1",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:07:02.380131"
-  },
-  {
-    "id": "https://openalex.org/W7214107557",
-    "title": "Engagement stability in online learning: can supporting attendance disrupt the Matthew effect?",
-    "authors": [
-      "Aleksandra Getman",
-      "Ксения Адамович",
-      "Marina Pekeleu",
-      "Jamie Costley"
-    ],
-    "journal": "ETR&D-Educational Technology Research and Development",
-    "jif": 4.2,
-    "published_date": "2026-09-23",
-    "doi": "10.1007/s11423-026-10707-x",
-    "url": "https://doi.org/10.1007/s11423-026-10707-x",
-    "abstract": "",
-    "keywords": [
-      "Attendance",
-      "Student engagement",
-      "Asynchronous communication",
-      "Psychological intervention",
-      "Educational technology"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:07:02.380143"
-  },
-  {
-    "id": "https://openalex.org/W7214114212",
-    "title": "A square peg in a round hole: Overqualification as a double-edged sword effect on teachers’ professional development",
-    "authors": [
-      "Guoqiang Pan",
-      "Yuedong Wu"
-    ],
-    "journal": "Teaching and Teacher Education",
-    "jif": 3.9,
-    "published_date": "2026-09-23",
-    "doi": "10.1016/j.tate.2026.105831",
-    "url": "https://doi.org/10.1016/j.tate.2026.105831",
-    "abstract": "",
-    "keywords": [
-      "SWORD",
-      "Square (algebra)",
-      "Professional development",
-      "PEG ratio",
-      "Test (biology)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:07:07.176546"
-  },
-  {
-    "id": "https://openalex.org/W7214084174",
-    "title": "Modeling high school students’ acceptance of GenAI for physics learning via an extended technology acceptance model: Disciplinary beliefs as a distal antecedent",
-    "authors": [
-      "Anonymous"
-    ],
-    "journal": "Physical Review Physics Education Research",
-    "jif": 3.6,
-    "published_date": "2026-09-23",
-    "doi": "10.1103/62m6-lkh7",
-    "url": "https://doi.org/10.1103/62m6-lkh7",
-    "abstract": "",
-    "keywords": [
-      "Antecedent (behavioral psychology)",
-      "Discipline",
-      "Technology acceptance model",
-      "Information technology"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1103/62m6-lkh7",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:07:11.309092"
-  },
-  {
-    "id": "https://openalex.org/W7214073596",
-    "title": "Developing writer identity through authorial voice in EAP writing: A mixed-methods case study of Chinese postgraduates in an Australian university",
-    "authors": [
-      "Ruiqi Hou",
-      "Fengjuan Zhang"
-    ],
-    "journal": "Journal of English For Academic Purposes",
-    "jif": 3.4,
-    "published_date": "2026-09-23",
-    "doi": "10.1016/j.jeap.2026.101762",
-    "url": "https://doi.org/10.1016/j.jeap.2026.101762",
-    "abstract": "This mixed-methods case study examines how five Chinese postgraduate students in an Australian university developed writer identity through EAP writing tasks over one academic year. Drawing on textual analysis of written assignments and semi-structured interviews, it traces changes over time in individual, collective, and depersonalized voice, based on Lehman and Sułkowski’s (2020) framework. The findings suggest uneven patterns of writer identity development, marked by increased individual posi",
-    "keywords": [
-      "Rhetorical question",
-      "English for academic purposes",
-      "Identity (music)",
-      "Academic writing",
-      "Negotiation"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.jeap.2026.101762",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:07:13.259584"
-  },
-  {
-    "id": "https://openalex.org/W7214095681",
-    "title": "Does AI enhance or replace student effort? Examining AI competence, productivity, and cognitive engagement in relation to academic outcomes and SDG 4",
-    "authors": [
-      "Bijin Philip",
-      "Nia Joshy"
-    ],
-    "journal": "International Journal of Sustainability In Higher Education",
-    "jif": 3.4,
-    "published_date": "2026-09-23",
-    "doi": "10.1108/ijshe-12-2025-1595",
-    "url": "https://doi.org/10.1108/ijshe-12-2025-1595",
-    "abstract": "Purpose This study aims to examine how artificial intelligence (AI) competence is associated with university students’ academic productivity, cognitive engagement and academic outcomes within the context of Sustainable Development Goal (SDG) 4 (Quality Education). It investigates whether AI functions primarily as a learning enhancer that supports student effort or as a substitute that may reshape engagement patterns in higher education. Design/methodology/approach This study surveyed 412 Indian ",
-    "keywords": [
-      "Structural equation modeling",
-      "Competence (human resources)",
-      "Higher education",
-      "Academic achievement",
-      "Student engagement"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:07:16.777296"
-  },
-  {
-    "id": "https://openalex.org/W7214120514",
-    "title": "Integrating user behaviour into sustainable urban transformation: machine learning model from university campus",
-    "authors": [
-      "M. Özalp",
-      "Burcu Kısmet",
-      "Birgül Çolakoğlu"
-    ],
-    "journal": "Education and Training",
-    "jif": 3.2,
-    "published_date": "2026-09-23",
-    "doi": "10.1108/et-01-2026-0005",
-    "url": "https://doi.org/10.1108/et-01-2026-0005",
-    "abstract": "Purpose This research proposes a data-driven model situated at the intersection of occupancy, sustainable design and building utilisation. The model is designed to assess the sustainability performance of the existing campus building stock while offering predictive insights for future developments. A university campus was selected as a controlled “micro-city” environment to address the difficulties of collecting consistent city-scale data. The main objective is to demonstrate how occupancy, oper",
-    "keywords": [
-      "Sustainability",
-      "Support vector machine",
-      "Multilayer perceptron",
-      "Random forest",
-      "Decision support system"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:07:19.867217"
-  },
-  {
-    "id": "https://openalex.org/W7214128192",
-    "title": "Learning with playful maps: The role of orienteering on problem-solving skills and environmental awareness of preschool children",
-    "authors": [
-      "Mine Koyuncu Şahin",
-      "İclal Uluışık"
-    ],
-    "journal": "International Journal of Educational Research",
-    "jif": 2.5,
-    "published_date": "2026-09-23",
-    "doi": "10.1016/j.ijer.2026.103114",
-    "url": "https://doi.org/10.1016/j.ijer.2026.103114",
-    "abstract": "This study examined how an eight-week orienteering training affected preschoolers' problem-solving abilities and attitudes toward their environment. An explanatory sequential mixed-method design was used and involved 40 children in a public preschool in Afyonkarahisar, Türkiye, ages 5 to 6. The Children's Attitudes Towards the Environment Scale - Preschool Version (CATES-PV), the Problem Solving Skills Scale (4-7 years) (PSSS), a demographic information form, and an open-ended questionnaire were",
-    "keywords": [
-      "Orienteering",
-      "Wilcoxon signed-rank test",
-      "Scale (ratio)",
-      "Test (biology)",
-      "Likert scale"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.ijer.2026.103114",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:07:26.783441"
-  },
-  {
-    "id": "https://openalex.org/W7214068759",
-    "title": "Primary Mathematics Preservice Teachers’ Reflections on Lesson Study-Inspired Collaborative Planning: A Didactical Suitability Perspective",
-    "authors": [
-      "Dũng Trần",
-      "Giang-Nguyen Nguyen",
-      "Javier Díez-Palomar"
-    ],
-    "journal": "International Journal of Science and Mathematics Education",
-    "jif": 2.1,
-    "published_date": "2026-09-23",
-    "doi": "10.1007/s10763-026-10733-4",
-    "url": "https://doi.org/10.1007/s10763-026-10733-4",
-    "abstract": "Abstract This study investigated primary preservice teachers' (PSTs) reflections on participating in a collaborative planning model inspired by lesson study (LS). The planning model includes collaboratively brainstorming lesson ideas, planning a lesson, discussing a classroom video on the planned content, receiving feedback, revising the lesson, and writing a reflection. PSTs submitted a reflection related to planning, and the data were collected for this study. Thirty-six reflection entries wer",
-    "keywords": [
-      "Brainstorming",
-      "Reflection (computer programming)",
-      "Lesson plan",
-      "Perspective (graphical)",
-      "Argumentation theory"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1007/s10763-026-10733-4",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:07:29.400886"
-  },
-  {
-    "id": "https://openalex.org/W7214128017",
-    "title": "From Content Knowledge to Informal Reasoning: The Mediation of Modeling Competence in Socio-scientific Issues",
-    "authors": [
-      "Chang-Yi Chiang",
-      "Chi‐Jung Sui",
-      "Yu-Hsuan Chien",
-      "Chung-Yi Huang",
-      "Chun‐Yen Chang"
-    ],
-    "journal": "International Journal of Science and Mathematics Education",
-    "jif": 2.1,
-    "published_date": "2026-09-23",
-    "doi": "10.1007/s10763-026-10730-7",
-    "url": "https://doi.org/10.1007/s10763-026-10730-7",
-    "abstract": "Contemporary science education emphasizes the role of content knowledge (CK) in students’ informal reasoning (IR) within socio-scientific issues (SSI). However, students may not automatically apply scientific knowledge when reasoning about complex and open-ended SSI. Drawing on literature on modeling competence (MC), this study examined whether MC, operationalized through students’ modeling practices, statistically mediated the association between foundational scientific CK and science-based IR ",
-    "keywords": [
-      "Competence (human resources)",
-      "Operationalization",
-      "Science education",
-      "Scientific reasoning",
-      "Structural equation modeling"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1007/s10763-026-10730-7",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-25T00:07:29.400947"
-  },
-  {
-    "id": "https://openalex.org/W7214062755",
-    "title": "Sustaining teachers’ epistemic agency in AI-supported instructional design: An exploratory design-based study of a conversational-function approach",
-    "authors": [
-      "Yunying Yang",
-      "Guigen Zhang",
-      "Jinwen Luo",
-      "Shanyun Kuang"
-    ],
-    "journal": "Teaching and Teacher Education",
-    "jif": 3.9,
-    "published_date": "2026-09-23",
-    "doi": "10.1016/j.tate.2026.105826",
-    "url": "https://doi.org/10.1016/j.tate.2026.105826",
-    "abstract": "",
-    "keywords": [
-      "Agency (philosophy)",
-      "Exploratory research",
-      "Higher education",
-      "Exploratory analysis",
-      "Research methodology"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-24T00:05:11.355755"
-  },
-  {
-    "id": "https://openalex.org/W7214063307",
-    "title": "Calibrating self-regulated learning: Convergence and divergence in EFL university teachers' and students’ perceptions in blended learning environments",
-    "authors": [
-      "Yingxuan Li",
-      "Binyu Yang"
-    ],
-    "journal": "Teaching and Teacher Education",
-    "jif": 3.9,
-    "published_date": "2026-09-23",
-    "doi": "10.1016/j.tate.2026.105830",
-    "url": "https://doi.org/10.1016/j.tate.2026.105830",
-    "abstract": "",
-    "keywords": [
-      "Blended learning",
-      "Divergence (linguistics)",
-      "Convergence (economics)",
-      "Perception",
-      "Higher education"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-24T00:05:11.355774"
   }
 ]
