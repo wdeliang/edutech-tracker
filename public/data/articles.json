@@ -1,5 +1,364 @@
 [
   {
+    "id": "https://openalex.org/W7254200073",
+    "title": "Zooming to investigate: An international collaboration between media and communication students at three European universities",
+    "authors": [
+      "Uinsionn Mac Dubhghaill",
+      "Ainara Larrondo Ureta",
+      "Lucia Virostková"
+    ],
+    "journal": "Innovations In Education and Teaching International",
+    "jif": 4.9,
+    "published_date": "2026-12-23",
+    "doi": "10.1080/14703297.2026.2779296",
+    "url": "https://doi.org/10.1080/14703297.2026.2779296",
+    "abstract": "",
+    "keywords": [
+      "international cooperation",
+      "media and communication students",
+      "zooming",
+      "videoconferencing",
+      "distance education"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1080/14703297.2026.2779296",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-25T01:57:50.560249"
+  },
+  {
+    "id": "https://openalex.org/W7254144876",
+    "title": "Reporting and Evaluating Statistical Assumptions: Guidance for Educational Computing Research",
+    "authors": [
+      "Jordan Allison",
+      "Lei Wang"
+    ],
+    "journal": "Journal of Educational Computing Research",
+    "jif": 4.9,
+    "published_date": "2026-12-23",
+    "doi": "10.1177/07356331261516236",
+    "url": "https://doi.org/10.1177/07356331261516236",
+    "abstract": "Quantitative methods such as analysis of variance, analysis of covariance, and regression are widely used in educational computing research, but the assumptions supporting these methods often receive limited attention. Drawing on recurring patterns in the manuscripts we handle, this editorial distinguishes two levels of inferential risk: mismatch between method and design, which requires a change in design or model rather than more careful implementation, and appropriate methods applied without ",
+    "keywords": [
+      "statistical assumptions",
+      "assumption testing",
+      "robust statistical methods",
+      "missing data",
+      "reporting guidelines"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "editorial",
+    "fetched_at": "2026-12-25T01:57:52.742062"
+  },
+  {
+    "id": "https://openalex.org/W7254215843",
+    "title": "Text-To-Image AI as a Shared Representational Resource in CSCL: An Exploratory Study of Collaborative Scientific Visualization",
+    "authors": [
+      "Chen Yao",
+      "Deliang Wang",
+      "Chua Yan Piaw",
+      "Gaowei Chen",
+      "Liru Hu"
+    ],
+    "journal": "Journal of Educational Computing Research",
+    "jif": 4.9,
+    "published_date": "2026-12-23",
+    "doi": "10.1177/07356331261519720",
+    "url": "https://doi.org/10.1177/07356331261519720",
+    "abstract": "Existing research on generative artificial intelligence (AI) in education primarily focuses on text-based applications, leaving its multimodal affordances as a shared representational resource in computer-supported collaborative learning (CSCL) largely unexplored. Therefore, this study employed a process-outcome aligned mixed-methods design to investigate how text-to-image AI impacts socio-cognitive interaction patterns, team-level representational performance, and individual-level learning expe",
+    "keywords": [
+      "text-to-image AI",
+      "generative AI in education",
+      "computer-supported collaborative learning",
+      "multimodal AI",
+      "epistemic network analysis"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-25T01:57:52.742126"
+  },
+  {
+    "id": "https://openalex.org/W7254167570",
+    "title": "Assessing AI-Supported Student Texts: Teachers’ Judgment Accuracy, Source Identification, and Halo Effects",
+    "authors": [
+      "Fynn Junge",
+      "Julian F. Lohmann",
+      "Johanna Fleckenstein",
+      "Stefan Keller",
+      "Jens Møller"
+    ],
+    "journal": "Learning and Instruction",
+    "jif": 4.9,
+    "published_date": "2026-12-23",
+    "doi": "10.1016/j.learninstruc.2026.102524",
+    "url": "https://doi.org/10.1016/j.learninstruc.2026.102524",
+    "abstract": "Background The use of generative artificial intelligence (genAI) in schools and universities poses great challenges, especially for the assessment of students’ texts. Aims Our experimental study deals with the question how teachers assess student texts and their automated revisions improved by an LLM with three different instructions (minimal vs. adaptive vs. didactic). Sample The study was conducted with N = 196 in-service teachers, recruited online. The texts used stem from a large corpus of a",
+    "keywords": [
+      "generative AI",
+      "large language models",
+      "teacher judgment accuracy",
+      "halo effect",
+      "source identification"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1016/j.learninstruc.2026.102524",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-25T01:57:53.480735"
+  },
+  {
+    "id": "https://openalex.org/W7254204368",
+    "title": "Assessing the effectiveness of AI-PKT pedagogy in logistics statistics education: An experimental study",
+    "authors": [
+      "Xiaoling Liu",
+      "Jingxu Dai",
+      "Bing Wang",
+      "Dan Zhao"
+    ],
+    "journal": "Australasian Journal of Educational Technology",
+    "jif": 4.2,
+    "published_date": "2026-12-23",
+    "doi": "10.14742/ajet.10910",
+    "url": "https://doi.org/10.14742/ajet.10910",
+    "abstract": "In the context of industry digitisation and the rise of artificial intelligence (AI), traditional logistics statistics education falls short in developing students’ knowledge transfer and critical thinking. This study developed and implemented the AI-augmented problem-knowledge-tool hierarchical pedagogy (AI-PKT pedagogy) – an AI-enhanced teaching framework structured around problem chain, knowledge network and tool-transfer bridging. This tri-layer design is embedded into a progressive instruct",
+    "keywords": [
+      "artificial intelligence in education",
+      "problem chain",
+      "knowledge networks",
+      "debugging",
+      "multiple linear regression"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.14742/ajet.10910",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-25T01:58:00.277287"
+  },
+  {
+    "id": "https://openalex.org/W7254149816",
+    "title": "Longitudinal Association Between GAI Attitude and Pre-Service Teachers' Career Adaptability: The Role of Future Work Self-Salience and GAI Dependence",
+    "authors": [
+      "Min Zhu",
+      "Haoran Ma",
+      "Qing Zhou",
+      "Jiaqi Chen",
+      "Tao Huang"
+    ],
+    "journal": "Teaching and Teacher Education",
+    "jif": 3.9,
+    "published_date": "2026-12-23",
+    "doi": "10.1016/j.tate.2026.105964",
+    "url": "https://doi.org/10.1016/j.tate.2026.105964",
+    "abstract": "",
+    "keywords": [
+      "generative AI",
+      "pre-service teachers",
+      "career adaptability",
+      "career construction theory",
+      "teacher professional development"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-25T01:58:03.937071"
+  },
+  {
+    "id": "https://openalex.org/W7254164675",
+    "title": "Role Identity Development and Tensions of University Teachers in Pedagogical Change Toward Sustainability Education",
+    "authors": [
+      "Dan Jiang",
+      "Aida Olivia Pereira de Carvalho Guerra",
+      "Tom Kuppens",
+      "Alex Mifsud",
+      "Ángela Taboada"
+    ],
+    "journal": "Teaching and Teacher Education",
+    "jif": 3.9,
+    "published_date": "2026-12-23",
+    "doi": "10.1016/j.tate.2026.105959",
+    "url": "https://doi.org/10.1016/j.tate.2026.105959",
+    "abstract": "",
+    "keywords": [
+      "university faculty",
+      "pedagogical change",
+      "sustainability education",
+      "teacher tensions",
+      "university teaching"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1016/j.tate.2026.105959",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-25T01:58:03.937091"
+  },
+  {
+    "id": "https://openalex.org/W7254200434",
+    "title": "Understanding the measurement properties of physics multiple-choice conceptual instruments under different scoring systems",
+    "authors": [
+      "Brett Ballard",
+      "Elaine Christman",
+      "Gay B. Stewart",
+      "John C. Stewart",
+      "Heather Mei"
+    ],
+    "journal": "Physical Review Physics Education Research",
+    "jif": 3.6,
+    "published_date": "2026-12-23",
+    "doi": "10.1103/b6hk-lqbl",
+    "url": "https://doi.org/10.1103/b6hk-lqbl",
+    "abstract": "This study examines the measurement properties of the Force Concept Inventory ( N = 4187 ), the Force and Motion Conceptual Evaluation ( N = 4689 ), and two Conceptual Survey of Electricity and Magnetism samples ( N = 2280 and N = 4371 ). Most Physics Education Research studies use the simple sum (SS) score, the sum of the dichotomously scored items, to characterize the latent construct measured by the instrument. This study examines the linearity, accuracy, and precision of using this estimate ",
+    "keywords": [
+      "Force Concept Inventory",
+      "Force and Motion Conceptual Evaluation",
+      "Conceptual Survey of Electricity and Magnetism",
+      "scoring system",
+      "2-parameter logistic model"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1103/b6hk-lqbl",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-25T01:58:07.872586"
+  },
+  {
+    "id": "https://openalex.org/W7254193041",
+    "title": "School practice versus scientific experience: does the instructor’s background play a role in pre-service teachers’ views of education sciences?",
+    "authors": [
+      "Thamar Voss",
+      "Jurek Henselmann",
+      "Leila Eve Ferguson"
+    ],
+    "journal": "European Journal of Teacher Education",
+    "jif": 3.1,
+    "published_date": "2026-12-23",
+    "doi": "10.1080/02619768.2026.2783367",
+    "url": "https://doi.org/10.1080/02619768.2026.2783367",
+    "abstract": "",
+    "keywords": [
+      "pre-service teachers",
+      "teacher professional development",
+      "scientific experience",
+      "school practice"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1080/02619768.2026.2783367",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-25T01:58:18.040891"
+  },
+  {
+    "id": "https://openalex.org/W7254153770",
+    "title": "From digital tool adoption to teacher orchestration: professional growth in virtual lab-based physics inquiry",
+    "authors": [
+      "Luwei Bai",
+      "Sara Hennessy",
+      "Alison Twiner"
+    ],
+    "journal": "Professional Development In Education",
+    "jif": 3.1,
+    "published_date": "2026-12-23",
+    "doi": "10.1080/19415257.2026.2782201",
+    "url": "https://doi.org/10.1080/19415257.2026.2782201",
+    "abstract": "Using digital tools for inquiry-based teaching depends not only on teachers’ adoption of the tools but also on how they orchestrate lessons, organising tasks, resources, and classroom talk to support students’ learning. This study followed six upper-secondary physics teachers from five Brazilian public schools through a six-month professional development programme, examining how their orchestration of inquiry lessons using virtual laboratories developed and how this affected classroom dialogue. ",
+    "keywords": [
+      "teacher orchestration",
+      "virtual laboratory",
+      "teacher professional development",
+      "classroom dialogue",
+      "epistemic networks"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1080/19415257.2026.2782201",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-25T01:58:18.807629"
+  },
+  {
+    "id": "https://openalex.org/W7254161584",
+    "title": "Guided Generative AI in University Online Learning: A Mixed‐Methods Study of Task Performance, Engagement and Student Experiences in the UAE",
+    "authors": [
+      "Aizhan Shomotova",
+      "Soumaya Abdellatif",
+      "Ibtissam Guedira"
+    ],
+    "journal": "Journal of Computer Assisted Learning",
+    "jif": 4.6,
+    "published_date": "2026-12-22",
+    "doi": "10.1002/jcal.70403",
+    "url": "https://doi.org/10.1002/jcal.70403",
+    "abstract": "Background Evaluations of generative AI in higher education need to distinguish performance achieved with AI assistance from learning demonstrated independently. Student engagement and AI‐related knowledge are also distinct outcomes that may respond differently to LLM‐supported instruction. Objectives This study examined differences in course‐task performance, AI knowledge and self‐reported online engagement between students completing a guided LLM‐supported lesson and students receiving the sam",
+    "keywords": [
+      "generative AI in higher education",
+      "large language models",
+      "online learning",
+      "student engagement",
+      "task performance"
+    ],
+    "open_access": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jcal.70403",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-25T01:57:57.178281"
+  },
+  {
+    "id": "https://openalex.org/W7254187012",
+    "title": "Professional unlearning and the reconstruction of teacher expertise during literacy reform",
+    "authors": [
+      "Jhanae E. Wingfield"
+    ],
+    "journal": "Professional Development In Education",
+    "jif": 3.1,
+    "published_date": "2026-12-22",
+    "doi": "10.1080/19415257.2026.2782196",
+    "url": "https://doi.org/10.1080/19415257.2026.2782196",
+    "abstract": "Literacy reform is often framed as a process through which teachers learn new instructional practices. Less attention has been given to how educators experience reform when it requires them to question, revise, or relinquish previously valued understandings of effective teaching. Drawing on the concept of professional unlearning, this qualitative case study examined teachers’ experiences during a year-long literacy reform initiative in a K–5 charter school serving a predominantly Black student p",
+    "keywords": [
+      "literacy reform",
+      "teacher expertise",
+      "instructional practices",
+      "teacher learning",
+      "relational trust"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-25T01:58:18.807687"
+  },
+  {
+    "id": "https://openalex.org/W7254162938",
+    "title": "The trust paradox in feedback: Rethinking human‐AI collaboration in higher education",
+    "authors": [
+      "Yuan-Li Tiffany Chiu",
+      "Nashwa Ismail",
+      "Monika Pazio",
+      "Ian Radcliffe"
+    ],
+    "journal": "British Educational Research Journal",
+    "jif": 2.1,
+    "published_date": "2026-12-22",
+    "doi": "10.1002/berj.70339",
+    "url": "https://doi.org/10.1002/berj.70339",
+    "abstract": "Feedback in higher education continues to face challenges, with students often perceiving it as generic or untimely. While feedback is often conceptualised as information transmission, contemporary perspectives position feedback as a dynamic, relational and emotional process that requires active learner engagement and interpretation. Generative artificial intelligence (GenAI) offers opportunities for more efficient and personalised feedback. However, its potential limitations in pedagogical dept",
+    "keywords": [
+      "trust in AI",
+      "generative AI",
+      "AI-generated feedback",
+      "human-AI collaboration",
+      "feedback in higher education"
+    ],
+    "open_access": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/berj.70339",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-25T01:58:21.773433"
+  },
+  {
     "id": "https://openalex.org/W7253988596",
     "title": "Stakeholder-integrated curriculum design for developing student competencies for creative industries: A pedagogical experiment in Kazakhstan",
     "authors": [
@@ -860,6 +1219,27 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-12-22T02:56:12.750733"
+  },
+  {
+    "id": "https://openalex.org/W7253060775",
+    "title": "Book review",
+    "authors": [
+      "Kun Feng",
+      "Yang Yao",
+      "Qiujun Su"
+    ],
+    "journal": "System",
+    "jif": 5.6,
+    "published_date": "2026-12-19",
+    "doi": "10.1016/j.system.2026.104253",
+    "url": "https://doi.org/10.1016/j.system.2026.104253",
+    "abstract": "",
+    "keywords": [],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "book-review",
+    "fetched_at": "2026-12-25T01:57:46.003213"
   },
   {
     "id": "https://openalex.org/W7253872696",
@@ -44517,632 +44897,5 @@
     "cited_by_count": 0,
     "type": "book-review",
     "fetched_at": "2026-09-26T23:59:44.286698"
-  },
-  {
-    "id": "https://openalex.org/W7214326442",
-    "title": "Book review",
-    "authors": [
-      "Yu Kyoung Shin"
-    ],
-    "journal": "System",
-    "jif": 5.6,
-    "published_date": "2026-09-25",
-    "doi": "10.1016/j.system.2026.104156",
-    "url": "https://doi.org/10.1016/j.system.2026.104156",
-    "abstract": "",
-    "keywords": [],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "book-review",
-    "fetched_at": "2026-10-02T01:09:41.886846"
-  },
-  {
-    "id": "https://openalex.org/W7214491074",
-    "title": "Preliminary investigation of personalized next-sentence prediction for EFL writing with authentic context and personalized writing portfolio",
-    "authors": [
-      "Wu‐Yuin Hwang",
-      "Rio Nurtantyana",
-      "Tsung-Wei Lin"
-    ],
-    "journal": "Interactive Learning Environments",
-    "jif": 5.3,
-    "published_date": "2026-09-25",
-    "doi": "10.1080/10494820.2026.2735914",
-    "url": "https://doi.org/10.1080/10494820.2026.2735914",
-    "abstract": "Next-Sentence Prediction (NSP) systems based on LLMs frequently generate generic responses and factual inaccuracies. To address these issues, this preliminary investigation proposes a personalized NSP system for EFL writing assistance that integrates three modules. The Contextual Module processes user images to establish authentic context. The Information Extraction Module uses GraphRAG to retrieve factual knowledge, while the Writing Style Module analyzes historical writing data to match indivi",
-    "keywords": [
-      "Personalization",
-      "Context (archaeology)",
-      "Correctness",
-      "Portfolio",
-      "Style (visual arts)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-28T00:05:06.138300"
-  },
-  {
-    "id": "https://openalex.org/W7214438405",
-    "title": "From care to transformation: University teachers' conceptions of caring and excellent teaching",
-    "authors": [
-      "Anne L. L. Tang",
-      "Julie Rattray",
-      "Jiaying Wang"
-    ],
-    "journal": "British Educational Research Journal",
-    "jif": 2.1,
-    "published_date": "2026-09-25",
-    "doi": "10.1002/berj.70282",
-    "url": "https://doi.org/10.1002/berj.70282",
-    "abstract": "Abstract This phenomenographic study explores the qualitatively different ways university teachers conceptualise the relationship between care and teaching excellence in higher education (HE). Drawing on interviews and teaching narratives from 21 award‐winning or award‐nominated academics in Hong Kong and the United Kingdom, five hierarchical categories of description were identified and organised within an outcome space: (1) care as necessary but not sufficient for excellence; (2) care and exce",
-    "keywords": [
-      "Excellence",
-      "Autonomy",
-      "Rigour",
-      "Phenomenography",
-      "Empowerment"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-28T00:05:34.573262"
-  },
-  {
-    "id": "https://openalex.org/W7214330239",
-    "title": "Effects of digital multimodal composing on Chinese EFL learners’ writing performance: an explanatory sequential mixed-methods study",
-    "authors": [
-      "Zhu Jing",
-      "Omer Hassan Ali Mahfoodh",
-      "Huili Cui"
-    ],
-    "journal": "Computer Assisted Language Learning",
-    "jif": 6.6,
-    "published_date": "2026-09-25",
-    "doi": "10.1080/09588221.2026.2737118",
-    "url": "https://doi.org/10.1080/09588221.2026.2737118",
-    "abstract": "While an increasing body of research has examined the role of digital multimodal composing (DMC) in L2 writing, existing studies have often focused on overall writing outcomes or learners’ perceptions, less is known about how DMC influences specific dimensions of writing performance and how learners experience these changes, particularly in Chinese EFL contexts. Accordingly, the present study adopts a mixed-methods approach to investigate the effects of DMC on multiple dimensions of writing perf",
-    "keywords": [
-      "Control (management)",
-      "Narrative",
-      "Language proficiency",
-      "Qualitative property",
-      "Qualitative research"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:16.584535"
-  },
-  {
-    "id": "https://openalex.org/W7214341911",
-    "title": "Using text-to-speech in second language research and assessment: preliminary results from elicited imitation",
-    "authors": [
-      "Sarah Löber",
-      "Kathy MinHye Kim",
-      "Xiaobin Chen"
-    ],
-    "journal": "Computer Assisted Language Learning",
-    "jif": 6.6,
-    "published_date": "2026-09-25",
-    "doi": "10.1080/09588221.2026.2737122",
-    "url": "https://doi.org/10.1080/09588221.2026.2737122",
-    "abstract": "Text-to-speech (TTS) is a technology widely used in second language learning and testing, for example in the case of learning material creation, pronunciation training, and speaking assessment. Such advances suggest that TTS may also hold great potential for automating performance-based measures of L2 knowledge and proficiency such as the Elicited Imitation (EI) test. However, questions remain about the impact of the technology on validity and fairness and consequently on how learners’ linguisti",
-    "keywords": [
-      "Interlanguage",
-      "Imitation",
-      "Language proficiency",
-      "Second-language acquisition",
-      "Language assessment"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1080/09588221.2026.2737122",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:16.584605"
-  },
-  {
-    "id": "https://openalex.org/W7214276990",
-    "title": "Integrating artificial intelligence in early childhood education: a systematic review of empirical studies",
-    "authors": [
-      "Elif Gonulkirmaz",
-      "Funda Ergüleç"
-    ],
-    "journal": "Interactive Learning Environments",
-    "jif": 5.3,
-    "published_date": "2026-09-25",
-    "doi": "10.1080/10494820.2026.2734311",
-    "url": "https://doi.org/10.1080/10494820.2026.2734311",
-    "abstract": "",
-    "keywords": [
-      "Empirical research",
-      "Early childhood",
-      "Early childhood education",
-      "Empirical evidence"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "review",
-    "fetched_at": "2026-09-26T23:59:22.521923"
-  },
-  {
-    "id": "https://openalex.org/W7214306774",
-    "title": "Bridging pedagogy and computational thinking: a teacher-oriented framework grounded in primary classroom teachers’ experiences",
-    "authors": [
-      "Hatice CÜCÜ",
-      "Funda Dağ"
-    ],
-    "journal": "Journal of Research on Technology In Education",
-    "jif": 5.0,
-    "published_date": "2026-09-25",
-    "doi": "10.1080/15391523.2026.2733047",
-    "url": "https://doi.org/10.1080/15391523.2026.2733047",
-    "abstract": "This qualitative study explores primary classroom teachers’ understandings, instructional practices, and perspectives related to computational thinking (CT). Data were collected through in-depth interviews with 37 teachers. Findings indicate that teachers engage with CT primarily to enhance instructional quality and professional competence; however, their conceptual understanding of CT remains limited and is largely developed through self-directed learning. Instructional practices predominantly ",
-    "keywords": [
-      "Bridging (networking)",
-      "Grounded theory",
-      "Coding (social sciences)",
-      "Multidisciplinary approach",
-      "Qualitative research"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:23.264404"
-  },
-  {
-    "id": "https://openalex.org/W7214345595",
-    "title": "Integrating socio-emotional scaffolding into educational robotics: Effects on classroom climate in heterogeneous lower secondary schools",
-    "authors": [
-      "Rita Cersosimo"
-    ],
-    "journal": "Journal of Research on Technology In Education",
-    "jif": 5.0,
-    "published_date": "2026-09-25",
-    "doi": "10.1080/15391523.2026.2737300",
-    "url": "https://doi.org/10.1080/15391523.2026.2737300",
-    "abstract": "",
-    "keywords": [
-      "Scaffold",
-      "Educational technology",
-      "Technology integration",
-      "Electronic learning",
-      "Teaching method"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1080/15391523.2026.2737300",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:23.264423"
-  },
-  {
-    "id": "https://openalex.org/W7214313320",
-    "title": "Decoloniality in higher education pedagogy: English teachers’ dialogic practices in a Thai university",
-    "authors": [
-      "William F. Perales",
-      "Mark B. Ulla",
-      "Felina P. Espique"
-    ],
-    "journal": "Innovations In Education and Teaching International",
-    "jif": 4.9,
-    "published_date": "2026-09-25",
-    "doi": "10.1080/14703297.2026.2740613",
-    "url": "https://doi.org/10.1080/14703297.2026.2740613",
-    "abstract": "",
-    "keywords": [
-      "Higher education",
-      "Dialogic",
-      "Decoloniality",
-      "Discourse analysis",
-      "Managerialism"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:24.125672"
-  },
-  {
-    "id": "https://openalex.org/W7214351110",
-    "title": "Racial Status Threat and Anti-DEI Efforts in Local School Districts",
-    "authors": [
-      "Melissa Arnold Lyon",
-      "Carolina Snaider",
-      "Ariell Rose Bertrand",
-      "Juli Bak",
-      "Rebecca Jacobsen"
-    ],
-    "journal": "Educational Researcher",
-    "jif": 4.9,
-    "published_date": "2026-09-25",
-    "doi": "10.3102/0013189x261481802",
-    "url": "https://doi.org/10.3102/0013189x261481802",
-    "abstract": "This study draws on political science theory to analyze how perceived status threats to White social dominance influence local educational politics. We examine the relationship between racial status threat (RST) and the rise of anti-diversity, equity, and inclusion (DEI) ideas (contentious school board elections and book challenges) and policies (policy enactments and book bans) in U.S. school districts. RST triggers—demographic changes and Black Lives Matter protests in surrounding communities—",
-    "keywords": [
-      "Dominance (genetics)",
-      "Politics",
-      "Inclusion (mineral)",
-      "Public policy",
-      "Racism"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:25.674848"
-  },
-  {
-    "id": "https://openalex.org/W7214373586",
-    "title": "Teachers’ language-promoting questions in primary classroom discourse: Relations with teacher expectations and student learning",
-    "authors": [
-      "Lena Biele",
-      "Anna Volodina",
-      "Rebecca Höhr",
-      "Birgit Heppt"
-    ],
-    "journal": "Learning and Instruction",
-    "jif": 4.9,
-    "published_date": "2026-09-25",
-    "doi": "10.1016/j.learninstruc.2026.102476",
-    "url": "https://doi.org/10.1016/j.learninstruc.2026.102476",
-    "abstract": "Background Enhancing student learning with the use of cognitively and linguistically challenging questions is considered key for fostering student learning in classroom discourse. Theoretical models suggest that teachers’ use of questions is related to their achievement expectations for students. However, evidence for the interplay of teacher expectations, teacher questions, and student learning is scarce. Aims This study (1) describes the use of teacher questions in whole-classroom discourse, (",
-    "keywords": [
-      "Expectancy theory",
-      "German",
-      "Vocabulary",
-      "Quality (philosophy)",
-      "Teacher quality"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.learninstruc.2026.102476",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:27.455494"
-  },
-  {
-    "id": "https://openalex.org/W7214379100",
-    "title": "Prediction Leads to Increased and Sustained Priming: A Self‐Replication and Extension of Grüter et al. (2021)",
-    "authors": [
-      "Theres Grüter",
-      "Yanxin (Alice) Zhu",
-      "Carrie N. Jackson"
-    ],
-    "journal": "Language Learning",
-    "jif": 4.2,
-    "published_date": "2026-09-25",
-    "doi": "10.1111/lang.70061",
-    "url": "https://doi.org/10.1111/lang.70061",
-    "abstract": "Abstract Active engagement in prediction has been shown to enhance learning across domains. In a small‐scale study, Grüter et al. (2021) found preliminary evidence that engaging second language (L2) learners in a “guessing game” task that required predicting a partner's utterances increased their own production of a grammatical construction (double‐object datives) that was consistently used by that partner. In a preregistered close replication and extension of Grüter et al. (2021), we fully repl",
-    "keywords": [
-      "Task (project management)",
-      "Extension (predicate logic)",
-      "Replicate",
-      "Task analysis",
-      "Replication (statistics)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:35.603750"
-  },
-  {
-    "id": "https://openalex.org/W7214337036",
-    "title": "Beyond academic merit: motivation, sociodemographic, and institutional factors on persistence in teacher education in Chile",
-    "authors": [
-      "Diego Corvalán",
-      "María Beatriz Fernández"
-    ],
-    "journal": "Teaching and Teacher Education",
-    "jif": 3.9,
-    "published_date": "2026-09-25",
-    "doi": "10.1016/j.tate.2026.105840",
-    "url": "https://doi.org/10.1016/j.tate.2026.105840",
-    "abstract": "",
-    "keywords": [
-      "Persistence (discontinuity)",
-      "Teacher education",
-      "Higher education",
-      "Academic achievement",
-      "Trend analysis"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:38.764660"
-  },
-  {
-    "id": "https://openalex.org/W7214361915",
-    "title": "Exploring personal and contextual factors predicting teacher feedback in South Korea: A random forest analysis approach",
-    "authors": [
-      "M Y Kim",
-      "Eun Hye Ham",
-      "Hyejin Kim"
-    ],
-    "journal": "Teaching and Teacher Education",
-    "jif": 3.9,
-    "published_date": "2026-09-25",
-    "doi": "10.1016/j.tate.2026.105842",
-    "url": "https://doi.org/10.1016/j.tate.2026.105842",
-    "abstract": "This study investigated predictors of teachers' enacted feedback frequency, operationalized as two specific feedback behaviors: written feedback on student work and immediate process-level feedback. Using a random forest approach, we analyzed the South Korean cohort of the 2018 Teaching and Learning International Survey. Out of 92 variables encompassing teachers’ personal capacities, instructional practices, classroom ecology, and institutional context, we examined the top 20 predictors distingu",
-    "keywords": [
-      "Operationalization",
-      "Preparedness",
-      "CLARITY",
-      "Perspective (graphical)",
-      "Professional development"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.tate.2026.105842",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:38.764954"
-  },
-  {
-    "id": "https://openalex.org/W7214322769",
-    "title": "Investigating the effect of input modality in L2 integrated writing tasks for academic purposes: A writing product and process approach",
-    "authors": [
-      "Jiayi Dong",
-      "Lianzhen He",
-      "Yang Zhang"
-    ],
-    "journal": "Journal of English For Academic Purposes",
-    "jif": 3.4,
-    "published_date": "2026-09-25",
-    "doi": "10.1016/j.jeap.2026.101783",
-    "url": "https://doi.org/10.1016/j.jeap.2026.101783",
-    "abstract": "",
-    "keywords": [
-      "Modality (human–computer interaction)",
-      "Process (computing)",
-      "Product (mathematics)",
-      "Academic writing",
-      "Writing process"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:44.286720"
-  },
-  {
-    "id": "https://openalex.org/W7214308933",
-    "title": "Preparing teachers for social change: teacher education at a crossroad",
-    "authors": [
-      "Martin Lehrer"
-    ],
-    "journal": "Educational Review",
-    "jif": 3.4,
-    "published_date": "2026-09-25",
-    "doi": "10.1080/00131911.2026.2736429",
-    "url": "https://doi.org/10.1080/00131911.2026.2736429",
-    "abstract": "",
-    "keywords": [
-      "Teacher education",
-      "Student teacher",
-      "Higher education",
-      "Teaching method",
-      "Certificate in Education"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:45.925536"
-  },
-  {
-    "id": "https://openalex.org/W7214328770",
-    "title": "From access and persistence to institutional responsibility: a bibliometric and science-mapping study of first-generation and first-in-family student research in higher education",
-    "authors": [
-      "Steve Springer Laryea",
-      "Jacob Oppong Nkansah",
-      "Joseph Saidu Sesay"
-    ],
-    "journal": "Educational Review",
-    "jif": 3.4,
-    "published_date": "2026-09-25",
-    "doi": "10.1080/00131911.2026.2733179",
-    "url": "https://doi.org/10.1080/00131911.2026.2733179",
-    "abstract": "",
-    "keywords": [
-      "Higher education",
-      "Persistence (discontinuity)",
-      "Trend analysis",
-      "Bibliometrics",
-      "Educational research"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:45.925554"
-  },
-  {
-    "id": "https://openalex.org/W7214353740",
-    "title": "Stewarding Britishness abroad: heritage, aesthetic legitimacy, and educational value in British satellite colleges",
-    "authors": [
-      "John Stewart Clark",
-      "Adam J. Poole"
-    ],
-    "journal": "Educational Review",
-    "jif": 3.4,
-    "published_date": "2026-09-25",
-    "doi": "10.1080/00131911.2026.2733177",
-    "url": "https://doi.org/10.1080/00131911.2026.2733177",
-    "abstract": "",
-    "keywords": [
-      "Britishness",
-      "Value (mathematics)",
-      "Satellite",
-      "Satellite broadcasting",
-      "Educational television"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:45.925561"
-  },
-  {
-    "id": "https://openalex.org/W7214405777",
-    "title": "The role of university and community partnerships in advancing SDGs 4, 11 and 13 in Kenya: a systematic literature review and conceptual framework for action",
-    "authors": [
-      "Acquilina Wafula Nawire",
-      "Vasiliki Kioupi",
-      "George Giannopoulos"
-    ],
-    "journal": "International Journal of Sustainability In Higher Education",
-    "jif": 3.4,
-    "published_date": "2026-09-25",
-    "doi": "10.1108/ijshe-10-2025-1198",
-    "url": "https://doi.org/10.1108/ijshe-10-2025-1198",
-    "abstract": "Purpose The Sustainable Development Goals (SDGs) ought to be achieved by states by 2030. Global South countries and especially Kenya are lagging. This study aims at synthesizing the available literature on university–community partnerships in the Global North and South, exploring their role in advancing the SDGs, analyzing challenges and opportunities and designing a conceptual framework for effective university–community partnerships. Design/methodology/approach This study is based on a systema",
-    "keywords": [
-      "Systematic review",
-      "Conceptual framework",
-      "Sustainability",
-      "Sustainable development",
-      "Inclusion (mineral)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "review",
-    "fetched_at": "2026-09-26T23:59:47.624358"
-  },
-  {
-    "id": "https://openalex.org/W7214327476",
-    "title": "Systematic literature review on aspects of teachers’ personalized continuing professional learning as a new approach to realizing their professionalism",
-    "authors": [
-      "Orit Avidov‐Ungar"
-    ],
-    "journal": "Professional Development In Education",
-    "jif": 3.1,
-    "published_date": "2026-09-25",
-    "doi": "10.1080/19415257.2026.2737790",
-    "url": "https://doi.org/10.1080/19415257.2026.2737790",
-    "abstract": "Traditional, top-down, and standardised professional development (PD) models often fail to foster genuine teacher professionalism, resulting in low instructional impact and compliance-driven engagement due to their neglect of educators’ unique career stages, personal narratives, and motivations. While Personalised Continuing Professional Learning (PCPL) has emerged as a critical alternative, current research remains fragmented, lacking a holistic, evidence-based synthesis of how its diverse dime",
-    "keywords": [
-      "Systematic review",
-      "Accountability",
-      "Autonomy",
-      "Professional development",
-      "Faculty development"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "review",
-    "fetched_at": "2026-09-26T23:59:54.815326"
-  },
-  {
-    "id": "https://openalex.org/W7214303627",
-    "title": "Cognitive load in mathematics assessment: An exploratory study comparing manual, AI-automated, and human-machine collaboration",
-    "authors": [
-      "Hongde Wu",
-      "Weizhong Zhang"
-    ],
-    "journal": "International Journal of Educational Research",
-    "jif": 2.5,
-    "published_date": "2026-09-25",
-    "doi": "10.1016/j.ijer.2026.103128",
-    "url": "https://doi.org/10.1016/j.ijer.2026.103128",
-    "abstract": "Assessing open-ended mathematical tasks imposes significant cognitive demands on teachers, especially in large-scale scoring contexts. As artificial intelligence (AI) tools become more prevalent in educational contexts, it is essential to understand how different assessment approaches influence teachers’ cognitive load and the quality of their evaluative judgments. This exploratory study compared manual, AI-automated, and human-machine collaborative assessment approaches using 300 simulated juni",
-    "keywords": [
-      "Exploratory research",
-      "Cognition",
-      "Cognitive load",
-      "Task (project management)",
-      "Quality (philosophy)"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.ijer.2026.103128",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:57.291815"
-  },
-  {
-    "id": "https://openalex.org/W7214344421",
-    "title": "From flipped classroom quality to student continuance intention: The role of student attitudes and innovativeness",
-    "authors": [
-      "Phuong Hoang Lam",
-      "Tien Hung Nguyen",
-      "Thanh Quang Nguyen"
-    ],
-    "journal": "International Journal of Educational Research",
-    "jif": 2.5,
-    "published_date": "2026-09-25",
-    "doi": "10.1016/j.ijer.2026.103122",
-    "url": "https://doi.org/10.1016/j.ijer.2026.103122",
-    "abstract": "This research uses a Stimulus-Organism-Response framework to examine how five dimensions of flipped classroom quality are associated with student continuance intention through hedonic and utilitarian attitudes. The study also investigates the moderating role of student innovativeness in the relationship between student attitudes and their intention to continue using an advanced pedagogical method. Based on data collected from 263 university students in Vietnam, partial least squares structural e",
-    "keywords": [
-      "Continuance",
-      "Moderation",
-      "Structural equation modeling",
-      "Association (psychology)",
-      "Quality (philosophy)"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.ijer.2026.103122",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:57.291893"
-  },
-  {
-    "id": "https://openalex.org/W7214376616",
-    "title": "The paradox of supervision - A study of students’ agentic opportunities",
-    "authors": [
-      "Lara Aref",
-      "Line Wittek",
-      "Bjørn Stensaker"
-    ],
-    "journal": "International Journal of Educational Research",
-    "jif": 2.5,
-    "published_date": "2026-09-25",
-    "doi": "10.1016/j.ijer.2026.103130",
-    "url": "https://doi.org/10.1016/j.ijer.2026.103130",
-    "abstract": "",
-    "keywords": [
-      "Work (physics)",
-      "Higher education"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:57.291900"
-  },
-  {
-    "id": "https://openalex.org/W7214369168",
-    "title": "Positioning Mathematical Routine Enactments Along the Ritual–Explorative Continuum: The Case of Prospective Teachers’ Fraction Ordering",
-    "authors": [
-      "Jinqing Liu",
-      "‪Merav Weingarden"
-    ],
-    "journal": "International Journal of Science and Mathematics Education",
-    "jif": 2.1,
-    "published_date": "2026-09-25",
-    "doi": "10.1007/s10763-026-10726-3",
-    "url": "https://doi.org/10.1007/s10763-026-10726-3",
-    "abstract": "Abstract Learners may solve the same mathematical task correctly using the same solution strategy while engaging in qualitatively different mathematical participation. Such variation is difficult to identify through correctness-based assessments alone, limiting insights into students’ mathematical learning. Drawing on Sfard’s commognitive framework, this study investigates how three prospective teachers enacted the shared common denominator routine while solving the same fraction-ordering task. ",
-    "keywords": [
-      "Limiting",
-      "Observable",
-      "Task (project management)",
-      "Fraction (chemistry)",
-      "Mathematical model"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1007/s10763-026-10726-3",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-26T23:59:59.788308"
   }
 ]
