@@ -1,128 +1,146 @@
-📅 运行时间：2026-12-25 01:58
-📊 本次新增文章：14 篇
-📚 数据库总文章数：1695 篇
-🔍 查询范围：2026-12-18 至 2026-12-25
+📅 运行时间：2026-12-26 01:54
+📊 本次新增文章：17 篇
+📚 数据库总文章数：1694 篇
+🔍 查询范围：2026-12-19 至 2026-12-26
 
 📊 各期刊新增统计：
 ----------------------------------------
-  • Journal of Educational Computing Research: 2 篇
-  • Teaching and Teacher Education: 2 篇
-  • Professional Development In Education: 2 篇
-  • System: 1 篇
-  • Innovations In Education and Teaching International: 1 篇
-  • Learning and Instruction: 1 篇
+  • Computers & Education: 2 篇
+  • Language Teaching Research: 2 篇
+  • American Educational Research Journal: 2 篇
+  • European Journal of Education: 2 篇
+  • Learning Media and Technology: 2 篇
+  • Assessing Writing: 1 篇
+  • Interactive Learning Environments: 1 篇
   • Journal of Computer Assisted Learning: 1 篇
-  • Australasian Journal of Educational Technology: 1 篇
-  • Physical Review Physics Education Research: 1 篇
-  • European Journal of Teacher Education: 1 篇
-  • British Educational Research Journal: 1 篇
+  • Journal of Research In Science Teaching: 1 篇
+  • Teaching and Teacher Education: 1 篇
+  • Journal of English For Academic Purposes: 1 篇
+  • International Journal of Sustainability In Higher Education: 1 篇
 
 ==================================================
 📝 新增文章详情：
 ==================================================
 
-[1] Book review
-    期刊：System (JIF: 5.6)
-    作者：Kun Feng, Yang Yao, Qiujun Su
-    日期：2026-12-19
-    DOI：https://doi.org/10.1016/j.system.2026.104253
+[1] Empowering creative workflows: Supportive environments and student practice behaviors in animation education under human–AI co-creation
+    期刊：Computers & Education (JIF: 10.5)
+    作者：Ming Liu, Jinho Yim
+    日期：2026-12-22
+    关键词：generative AI in education, animation education, human-AI co-creation, self-determination theory, teacher support
+    DOI：https://doi.org/10.1016/j.compedu.2026.105829
 
-[2] Zooming to investigate: An international collaboration between media and communication students at three European universities
-    期刊：Innovations In Education and Teaching International (JIF: 4.9)
-    作者：Uinsionn Mac Dubhghaill, Ainara Larrondo Ureta, Lucia Virostková
-    日期：2026-12-23
-    关键词：international cooperation, media and communication students, zooming, videoconferencing, distance education
-    DOI：https://doi.org/10.1080/14703297.2026.2779296
+[2] What, not just where: A multimodal embedding approach to visual attention
+    期刊：Computers & Education (JIF: 10.5)
+    作者：Shan Zhang, Christine Wusylko, Do Hyong Koh 等(5人)
+    日期：2026-12-20
+    关键词：visual attention, multimodal embeddings, OpenCLIP, areas of interest, operation span
+    DOI：https://doi.org/10.1016/j.compedu.2026.105824
+
+[3] The impact of delivery mode on test scores, test takers’ processes and experience: Computer-based vs tablet-based writing assessment
+    期刊：Assessing Writing (JIF: 5.5)
+    作者：Sathena Chan, Andrea Révész, Rong Xin 等(4人)
+    日期：2026-12-25
+    关键词：mode of delivery, IELTS, computer-based testing, tablet-based testing, academic writing assessment
+    DOI：https://doi.org/10.1016/j.asw.2026.101154
     🔓 开放获取
 
-[3] Reporting and Evaluating Statistical Assumptions: Guidance for Educational Computing Research
-    期刊：Journal of Educational Computing Research (JIF: 4.9)
-    作者：Jordan Allison, Lei Wang
-    日期：2026-12-23
-    关键词：statistical assumptions, assumption testing, robust statistical methods, missing data, reporting guidelines
-    DOI：https://doi.org/10.1177/07356331261516236
+[4] From learning to intention: a mixed-methods study of technology acceptance following hands-on AI training for professionals
+    期刊：Interactive Learning Environments (JIF: 5.3)
+    作者：Ji‐Eun Lee, Qian Huang, Dinithi N. Jayasekara 等(4人)
+    日期：2026-12-24
+    关键词：technology acceptance, AI training, hands-on training, professional training, intention to use
+    DOI：https://doi.org/10.1080/10494820.2026.2781289
 
-[4] Text-To-Image AI as a Shared Representational Resource in CSCL: An Exploratory Study of Collaborative Scientific Visualization
-    期刊：Journal of Educational Computing Research (JIF: 4.9)
-    作者：Chen Yao, Deliang Wang, Chua Yan Piaw 等(5人)
-    日期：2026-12-23
-    关键词：text-to-image AI, generative AI in education, computer-supported collaborative learning, multimodal AI, epistemic network analysis
-    DOI：https://doi.org/10.1177/07356331261519720
-
-[5] Assessing AI-Supported Student Texts: Teachers’ Judgment Accuracy, Source Identification, and Halo Effects
-    期刊：Learning and Instruction (JIF: 4.9)
-    作者：Fynn Junge, Julian F. Lohmann, Johanna Fleckenstein 等(5人)
-    日期：2026-12-23
-    关键词：generative AI, large language models, teacher judgment accuracy, halo effect, source identification
-    DOI：https://doi.org/10.1016/j.learninstruc.2026.102524
-    🔓 开放获取
-
-[6] Guided Generative AI in University Online Learning: A Mixed‐Methods Study of Task Performance, Engagement and Student Experiences in the UAE
+[5] Learning in the Digital World Assessment Based on Human–Computer Interaction: An Evidence‐Centred Design Approach With Cognitive Diagnostic Assessment
     期刊：Journal of Computer Assisted Learning (JIF: 4.6)
-    作者：Aizhan Shomotova, Soumaya Abdellatif, Ibtissam Guedira
-    日期：2026-12-22
-    关键词：generative AI in higher education, large language models, online learning, student engagement, task performance
-    DOI：https://doi.org/10.1002/jcal.70403
-    🔓 开放获取
-
-[7] Assessing the effectiveness of AI-PKT pedagogy in logistics statistics education: An experimental study
-    期刊：Australasian Journal of Educational Technology (JIF: 4.2)
-    作者：Xiaoling Liu, Jingxu Dai, Bing Wang 等(4人)
+    作者：Xinxin Ma, Min Jian, Xiaopeng Wu 等(5人)
     日期：2026-12-23
-    关键词：artificial intelligence in education, problem chain, knowledge networks, debugging, multiple linear regression
-    DOI：https://doi.org/10.14742/ajet.10910
-    🔓 开放获取
+    关键词：scenario-based assessment, cognitive diagnostic assessment, G-DINA model, Q-matrix, elementary school students
+    DOI：https://doi.org/10.1002/jcal.70410
 
-[8] Longitudinal Association Between GAI Attitude and Pre-Service Teachers' Career Adaptability: The Role of Future Work Self-Salience and GAI Dependence
+[6] “I Started Noticing the Little Things”: Latina Preservice Teachers' Journeys Into STEM Education
+    期刊：Journal of Research In Science Teaching (JIF: 4.5)
+    作者：Victor Kasper, Lama Ziad Jaber
+    日期：2026-12-23
+    关键词：STEM teacher education, underrepresentation of women in STEM, microaggressions, intersectionality, Latinidad
+    DOI：https://doi.org/10.1002/tea.70087
+
+[7] Different Paths to Performance: Psychological Mechanisms Across Teacher Emotional Labor Profiles
     期刊：Teaching and Teacher Education (JIF: 3.9)
-    作者：Min Zhu, Haoran Ma, Qing Zhou 等(5人)
-    日期：2026-12-23
-    关键词：generative AI, pre-service teachers, career adaptability, career construction theory, teacher professional development
-    DOI：https://doi.org/10.1016/j.tate.2026.105964
+    作者：Qinhan Zhang, Huanfang Wang
+    日期：2026-12-24
+    关键词：teacher work performance, emotion regulation, emotional authenticity, emotional suppression, emotional compensation
+    DOI：https://doi.org/10.1016/j.tate.2026.105963
 
-[9] Role Identity Development and Tensions of University Teachers in Pedagogical Change Toward Sustainability Education
-    期刊：Teaching and Teacher Education (JIF: 3.9)
-    作者：Dan Jiang, Aida Olivia Pereira de Carvalho Guerra, Tom Kuppens 等(5人)
+[8] Exploring Personal English-Speaking Development Through an AI Tutor: An Autoethnographic Study
+    期刊：Language Teaching Research (JIF: 3.8)
+    作者：Eda TEKİN
+    日期：2026-12-24
+    关键词：AI tutors, autonomous language learning, AI-generated feedback, speech fluency, vocabulary recall
+    DOI：https://doi.org/10.1177/13621688261508783
+
+[9] The Role of Extramural English and Self-Efficacy in Adolescent Ideal L2 Self and Communicative Intention
+    期刊：Language Teaching Research (JIF: 3.8)
+    作者：Carmen Fernandez-Ortega, Rubén Trigueros, José Manuel Aguilar-Parra 等(4人)
+    日期：2026-12-24
+    关键词：extramural English, self-efficacy, ideal L2 self, communicative intention, willingness to communicate
+    DOI：https://doi.org/10.1177/13621688261515979
+
+[10] Surfacing Insurgent Potentials: Counterinsurgency, Anti-Black Adultism, and Acts of Refusal with Black and Brown Youth in K–12 Schools
+    期刊：American Educational Research Journal (JIF: 3.6)
+    作者：Ryan Oto
     日期：2026-12-23
-    关键词：university faculty, pedagogical change, sustainability education, teacher tensions, university teaching
-    DOI：https://doi.org/10.1016/j.tate.2026.105959
+    关键词：counterinsurgency, Black youth, K-12 schools, anti-Black violence, teacher-student relationship
+    DOI：https://doi.org/10.3102/00028312261513306
+
+[11] Christian Teachers’ Meaning Making in Public School Classrooms
+    期刊：American Educational Research Journal (JIF: 3.6)
+    作者：Heidi Lyn Hadley, Kate R. Johnson, Allison Schoonbeck
+    日期：2026-12-23
+    关键词：religion and education, public school teaching, meaning-making, figured worlds, religious vocation
+    DOI：https://doi.org/10.3102/00028312261513304
+
+[12] Uncovering the Mechanism of AI Literacy and Human‐ AI Trust on Engagement: A Self‐Determination Theory Perspective
+    期刊：European Journal of Education (JIF: 3.6)
+    作者：Difei Jia, Xi Chen
+    日期：2026-12-23
+    关键词：AI literacy, trust in AI, student engagement, self-determination theory, higher-order thinking skills
+    DOI：https://doi.org/10.1111/ejed.71010
     🔓 开放获取
 
-[10] Understanding the measurement properties of physics multiple-choice conceptual instruments under different scoring systems
-    期刊：Physical Review Physics Education Research (JIF: 3.6)
-    作者：Brett Ballard, Elaine Christman, Gay B. Stewart 等(5人)
+[13] Generative AI Output Quality and Perceived Academic Performance Among Students: The Roles of Academic Self‐Efficacy and Cognitive Engagement
+    期刊：European Journal of Education (JIF: 3.6)
+    作者：Anthony Akwesi Owusu, Francis Arthur, Ernestina Larbie 等(5人)
     日期：2026-12-23
-    关键词：Force Concept Inventory, Force and Motion Conceptual Evaluation, Conceptual Survey of Electricity and Magnetism, scoring system, 2-parameter logistic model
-    DOI：https://doi.org/10.1103/b6hk-lqbl
+    关键词：generative AI, perceived academic performance, academic self-efficacy, cognitive engagement, social cognitive theory
+    DOI：https://doi.org/10.1111/ejed.71004
     🔓 开放获取
 
-[11] School practice versus scientific experience: does the instructor’s background play a role in pre-service teachers’ views of education sciences?
-    期刊：European Journal of Teacher Education (JIF: 3.1)
-    作者：Thamar Voss, Jurek Henselmann, Leila Eve Ferguson
+[14] A comparative study of lexical complexity in scientific abstracts and plain language summaries: a case study of earth and space science academic writing
+    期刊：Journal of English For Academic Purposes (JIF: 3.4)
+    作者：Xinghan Xu, Haoran Zhu
+    日期：2026-12-24
+    关键词：plain language summaries, scientific abstracts, lexical complexity, lexical density, lexical diversity
+    DOI：https://doi.org/10.1016/j.jeap.2026.101828
+
+[15] Climate change perceptions among university students in the UAE
+    期刊：International Journal of Sustainability In Higher Education (JIF: 3.4)
+    作者：Steven K. Buigut, Burcu Kapar, Faisal Rana
+    日期：2026-12-25
+    关键词：climate change perception, university students, climate change awareness, gender differences, nationality
+    DOI：https://doi.org/10.1108/ijshe-11-2025-1394
+
+[16] Ecolinguistic analyses of faculty AI guidance: how university websites construct narratives about AI and the environment
+    期刊：Learning Media and Technology (JIF: 3.1)
+    作者：Sae Saem Yoon, Jason Litzenberg
+    日期：2026-12-24
+    关键词：artificial intelligence in higher education, university websites, environmental costs of AI, erasure, neoliberal discourse
+    DOI：https://doi.org/10.1080/17439884.2026.2783487
+
+[17] Promising markets: advocacy groups, business interests, and the emergence of educational electronics in Switzerland
+    期刊：Learning Media and Technology (JIF: 3.1)
+    作者：Geoffroy Legentilhomme, Michael Geiss
     日期：2026-12-23
-    关键词：pre-service teachers, teacher professional development, scientific experience, school practice
-    DOI：https://doi.org/10.1080/02619768.2026.2783367
-    🔓 开放获取
-
-[12] From digital tool adoption to teacher orchestration: professional growth in virtual lab-based physics inquiry
-    期刊：Professional Development In Education (JIF: 3.1)
-    作者：Luwei Bai, Sara Hennessy, Alison Twiner
-    日期：2026-12-23
-    关键词：teacher orchestration, virtual laboratory, teacher professional development, classroom dialogue, epistemic networks
-    DOI：https://doi.org/10.1080/19415257.2026.2782201
-    🔓 开放获取
-
-[13] Professional unlearning and the reconstruction of teacher expertise during literacy reform
-    期刊：Professional Development In Education (JIF: 3.1)
-    作者：Jhanae E. Wingfield
-    日期：2026-12-22
-    关键词：literacy reform, teacher expertise, instructional practices, teacher learning, relational trust
-    DOI：https://doi.org/10.1080/19415257.2026.2782196
-
-[14] The trust paradox in feedback: Rethinking human‐AI collaboration in higher education
-    期刊：British Educational Research Journal (JIF: 2.1)
-    作者：Yuan-Li Tiffany Chiu, Nashwa Ismail, Monika Pazio 等(4人)
-    日期：2026-12-22
-    关键词：trust in AI, generative AI, AI-generated feedback, human-AI collaboration, feedback in higher education
-    DOI：https://doi.org/10.1002/berj.70339
+    关键词：educational technology market, educational electronics, market infrastructure, trade fairs, market standardization
+    DOI：https://doi.org/10.1080/17439884.2026.2783485
     🔓 开放获取
