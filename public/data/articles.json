@@ -1,5 +1,138 @@
 [
   {
+    "id": "https://openalex.org/W7254621311",
+    "title": "When human–AI collaborative teaching backfires: how reduced role identification increases student resistance",
+    "authors": [
+      "Shuhui Gong",
+      "Jian Li",
+      "Xianmei Yu"
+    ],
+    "journal": "Interactive Learning Environments",
+    "jif": 5.3,
+    "published_date": "2026-12-25",
+    "doi": "10.1080/10494820.2026.2784924",
+    "url": "https://doi.org/10.1080/10494820.2026.2784924",
+    "abstract": "",
+    "keywords": [
+      "human-AI collaboration",
+      "AI in teaching",
+      "role identification",
+      "student resistance",
+      "student attitudes toward AI"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-27T01:04:23.395468"
+  },
+  {
+    "id": "https://openalex.org/W7254717825",
+    "title": "Interest Personalisation and Narrative Design in Game‐Based Language Learning",
+    "authors": [
+      "Kevin Palzer",
+      "Jessica Benteler",
+      "Daniel Bodemer"
+    ],
+    "journal": "Journal of Computer Assisted Learning",
+    "jif": 4.6,
+    "published_date": "2026-12-25",
+    "doi": "10.1002/jcal.70407",
+    "url": "https://doi.org/10.1002/jcal.70407",
+    "abstract": "Background Game‐based learning (GBL) is a promising approach to foster engagement by combining playful elements with cognitively demanding tasks. Although narrative design and personalisation have been shown to support immersion, motivation and learning, their unique and combined effects remain unclear. Consequently, there is a need to investigate how narrative design and personalised, interest‐based contexts influence learner engagement and instructional effectiveness. Objectives This study exa",
+    "keywords": [
+      "game-based language learning",
+      "narrative design",
+      "student engagement",
+      "immersion",
+      "motivation"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1002/jcal.70407",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-27T01:04:31.206177"
+  },
+  {
+    "id": "https://openalex.org/W7254515492",
+    "title": "Sharing Wisdom: How an Outsider-Teacher Received the Gift of Situated Knowledge",
+    "authors": [
+      "Jacob S. Bennett"
+    ],
+    "journal": "Teaching and Teacher Education",
+    "jif": 3.9,
+    "published_date": "2026-12-25",
+    "doi": "10.1016/j.tate.2026.105970",
+    "url": "https://doi.org/10.1016/j.tate.2026.105970",
+    "abstract": "Reforming schools toward equity requires that teachers make ethical judgments within complex histories and relationships they may not fully understand. This critical autoethnography examines how such a reality manifested during my fifth year of teaching and first year in a high school within a metropolitan school district. Drawing on Aristotelian phronesis, Black feminist epistemology, and scholarship on insider-outsider positionality, I argue that practical wisdom in schools is relationally con",
+    "keywords": [
+      "situated knowledge",
+      "insider-outsider positionality",
+      "practical wisdom",
+      "Black feminist epistemology",
+      "teacher ethics"
+    ],
+    "open_access": true,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005949/pdf",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-27T01:04:38.770557"
+  },
+  {
+    "id": "https://openalex.org/W7254539480",
+    "title": "Negotiating Professional Identity from Coursework to Practicum: A Positioning Theory Study of Preservice Physical Education Teachers",
+    "authors": [
+      "Lilin Chen",
+      "Bo Shen",
+      "Huanyu Li",
+      "Zhihua Yin",
+      "Chenhao Wu"
+    ],
+    "journal": "Teaching and Teacher Education",
+    "jif": 3.9,
+    "published_date": "2026-12-25",
+    "doi": "10.1016/j.tate.2026.105969",
+    "url": "https://doi.org/10.1016/j.tate.2026.105969",
+    "abstract": "",
+    "keywords": [
+      "professional identity",
+      "pre-service physical education teachers",
+      "positioning theory",
+      "teaching practicum",
+      "teacher professional development"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-27T01:04:38.770574"
+  },
+  {
+    "id": "https://openalex.org/W7254562593",
+    "title": "Teachers' Perceptions of Living Ethical Lives in Their Day-to-Day Activities",
+    "authors": [
+      "Hassan Iddy"
+    ],
+    "journal": "Teaching and Teacher Education",
+    "jif": 3.9,
+    "published_date": "2026-12-25",
+    "doi": "10.1016/j.tate.2026.105972",
+    "url": "https://doi.org/10.1016/j.tate.2026.105972",
+    "abstract": "",
+    "keywords": [
+      "teacher ethics",
+      "ethical living",
+      "secondary school teachers",
+      "professional identity",
+      "moral agency"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-27T01:04:38.770579"
+  },
+  {
     "id": "https://openalex.org/W7160190914",
     "title": "The impact of delivery mode on test scores, test takers’ processes and experience: Computer-based vs tablet-based writing assessment",
     "authors": [
@@ -980,6 +1113,33 @@
     "cited_by_count": 0,
     "type": "review",
     "fetched_at": "2026-12-23T01:51:21.034608"
+  },
+  {
+    "id": "https://openalex.org/W7253865555",
+    "title": "Academic achievement in bilingual vs. monolingual programs: A bias-sensitive meta-analysis",
+    "authors": [
+      "Aurora Hyunjung Lee",
+      "Sara Rodríguez‐Cuadrado",
+      "Carlos Romero-Rivas"
+    ],
+    "journal": "Educational Research Review",
+    "jif": 10.6,
+    "published_date": "2026-12-21",
+    "doi": "10.1016/j.edurev.2026.100886",
+    "url": "https://doi.org/10.1016/j.edurev.2026.100886",
+    "abstract": "Bilingual and multilingual education have expanded rapidly worldwide, yet their impact on academic achievement across subject domains remains contested. This meta-analysis synthesizes evidence comparing academic achievement in bilingual versus monolingual programs across primary and secondary education. We combined a classical random-effects meta-analysis with multilevel robust Bayesian meta-analysis (roBMA) to evaluate the overall association while accounting for heterogeneity, within-study dep",
+    "keywords": [
+      "bilingual education",
+      "multilingual education",
+      "academic performance",
+      "publication bias",
+      "K-12 education"
+    ],
+    "open_access": true,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S1747938X26001259/pdf",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-27T01:04:12.763129"
   },
   {
     "id": "https://openalex.org/W7253954773",
@@ -44639,245 +44799,5 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-09-29T01:20:03.991086"
-  },
-  {
-    "id": "https://openalex.org/W7214651853",
-    "title": "Can incorporating GenAI chatbots into L2 writing instruction promote student agency and writing performance? Insights from a mixed-methods quasi-experimental study",
-    "authors": [
-      "Minlin Zou",
-      "Hayo Reinders",
-      "Weichen Wang"
-    ],
-    "journal": "Computer Assisted Language Learning",
-    "jif": 6.6,
-    "published_date": "2026-09-27",
-    "doi": "10.1080/09588221.2026.2733006",
-    "url": "https://doi.org/10.1080/09588221.2026.2733006",
-    "abstract": "We conducted a mixed-methods quasi-experimental research design to examine the effects of incorporating GenAI into L2 writing instruction on Chinese university English as a foreign language (EFL) learners’ agency and writing performance over the writing course of an academic semester. Participants comprised 116 first-year Chinese EFL undergraduate students recruited from two intact classes at a public university in southern China, and they were assigned to experimental and control groups. During",
-    "keywords": [
-      "Argumentative",
-      "Agency (philosophy)",
-      "Control (management)",
-      "Test (biology)",
-      "Thematic analysis"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-30T00:49:20.381118"
-  },
-  {
-    "id": "https://openalex.org/W7214584245",
-    "title": "Hands-on competencies in a virtual age: a systematic review of psychomotor, affective, and scientific-inquiry skills in K-12 virtual and hands-on science laboratories",
-    "authors": [
-      "Rivan Gestiardi",
-      "Subanji Subanji",
-      "Ainun Nafisah"
-    ],
-    "journal": "Interactive Learning Environments",
-    "jif": 5.3,
-    "published_date": "2026-09-27",
-    "doi": "10.1080/10494820.2026.2736764",
-    "url": "https://doi.org/10.1080/10494820.2026.2736764",
-    "abstract": "School laboratories build more than conceptual knowledge: manual and procedural skill, safe conduct, collaboration, and scientific inquiry. No review has mapped which of these competencies are studied when K-12 laboratories go virtual, how they are measured, and what becomes of them. Following PRISMA 2020, searches of OpenAlex, ERIC, and a Scopus-restricted supplement yielded 132 K-12 studies from 34 countries and territories, all quality-appraised. The evidence is unbalanced: scientific-inquiry",
-    "keywords": [
-      "Psychomotor learning",
-      "Complementarity (molecular biology)",
-      "Competence (human resources)",
-      "Quality (philosophy)",
-      "Conceptual framework"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "review",
-    "fetched_at": "2026-09-30T00:49:28.153374"
-  },
-  {
-    "id": "https://openalex.org/W7214646150",
-    "title": "From online interaction to creativity-related learning dispositions: a three-wave study of psychological need satisfaction",
-    "authors": [
-      "Peng Wang",
-      "Yunan Sun"
-    ],
-    "journal": "Interactive Learning Environments",
-    "jif": 5.3,
-    "published_date": "2026-09-27",
-    "doi": "10.1080/10494820.2026.2734310",
-    "url": "https://doi.org/10.1080/10494820.2026.2734310",
-    "abstract": "Online interaction offers students opportunities to exchange ideas and access learning resources, yet participation alone may not foster creativity-related learning dispositions. Less is known about the motivational experiences that connect learning-oriented digital participation with students' willingness to explore unfamiliar ideas and engage with challenging problems. Drawing on Self-Determination Theory, this study examined whether psychological need satisfaction helps explain the longitudin",
-    "keywords": [
-      "Perspective (graphical)",
-      "Online participation",
-      "Relevance (law)",
-      "Structural equation modeling",
-      "Self-determination theory"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-30T00:49:28.153419"
-  },
-  {
-    "id": "https://openalex.org/W7214581301",
-    "title": "Early-Start Effects in EFL Settings: A Critical Review of Long-Term Evidence Beyond the Primary School Years",
-    "authors": [
-      "Kholoud A Al-Thubaiti"
-    ],
-    "journal": "Language Teaching Research",
-    "jif": 3.8,
-    "published_date": "2026-09-27",
-    "doi": "10.1177/13621688261485475",
-    "url": "https://doi.org/10.1177/13621688261485475",
-    "abstract": "This paper critically reviews long-term evidence on early English instruction in foreign language settings beyond the primary school years. It examines how early-start effects change across the transition to lower-secondary education, later school years, and college-level contexts, and which conditions are associated with their persistence, weakening, or re-emergence. Using a timeline approach, the review synthesizes school-based and post-school evidence across these stages. The findings indicat",
-    "keywords": [
-      "Timeline",
-      "English as a foreign language",
-      "Transition (genetics)",
-      "Foreign language",
-      "Language proficiency"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-30T00:49:50.369924"
-  },
-  {
-    "id": "https://openalex.org/W7214634469",
-    "title": "AI-Informed Digital Literacy for Language Educators: Redefining Core Competencies Through TPACK and SAMR",
-    "authors": [
-      "Di Zou",
-      "Lucas Kohnke"
-    ],
-    "journal": "Language Teaching Research",
-    "jif": 3.8,
-    "published_date": "2026-09-27",
-    "doi": "10.1177/13621688261487632",
-    "url": "https://doi.org/10.1177/13621688261487632",
-    "abstract": "The rapid evolution of generative artificial intelligence (GenAI) has transformed language education, presenting opportunities to enhance efficiency, personalisation and learner engagement. The technologies have also disrupted educators’ conventional roles, necessitating the acquisition of artificial intelligence (AI)-informed digital literacy competencies. This conceptual article explores the integration of GenAI technologies in language education through the lenses of technological pedagogical",
-    "keywords": [
-      "Affordance",
-      "Creativity",
-      "Language acquisition",
-      "Literacy",
-      "Digital literacy"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1177/13621688261487632",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-30T00:49:50.369977"
-  },
-  {
-    "id": "https://openalex.org/W7214679199",
-    "title": "Preservice English Teachers’ Emotions and Identities During Teaching Practicum: A Case Study in China",
-    "authors": [
-      "Jinfen Xu",
-      "Li Xia"
-    ],
-    "journal": "Language Teaching Research",
-    "jif": 3.8,
-    "published_date": "2026-09-27",
-    "doi": "10.1177/13621688261487633",
-    "url": "https://doi.org/10.1177/13621688261487633",
-    "abstract": "This study delves into the intricate emotional experiences of two preservice English teachers and explores how these experiences shape their evolving identities during teaching practicum. Data collection involved reflection logs, semi-structured interviews, casual communications, and tangible artifacts. Findings reveal that preservice English teachers experience a spectrum of emotions during their teaching practicum, which are shaped by primary and secondary appraisals. These emotions play a cru",
-    "keywords": [
-      "Casual",
-      "Nexus (standard)",
-      "Teacher education",
-      "Semi-structured interview",
-      "Reflection (computer programming)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-30T00:49:50.370008"
-  },
-  {
-    "id": "https://openalex.org/W7214531190",
-    "title": "Social humanoid autonomous robots in K–12 schools: a role–evidence–governance framework for distributed instructional capacity",
-    "authors": [
-      "Michael J. Bossé",
-      "Kwaku Adu‐Gyamfi",
-      "Özge Gün",
-      "Daniela Tîrovan",
-      "John Sevier"
-    ],
-    "journal": "Interactive Learning Environments",
-    "jif": 5.3,
-    "published_date": "2026-09-27",
-    "doi": "10.1080/10494820.2026.2739437",
-    "url": "https://doi.org/10.1080/10494820.2026.2739437",
-    "abstract": "",
-    "keywords": [
-      "Humanoid robot",
-      "Robot",
-      "Human–robot interaction",
-      "Social robot",
-      "Educational technology"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-29T01:19:49.619426"
-  },
-  {
-    "id": "https://openalex.org/W7214534869",
-    "title": "Mapping English storytelling in GenAI-enhanced digital multimodal composing: an intervention study",
-    "authors": [
-      "Fatemeh Ranjbaran",
-      "Javad Zare",
-      "Abdullah Ali M. Altamimi"
-    ],
-    "journal": "Innovation In Language Learning and Teaching",
-    "jif": 4.6,
-    "published_date": "2026-09-27",
-    "doi": "10.1080/17501229.2026.2734550",
-    "url": "https://doi.org/10.1080/17501229.2026.2734550",
-    "abstract": "",
-    "keywords": [
-      "Digital storytelling",
-      "Intervention (counseling)",
-      "Multimodality",
-      "Storytelling",
-      "Audio equipment"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-29T01:19:56.709698"
-  },
-  {
-    "id": "https://openalex.org/W7214555504",
-    "title": "Timing matters: exploring the impact of pre- and post-draft rubrics on students’ written assignments",
-    "authors": [
-      "Anastasiya A. Lipnevich",
-      "Ligia Tomazin",
-      "Samuel P. León"
-    ],
-    "journal": "Instructional Science",
-    "jif": 2.1,
-    "published_date": "2026-09-27",
-    "doi": "10.1007/s11251-026-09821-3",
-    "url": "https://doi.org/10.1007/s11251-026-09821-3",
-    "abstract": "",
-    "keywords": [
-      "Rubric",
-      "Eleventh",
-      "Cognition",
-      "Presentation (obstetrics)",
-      "Educational psychology"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-29T01:20:22.342897"
   }
 ]
