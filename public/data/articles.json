@@ -1,5 +1,34 @@
 [
   {
+    "id": "https://openalex.org/W7254793768",
+    "title": "Sustainable actions in Brazilian federal higher education institutions with adherence to the environmental agenda of public administration",
+    "authors": [
+      "Fernando Vieira Cezar",
+      "Luís Carlos Zucatto",
+      "Valéria Garlet",
+      "Lucas Veiga Ávila",
+      "Jordana Marques Kneipp"
+    ],
+    "journal": "International Journal of Sustainability In Higher Education",
+    "jif": 3.4,
+    "published_date": "2026-12-29",
+    "doi": "10.1108/ijshe-01-2026-0168",
+    "url": "https://doi.org/10.1108/ijshe-01-2026-0168",
+    "abstract": "Purpose This study aims to conduct a documentary analysis of the sustainability actions of institutions adhering to the A3P program, to present a list of actions that can be developed by other institutions that have not necessarily adhered to the A3P program and that can consider sustainability as a pillar in management, teaching, research and extension. Design/methodology/approach The analysis was documentary of the management reports that present the sustainable actions carried out by the inst",
+    "keywords": [
+      "sustainability initiatives",
+      "higher education institutions",
+      "environmental management",
+      "Sustainable Development Goals",
+      "federal universities"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-29T04:03:56.442796"
+  },
+  {
     "id": "https://openalex.org/W7254787614",
     "title": "Facilitating university-to-work transition: the role of social support and psychological well-being in graduate employability",
     "authors": [
@@ -25,6 +54,61 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-12-28T01:47:06.122310"
+  },
+  {
+    "id": "https://openalex.org/W7254850574",
+    "title": "Parental educational anxiety and adolescent internalizing problems: The roles of psychological control, resilience, and autonomy support",
+    "authors": [
+      "Haohan Zhao",
+      "Wenchao Lv",
+      "Wencan Li",
+      "Xingchen Zhu"
+    ],
+    "journal": "International Journal of Educational Research",
+    "jif": 2.5,
+    "published_date": "2026-12-27",
+    "doi": "10.1016/j.ijer.2026.103190",
+    "url": "https://doi.org/10.1016/j.ijer.2026.103190",
+    "abstract": "",
+    "keywords": [
+      "adolescent internalizing problems",
+      "psychological control",
+      "psychological resilience",
+      "autonomy support",
+      "parent-adolescent relationships"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-29T04:04:10.181865"
+  },
+  {
+    "id": "https://openalex.org/W7254829777",
+    "title": "Engagement profiles in AI-robot mediated interactions: a longitudinal cluster analysis in South Korean early childhood classrooms",
+    "authors": [
+      "Boram Lee",
+      "S N Kim",
+      "Seulki Ku"
+    ],
+    "journal": "Journal of Research on Technology In Education",
+    "jif": 5.0,
+    "published_date": "2026-12-26",
+    "doi": "10.1080/15391523.2026.2780297",
+    "url": "https://doi.org/10.1080/15391523.2026.2780297",
+    "abstract": "AI-powered technologies are increasingly introduced into early childhood classrooms, yet little is known about how young children engage with them over time in naturalistic classroom settings. Using a mixed-methods longitudinal design, this study examined interactions between five-year-old children and an AI-powered social robot during classroom free play at three monthly time points across three consecutive months in South Korea. Cluster analysis identified three engagement profiles: Novelty-Se",
+    "keywords": [
+      "engagement trajectories",
+      "early childhood education",
+      "free play",
+      "novelty seeking",
+      "child-robot interaction"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-29T04:03:21.960810"
   },
   {
     "id": "https://openalex.org/W7254799029",
@@ -43994,594 +44078,5 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-10-02T01:10:15.457965"
-  },
-  {
-    "id": "https://openalex.org/W7214897548",
-    "title": "Many hands make light work? Individual and collaborative interaction with a GenAI ‐powered multi‐agent system: Effects on learning performance and critical thinking",
-    "authors": [
-      "Xiaoyan Chu",
-      "Hongzhu Dai",
-      "Xuesong Zhai"
-    ],
-    "journal": "British Journal of Educational Technology",
-    "jif": 8.1,
-    "published_date": "2026-09-29",
-    "doi": "10.1111/bjet.70089",
-    "url": "https://doi.org/10.1111/bjet.70089",
-    "abstract": "Abstract The rapid proliferation of generative artificial intelligence (GenAI) has made fostering learners' critical thinking an increasingly pressing educational challenge. While single‐agent GenAI applications are prone to limited perspective diversity and echo‐chamber effects, multi‐agent systems (MAS) offer a promising alternative by enabling multi‐perspective interactions. Meanwhile, the pedagogical potential of collaborative human–GenAI interaction, particularly when peers jointly engage w",
-    "keywords": [
-      "Critical thinking",
-      "Collaborative learning",
-      "Psychology",
-      "Generative grammar",
-      "Cognition"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:09:36.538437"
-  },
-  {
-    "id": "https://openalex.org/W7214985996",
-    "title": "Factors Predicting Pre‐Service Teachers' Intentions to Use Artificial Intelligence Software",
-    "authors": [
-      "Kübra AÇIKGÜL",
-      "Büşra ÇELİK",
-      "Süleyman Nihat Şad"
-    ],
-    "journal": "European Journal of Education",
-    "jif": 3.6,
-    "published_date": "2026-09-29",
-    "doi": "10.1111/ejed.70889",
-    "url": "https://doi.org/10.1111/ejed.70889",
-    "abstract": "ABSTRACT This research investigates the factors affecting pre‐service teachers' (PSTs) behavioural intentions (BI) to use artificial intelligence software in their future classes. The study examined factors affecting PSTs' behavioural intentions using an extended UTAUT framework comprising Performance Expectancy (PE), Effort Expectancy (EE), Social Influence (SI), Facilitating Conditions (FC), and Hedonic Motivation (HM). The study included 432 PSTs from the Faculty of Education at a state unive",
-    "keywords": [
-      "Expectancy theory",
-      "Variance (accounting)",
-      "Psychology",
-      "Social influence",
-      "Scale (ratio)"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1111/ejed.70889",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:10:02.799559"
-  },
-  {
-    "id": "https://openalex.org/W7214894932",
-    "title": "Geopolitical tensions and the transformation of postdoctoral policy: China's strategic response in a shifting global landscape",
-    "authors": [
-      "Rui Wu",
-      "Lei Jiao",
-      "Gao Bo"
-    ],
-    "journal": "British Educational Research Journal",
-    "jif": 2.1,
-    "published_date": "2026-09-29",
-    "doi": "10.1002/berj.70291",
-    "url": "https://doi.org/10.1002/berj.70291",
-    "abstract": "Abstract Postdoctoral systems have become a strategic mechanism for states to cultivate elite research talent and advance national innovation. This study examines how intensifying geopolitical tensions, specifically US‐China technological rivalry, have reshaped China's postdoctoral policy since 2013, a period aligned with a global shift towards research nationalism and the securitisation of science. Employing a qualitative research design, it combines critical discourse analysis of policy docume",
-    "keywords": [
-      "Geopolitics",
-      "Corporate governance",
-      "Political science",
-      "Elite",
-      "Public administration"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:10:15.458022"
-  },
-  {
-    "id": "https://openalex.org/W7214793746",
-    "title": "L2 learners’ use of discourse markers: Effects of task complexity and pragmatic demand in face-to-face vs. GenAI-mediated communication",
-    "authors": [
-      "Xuyan Qiu",
-      "Yunyun Wang",
-      "Phoenix W. Y. Lam",
-      "Guangwei Hu"
-    ],
-    "journal": "System",
-    "jif": 5.6,
-    "published_date": "2026-09-29",
-    "doi": "10.1016/j.system.2026.104165",
-    "url": "https://doi.org/10.1016/j.system.2026.104165",
-    "abstract": "Recent research on second language (L2) pragmatic oral tasks seeks to promote both linguistic and pragmatic abilities. Nevertheless, relatively few studies have investigated how L2 learners employ discourse markers to organise their ideas and navigate conversations, particularly in relation to variations in task complexity, pragmatic requirement, and interactional format (such as face-to-face vs. GenAI-mediated interactions). This exploratory study examines the influence of task complexity, prag",
-    "keywords": [
-      "Task (project management)",
-      "Modality (human–computer interaction)",
-      "Linguistics",
-      "Relation (database)",
-      "Pragmatics"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.system.2026.104165",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:53:34.916332"
-  },
-  {
-    "id": "https://openalex.org/W7214701628",
-    "title": "Generative artificial intelligence in writing assessment: University professors’ perspectives and recommendations",
-    "authors": [
-      "Chenze Wu",
-      "Ricky Lam"
-    ],
-    "journal": "Assessing Writing",
-    "jif": 5.5,
-    "published_date": "2026-09-29",
-    "doi": "10.1016/j.asw.2026.101125",
-    "url": "https://doi.org/10.1016/j.asw.2026.101125",
-    "abstract": "",
-    "keywords": [
-      "Computer science",
-      "Generative grammar",
-      "Artificial intelligence",
-      "Applications of artificial intelligence",
-      "Intelligence analysis"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.asw.2026.101125",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:53:35.637179"
-  },
-  {
-    "id": "https://openalex.org/W7214740517",
-    "title": "The Influence of Augmented Reality on Learner-generated Explanations During Chemical Hands-on Experiments",
-    "authors": [
-      "Hendrik Peeters",
-      "Sebastian Habig",
-      "Sabine Fechner"
-    ],
-    "journal": "Journal of Science Education and Technology",
-    "jif": 5.5,
-    "published_date": "2026-09-29",
-    "doi": "10.1007/s10956-026-10354-0",
-    "url": "https://doi.org/10.1007/s10956-026-10354-0",
-    "abstract": "Abstract Augmented Reality (AR) enables the presentation of models at the submicroscopic level during chemical hands-on experiments and may thus support learners in connecting macroscopic observations, submicroscopic processes, and symbolic representations. Such connections are essential for understanding chemical phenomena, yet many students struggle to establish them, leading to fragmented or purely descriptive explanations. However, little is known about how AR influences the structure and qu",
-    "keywords": [
-      "Coding (social sciences)",
-      "Augmented reality",
-      "Science education",
-      "Psychology",
-      "Presentation (obstetrics)"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1007/s10956-026-10354-0",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:53:36.398266"
-  },
-  {
-    "id": "https://openalex.org/W7214791777",
-    "title": "Effects of Virtual Versus Physical Experiments on Students’ Scientific Attitudes: A Three-Level Meta-Analysis",
-    "authors": [
-      "Hongwei Wu",
-      "Zhengdong Zhang²"
-    ],
-    "journal": "Journal of Science Education and Technology",
-    "jif": 5.5,
-    "published_date": "2026-09-29",
-    "doi": "10.1007/s10956-026-10364-y",
-    "url": "https://doi.org/10.1007/s10956-026-10364-y",
-    "abstract": "",
-    "keywords": [
-      "Pooling",
-      "Embodied cognition",
-      "Psychology",
-      "Construct (python library)",
-      "Cognition"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:53:36.398283"
-  },
-  {
-    "id": "https://openalex.org/W7214709954",
-    "title": "Construction of an evaluation index system for graduate students’ effective generative AI utilization ability: a meta-intelligence perspective",
-    "authors": [
-      "Xiaolong Qian",
-      "Junfu Dong",
-      "Shiying Yin",
-      "Beibei Huang"
-    ],
-    "journal": "Interactive Learning Environments",
-    "jif": 5.3,
-    "published_date": "2026-09-29",
-    "doi": "10.1080/10494820.2026.2735923",
-    "url": "https://doi.org/10.1080/10494820.2026.2735923",
-    "abstract": "The incorporation of generative AI into higher education has created new opportunities and challenges for graduate students' research and learning. This study developed an evaluation index system for graduate students’ effective generative AI utilization ability based on meta-intelligence theory and literature analysis. A two-round Delphi consultation with 17 experts was conducted to refine the initial indicators, followed by a questionnaire survey of 478 graduate students. Exploratory and confi",
-    "keywords": [
-      "Generative grammar",
-      "Exploratory factor analysis",
-      "Confirmatory factor analysis",
-      "Perspective (graphical)",
-      "Generative model"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:53:38.163504"
-  },
-  {
-    "id": "https://openalex.org/W7214718257",
-    "title": "From Local to Global: Cross-Cultural Adaptation and Validation of the SAGAI Scale for Measuring Student Attitudes Toward Generative AI",
-    "authors": [
-      "Gürhan Durak",
-      "Bart Rienties",
-      "Felipe Maciel Tessarolo"
-    ],
-    "journal": "Journal of Educational Computing Research",
-    "jif": 4.9,
-    "published_date": "2026-09-29",
-    "doi": "10.1177/07356331261491115",
-    "url": "https://doi.org/10.1177/07356331261491115",
-    "abstract": "Generative artificial intelligence (GenAI) is becoming an increasingly visible component of higher education, raising the need for theoretically grounded instruments that can capture how students perceive and engage with these technologies. This study aims to adapt the Scale for Attitudes toward Generative Artificial Intelligence (SAGAI), originally developed in Turkish, into English and to examine its psychometric properties within a different linguistic context. The study was conducted with 35",
-    "keywords": [
-      "Psychology",
-      "Turkish",
-      "Scale (ratio)",
-      "Confirmatory factor analysis",
-      "Adaptation (eye)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:53:42.136351"
-  },
-  {
-    "id": "https://openalex.org/W7214788185",
-    "title": "Development of mental imagery strategy in a recall task as a function of word imageability and grade level in elementary school children",
-    "authors": [
-      "Claire Ballot",
-      "Pascal Zesiger"
-    ],
-    "journal": "Learning and Instruction",
-    "jif": 4.9,
-    "published_date": "2026-09-29",
-    "doi": "10.1016/j.learninstruc.2026.102483",
-    "url": "https://doi.org/10.1016/j.learninstruc.2026.102483",
-    "abstract": "Objective This study investigated the development of mental imagery strategy in episodic memory as a function of word imageability and grade level in elementary school children. Method A total of 62 first-grade children, 61 third-grade children, and 60 fifth-grade children performed a free recall task involving high- and low-imageability words. A test of word memory was conducted using either a mental imagery strategy or a rehearsal strategy. Results The results showed that the benefit of the me",
-    "keywords": [
-      "Mental image",
-      "Psychology",
-      "Recall",
-      "Cognitive psychology",
-      "Task (project management)"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.learninstruc.2026.102483",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:53:43.011075"
-  },
-  {
-    "id": "https://openalex.org/W7214807096",
-    "title": "Arithmetic development: a longitudinal observational study into the use of adaptive technology",
-    "authors": [
-      "Susanne M. M. de Mooij",
-      "C. Paans",
-      "F.W. Hasselman",
-      "R. Dijkstra",
-      "C.A.N. Knoop-van Campen"
-    ],
-    "journal": "Learning and Instruction",
-    "jif": 4.9,
-    "published_date": "2026-09-29",
-    "doi": "10.1016/j.learninstruc.2026.102480",
-    "url": "https://doi.org/10.1016/j.learninstruc.2026.102480",
-    "abstract": "Background AI-driven Adaptive learning technologies (ALTs) are widely used in primary education. These technologies have shown promising short-term results in arithmetic development. However, their long-term impact remains unclear. Aims This longitudinal observational study with a staggered introduction of the ALT investigated how the arithmetic ability of primary school students developed from grade 1 to grade 4 and how this development differed between students who used an ALT for arithmetic p",
-    "keywords": [
-      "Arithmetic",
-      "Observational study",
-      "Mathematics education",
-      "Socioeconomic status",
-      "Psychology"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.learninstruc.2026.102480",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:53:43.011149"
-  },
-  {
-    "id": "https://openalex.org/W7214736187",
-    "title": "From Digital Competence to Collaborative Knowledge Construction: The Role of Social Presence in Online Learning Environments",
-    "authors": [
-      "Fahimeh Keshavarzi",
-      "Elham Heidari",
-      "Zahra Rafatjoo",
-      "Ghasem Salimi",
-      "Mohammadreza Farrokhnia"
-    ],
-    "journal": "Journal of Computer Assisted Learning",
-    "jif": 4.6,
-    "published_date": "2026-09-29",
-    "doi": "10.1002/jcal.70348",
-    "url": "https://doi.org/10.1002/jcal.70348",
-    "abstract": "ABSTRACT Background Collaborative knowledge construction (CKC) is an important process in online higher education, requiring students to communicate, share information, and collectively develop knowledge through digital environments. Although digital competence (DC) may be relevant to these processes, CKC also depends on the social and interpersonal conditions reflected in social presence (SP). However, limited research has examined how DC and SP jointly relate to CKC in online learning. Objecti",
-    "keywords": [
-      "Competence (human resources)",
-      "Bootstrapping (finance)",
-      "Psychology",
-      "Interpersonal communication",
-      "Structural equation modeling"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1002/jcal.70348",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:53:46.947913"
-  },
-  {
-    "id": "https://openalex.org/W7214748210",
-    "title": "The Impact of Language Proficiency on MOOC Performance: Insights From Video Interactions and Forum Participation",
-    "authors": [
-      "Tanguy Dubois",
-      "Damien De Meyere",
-      "Patrick Watrin",
-      "Magali Paquot"
-    ],
-    "journal": "Journal of Computer Assisted Learning",
-    "jif": 4.6,
-    "published_date": "2026-09-29",
-    "doi": "10.1002/jcal.70338",
-    "url": "https://doi.org/10.1002/jcal.70338",
-    "abstract": "ABSTRACT Background Massive Open Online Courses or MOOCs have the potential to democratise education by making high‐quality learning opportunities accessible to students from diverse socioeconomic backgrounds and geographical locations. However, many courses on major platforms like EdX are offered exclusively in English, limiting accessibility for non‐native speakers. Beyond the simple native/non‐native divide, it remains unknown how different levels of English proficiency influence learners' pe",
-    "keywords": [
-      "Language proficiency",
-      "Limiting",
-      "Computer science",
-      "Online learning",
-      "Massive open online course"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:53:46.947984"
-  },
-  {
-    "id": "https://openalex.org/W7214778428",
-    "title": "Exploring collaborative patterns in generative AI-supported collaborative learning: effects on knowledge construction and performance",
-    "authors": [
-      "Jiayao Zeng",
-      "Ziyi Hong",
-      "Xianmin Yang",
-      "Xin Li"
-    ],
-    "journal": "ETR&D-Educational Technology Research and Development",
-    "jif": 4.2,
-    "published_date": "2026-09-29",
-    "doi": "10.1007/s11423-026-10737-5",
-    "url": "https://doi.org/10.1007/s11423-026-10737-5",
-    "abstract": "",
-    "keywords": [
-      "Collaborative learning",
-      "Generative grammar",
-      "Knowledge management",
-      "Computer science",
-      "Summative assessment"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:53:49.259846"
-  },
-  {
-    "id": "https://openalex.org/W7214794142",
-    "title": "Written professional noticing across reflective tasks: Comparing lesson observation and self-video analysis in preservice teacher learning",
-    "authors": [
-      "Kaiwen Ren",
-      "Jia Li Huang"
-    ],
-    "journal": "Teaching and Teacher Education",
-    "jif": 3.9,
-    "published_date": "2026-09-29",
-    "doi": "10.1016/j.tate.2026.105845",
-    "url": "https://doi.org/10.1016/j.tate.2026.105845",
-    "abstract": "Professional noticing is often conceptualized as an individual professional capacity, yet less attention has been paid to its representation across reflective tasks. This study examines how preservice teachers’ written professional noticing differs between lesson observation notes and self-video analysis notes. Drawing on 155 reflective texts and 1157 episodes, we combined episode-level coding, generalized linear mixed-effects modeling, and qualitative illustrations to compare lesson observation",
-    "keywords": [
-      "Psychology",
-      "Task (project management)",
-      "Perspective (graphical)",
-      "Representation (politics)",
-      "Reflective thinking"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.tate.2026.105845",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:53:53.894058"
-  },
-  {
-    "id": "https://openalex.org/W7214721065",
-    "title": "Should quantum physics be approached with mathematical formalism in school? Effects of instructional approach on functional understanding under cognitive and affective controls",
-    "authors": [
-      "Anonymous"
-    ],
-    "journal": "Physical Review Physics Education Research",
-    "jif": 3.6,
-    "published_date": "2026-09-29",
-    "doi": "10.1103/6vyb-dbvj",
-    "url": "https://doi.org/10.1103/6vyb-dbvj",
-    "abstract": "",
-    "keywords": [
-      "Formalism (music)",
-      "Cognition",
-      "Theoretical physics",
-      "Physics",
-      "Computer science"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1103/6vyb-dbvj",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:53:57.495327"
-  },
-  {
-    "id": "https://openalex.org/W7214744470",
-    "title": "Assessing the contribution of immersive technologies to SDG4: inclusion oriented practices in Spanish higher education programs",
-    "authors": [
-      "Elva Lizeth Ramos Monge",
-      "Marcela Garza Segovia",
-      "Karan Patel",
-      "Adrià Baiget Marco"
-    ],
-    "journal": "International Journal of Sustainability In Higher Education",
-    "jif": 3.4,
-    "published_date": "2026-09-29",
-    "doi": "10.1108/ijshe-12-2025-1623",
-    "url": "https://doi.org/10.1108/ijshe-12-2025-1623",
-    "abstract": "Purpose This study aims to examine whether the use of immersive learning technologies in higher education programs is associated with the explicit promotion of inclusion, understood as a core dimension of Sustainable Development Goal 4 (SDG4), within Spanish universities. Design/methodology/approach A quantitative, cross-sectional design was used using a data set of 232 immersive learning programs identified through a systematic web-based audit of Spanish higher education institutions. Inclusion",
-    "keywords": [
-      "Operationalization",
-      "Higher education",
-      "Inclusion (mineral)",
-      "Psychology",
-      "Generalizability theory"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:54:02.247074"
-  },
-  {
-    "id": "https://openalex.org/W7214709697",
-    "title": "From Consensus to Plurality: Three Waves of Nature of Science Research?",
-    "authors": [
-      "Cristiano B. Moura"
-    ],
-    "journal": "Science & Education",
-    "jif": 2.5,
-    "published_date": "2026-09-29",
-    "doi": "10.1007/s11191-026-00791-z",
-    "url": "https://doi.org/10.1007/s11191-026-00791-z",
-    "abstract": "",
-    "keywords": [
-      "Epistemology",
-      "Computer science"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:54:10.007607"
-  },
-  {
-    "id": "https://openalex.org/W7214764564",
-    "title": "How does cultural transmission impact learning performance? Evidence from the moderated mediation model",
-    "authors": [
-      "Dilek Ünveren",
-      "Mahmut Demir"
-    ],
-    "journal": "Technology Pedagogy and Education",
-    "jif": 2.5,
-    "published_date": "2026-09-29",
-    "doi": "10.1080/1475939x.2026.2737263",
-    "url": "https://doi.org/10.1080/1475939x.2026.2737263",
-    "abstract": "This study examines how cultural transmission affects learning performance using a moderated mediation model. Cultural transmission shapes individuals’ cognitive and social learning processes, influencing knowledge-sharing behaviours and cultural intelligence. As digital environments increasingly facilitate cross-cultural interactions, digital communication competence is a crucial moderator. Findings from the Education Faculty and the Tourism Faculty indicate that cultural transmission positivel",
-    "keywords": [
-      "Psychology",
-      "Cultural transmission in animals",
-      "Cultural competence",
-      "Social psychology",
-      "Cultural diversity"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:54:10.854089"
-  },
-  {
-    "id": "https://openalex.org/W7214807698",
-    "title": "The effect of the flipped learning model on fifth graders’ conceptual understanding, retention, and engagement in decimal fractions",
-    "authors": [
-      "Osman Birgin",
-      "Zekiye Resil"
-    ],
-    "journal": "International Journal of Educational Research",
-    "jif": 2.5,
-    "published_date": "2026-09-29",
-    "doi": "10.1016/j.ijer.2026.103129",
-    "url": "https://doi.org/10.1016/j.ijer.2026.103129",
-    "abstract": "",
-    "keywords": [
-      "Decimal",
-      "Flipped learning",
-      "Mathematics education",
-      "Psychology",
-      "Flipped classroom"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:54:11.855188"
-  },
-  {
-    "id": "https://openalex.org/W7214748485",
-    "title": "Breaking Boundaries in School Climate: The Relationship Between Refugee Students’ Perceptions of School Climate, Mathematics Achievement, and Demographic Variables",
-    "authors": [
-      "Bedirhan Teke",
-      "Zühal Gün Şahin"
-    ],
-    "journal": "International Journal of Science and Mathematics Education",
-    "jif": 2.1,
-    "published_date": "2026-09-29",
-    "doi": "10.1007/s10763-026-10728-1",
-    "url": "https://doi.org/10.1007/s10763-026-10728-1",
-    "abstract": "",
-    "keywords": [
-      "Refugee",
-      "Perception",
-      "School climate",
-      "Displacement (psychology)",
-      "Mathematics education"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-01T00:54:14.282173"
-  },
-  {
-    "id": "https://openalex.org/W7214651951",
-    "title": "Investigating the role of GenAI dependency on university students’ critical thinking disposition: From the perspective of knowledge inertia",
-    "authors": [
-      "Chunxiao Yin",
-      "Guixiang Chen",
-      "Canran Sheng"
-    ],
-    "journal": "Education and Information Technologies",
-    "jif": 5.4,
-    "published_date": "2026-09-29",
-    "doi": "10.1007/s10639-026-14158-y",
-    "url": "https://doi.org/10.1007/s10639-026-14158-y",
-    "abstract": "",
-    "keywords": [
-      "Perspective (graphical)",
-      "Dependency (UML)",
-      "Critical thinking",
-      "Educational technology",
-      "Inertia"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-09-30T00:49:27.072729"
   }
 ]
