@@ -1,5 +1,31 @@
 [
   {
+    "id": "https://openalex.org/W7254874363",
+    "title": "Expressive writing as a career intervention for mid-career unemployed adults: effects on job search, reemployment and subjective job quality",
+    "authors": [
+      "Heungsok Cha",
+      "KITETU GEOFFREY MUSYOKI"
+    ],
+    "journal": "Education and Training",
+    "jif": 3.2,
+    "published_date": "2026-12-29",
+    "doi": "10.1108/et-12-2025-1098",
+    "url": "https://doi.org/10.1108/et-12-2025-1098",
+    "abstract": "Purpose This study examines whether a brief expressive-writing intervention supports psychological adjustment, job-search behavior, employment at six months and subjective reemployment quality among mid-career unemployed adults. Design/methodology/approach In a randomized field experiment in Seoul, 180 job seekers were assigned to expressive writing, neutral writing or no writing, with 60 participants per condition. Writing participants completed three 20-min sessions on study days 1, 3 and 5. A",
+    "keywords": [
+      "expressive writing",
+      "career interventions",
+      "job search behavior",
+      "reemployment",
+      "depressive symptoms"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-30T02:19:07.563367"
+  },
+  {
     "id": "https://openalex.org/W7254793768",
     "title": "Sustainable actions in Brazilian federal higher education institutions with adherence to the environmental agenda of public administration",
     "authors": [
@@ -29,6 +55,74 @@
     "fetched_at": "2026-12-29T04:03:56.442796"
   },
   {
+    "id": "https://openalex.org/W7254866941",
+    "title": "Editorial Board",
+    "authors": [],
+    "journal": "Teaching and Teacher Education",
+    "jif": 3.9,
+    "published_date": "2026-12-28",
+    "doi": "10.1016/s0742-051x(26)00600-1",
+    "url": "https://doi.org/10.1016/s0742-051x(26)00600-1",
+    "abstract": "",
+    "keywords": [],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "paratext",
+    "fetched_at": "2026-12-30T02:18:55.886060"
+  },
+  {
+    "id": "https://openalex.org/W7254867861",
+    "title": "Relative Centrality of Academic, Work, and Family Domains and Academic Engagement Among Distance Learners",
+    "authors": [
+      "E. Helin Yaban"
+    ],
+    "journal": "American Educational Research Journal",
+    "jif": 3.6,
+    "published_date": "2026-12-28",
+    "doi": "10.3102/00028312261501138",
+    "url": "https://doi.org/10.3102/00028312261501138",
+    "abstract": "Relative centrality refers to the proportional importance assigned to one life domain relative to other domains. This study examined how the relative centrality of academic, work, and family domains and the distribution of subjective importance across these domains relate to academic engagement among 1,262 distance learners aged 18–69 years. The relative centrality of the academic domain was positively associated with academic engagement; the relative centrality of the work domain showed modest ",
+    "keywords": [
+      "academic engagement",
+      "distance learners",
+      "work domain",
+      "family domain",
+      "subjective importance"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.3102/00028312261501138",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-30T02:18:59.146947"
+  },
+  {
+    "id": "https://openalex.org/W7254898035",
+    "title": "Negotiating ability and inclusion through wheelchair basketball in physical education",
+    "authors": [
+      "Steffen Greve",
+      "Jessica Süßenbach"
+    ],
+    "journal": "European Physical Education Review",
+    "jif": 3.3,
+    "published_date": "2026-12-28",
+    "doi": "10.1177/1356336x261518433",
+    "url": "https://doi.org/10.1177/1356336x261518433",
+    "abstract": "Physical education (PE) involves ongoing tensions between participation, performance expectations, and dominant understandings of bodily competence. Disability sport activities such as wheelchair basketball are increasingly used to promote inclusion and disability awareness, yet little is known about how students negotiate ability and participation through adapted sport experiences. This study examines students’ experiences of wheelchair basketball in mainstream secondary school PE in Germany. W",
+    "keywords": [
+      "wheelchair basketball",
+      "disability sports",
+      "inclusion",
+      "physical education",
+      "high school students"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1177/1356336x261518433",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-30T02:19:05.281055"
+  },
+  {
     "id": "https://openalex.org/W7254787614",
     "title": "Facilitating university-to-work transition: the role of social support and psychological well-being in graduate employability",
     "authors": [
@@ -54,6 +148,114 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-12-28T01:47:06.122310"
+  },
+  {
+    "id": "https://openalex.org/W7254895404",
+    "title": "Exploring Complementarity in the Interaction of Teachers and Artificial Intelligence: A Sociotechnical Systems Perspective",
+    "authors": [
+      "Tobias Ley",
+      "Mutlu Cukurova",
+      "Justin D. Edwards",
+      "Ann-Christin Falhs",
+      "Sanna Järvelä"
+    ],
+    "journal": "Journal of Computer Assisted Learning",
+    "jif": 4.6,
+    "published_date": "2026-12-27",
+    "doi": "10.1002/jcal.70408",
+    "url": "https://doi.org/10.1002/jcal.70408",
+    "abstract": "Background Rather than considering Artificial Intelligence as a technology for automating teaching tasks and replacing teachers, it is necessary to acknowledge the transformatory role technologies can have on teaching and learning practices. Perspectives of complementarity of AI and the teaching profession have been proposed but not yet holistically described. Objective Through the lens of recent models of hybrid intelligent systems, distributed cognition and sociocultural theory, we propose a s",
+    "keywords": [
+      "artificial intelligence in education",
+      "socio-technical systems",
+      "hybrid intelligent systems",
+      "distributed cognition",
+      "sociocultural theory"
+    ],
+    "open_access": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jcal.70408",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-30T02:18:49.096751"
+  },
+  {
+    "id": "https://openalex.org/W7254872427",
+    "title": "Strengthening Socioscientific Issues Through an Exploration of the Borders",
+    "authors": [
+      "Temitayo Kehinde Oni",
+      "Emily C. Adah Miller",
+      "Elizabeth Dubberly",
+      "Robert H. Scott"
+    ],
+    "journal": "Journal of Research In Science Teaching",
+    "jif": 4.5,
+    "published_date": "2026-12-27",
+    "doi": "10.1002/tea.70088",
+    "url": "https://doi.org/10.1002/tea.70088",
+    "abstract": "",
+    "keywords": [
+      "socioscientific issues",
+      "borders",
+      "science education",
+      "social issues in science"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-30T02:18:50.625782"
+  },
+  {
+    "id": "https://openalex.org/W7254917735",
+    "title": "Teachers Navigating Complex Phenomenon Adaptations to Localize a Storyline Unit",
+    "authors": [
+      "Emily M. Harris",
+      "Candice Guy‐Gaytán",
+      "Lindsey Mohan"
+    ],
+    "journal": "Journal of Research In Science Teaching",
+    "jif": 4.5,
+    "published_date": "2026-12-27",
+    "doi": "10.1002/tea.70084",
+    "url": "https://doi.org/10.1002/tea.70084",
+    "abstract": "Reform efforts in science education emphasize both phenomenon‐driven learning and connecting science to students' lives and communities. While widely adopted curriculum materials use high‐interest phenomena, these may feel distant from students' lived experiences. Yet designing entire units around local phenomena demands resources beyond many teachers' reach. This study investigates phenomenon adaptation—adapting storyline units to incorporate local phenomena while maintaining coherent sensemaki",
+    "keywords": [
+      "sensemaking",
+      "teacher adaptation",
+      "earth sciences",
+      "fourth grade",
+      "community knowledge"
+    ],
+    "open_access": true,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/tea.70084",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-30T02:18:50.625856"
+  },
+  {
+    "id": "https://openalex.org/W7254874698",
+    "title": "Unpacking the Effects of Teacher Feedback Intervention on EFL Learners' Performance in Empowered Learning Environment: A Qualitative Case Study",
+    "authors": [
+      "Hao Liu"
+    ],
+    "journal": "European Journal of Education",
+    "jif": 3.6,
+    "published_date": "2026-12-27",
+    "doi": "10.1111/ejed.71014",
+    "url": "https://doi.org/10.1111/ejed.71014",
+    "abstract": "Teacher feedback intervention (TFI) is one of the most powerful influences on learning and achievement. However, while its general effectiveness is well established, existing research has not adequately explained the processes through which TFI operates to improve learners' performance in authentic English as a Foreign Language (EFL) classroom settings. Adopting an emic perspective, this study conducts an in‐depth investigation of the effects of TFI on improving learners' performance in a partic",
+    "keywords": [
+      "teacher feedback",
+      "EFL learners",
+      "learner performance",
+      "student motivation",
+      "student learning interest"
+    ],
+    "open_access": true,
+    "oa_url": "https://doi.org/10.1111/ejed.71014",
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-30T02:19:00.683240"
   },
   {
     "id": "https://openalex.org/W7254850574",
@@ -82,6 +284,32 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-12-29T04:04:10.181865"
+  },
+  {
+    "id": "https://openalex.org/W7254806813",
+    "title": "Characterizing social capital and its relationships to undergraduates’ academic achievement: A multidimensional systematic review",
+    "authors": [
+      "Qintao Sun",
+      "Tengteng Zhuang"
+    ],
+    "journal": "Educational Research Review",
+    "jif": 10.6,
+    "published_date": "2026-12-26",
+    "doi": "10.1016/j.edurev.2026.100890",
+    "url": "https://doi.org/10.1016/j.edurev.2026.100890",
+    "abstract": "",
+    "keywords": [
+      "social capital",
+      "academic performance",
+      "undergraduate students",
+      "social network structure",
+      "network size"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "review",
+    "fetched_at": "2026-12-30T02:18:29.396318"
   },
   {
     "id": "https://openalex.org/W7254829777",
@@ -872,6 +1100,33 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-12-26T01:54:26.053530"
+  },
+  {
+    "id": "https://openalex.org/W7254157473",
+    "title": "The association between cultural capital, educational aspirations and achievement: A three-level meta-analysis",
+    "authors": [
+      "Qi An",
+      "Si Man Lam",
+      "Cheng Yong Tan"
+    ],
+    "journal": "Educational Research Review",
+    "jif": 10.6,
+    "published_date": "2026-12-23",
+    "doi": "10.1016/j.edurev.2026.100887",
+    "url": "https://doi.org/10.1016/j.edurev.2026.100887",
+    "abstract": "",
+    "keywords": [
+      "cultural capital",
+      "educational aspirations",
+      "academic performance",
+      "parental aspirations",
+      "parental beliefs"
+    ],
+    "open_access": false,
+    "oa_url": null,
+    "cited_by_count": 0,
+    "type": "article",
+    "fetched_at": "2026-12-30T02:18:29.396333"
   },
   {
     "id": "https://openalex.org/W7254262758",
@@ -43428,655 +43683,5 @@
     "cited_by_count": 0,
     "type": "article",
     "fetched_at": "2026-10-02T01:09:48.917267"
-  },
-  {
-    "id": "https://openalex.org/W7215033904",
-    "title": "Connecting the dots to understand complex systems in education: A systematic review of psychological networks",
-    "authors": [
-      "Ahmed Tlili",
-      "Yan Wang",
-      "Ronghuai Huang",
-      "Dejian Liu",
-      "Thomas K. F. Chiu"
-    ],
-    "journal": "British Journal of Educational Technology",
-    "jif": 8.1,
-    "published_date": "2026-09-30",
-    "doi": "10.1111/bjet.70091",
-    "url": "https://doi.org/10.1111/bjet.70091",
-    "abstract": "Abstract Psychological networks have emerged as a robust methodology for examining complex systems. Although their use has become increasingly important in psychology and behavioural research, they remain underutilized in the field of educational research. Consequently, limited information is available regarding their adoption and the techniques employed to investigate various educational dimensions. To address this research gap, this systematic review study analysed 43 studies to examine the ap",
-    "keywords": [
-      "Field (mathematics)",
-      "Psychological research",
-      "Bayesian network",
-      "Computer science",
-      "Graphical model"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "review",
-    "fetched_at": "2026-10-03T00:47:24.191230"
-  },
-  {
-    "id": "https://openalex.org/W7215043499",
-    "title": "Exploring the Roots and Remedies of Students' Academic Hatred and Boredom in English Language Education: A Descriptive Qualitative Study",
-    "authors": [
-      "Guanqiong Zhou",
-      "Ali Derakhshan"
-    ],
-    "journal": "European Journal of Education",
-    "jif": 3.6,
-    "published_date": "2026-09-30",
-    "doi": "10.1111/ejed.70890",
-    "url": "https://doi.org/10.1111/ejed.70890",
-    "abstract": "ABSTRACT This study adopted a descriptive qualitative approach to explore the roots and remedies of Chinese EFL students' academic hatred and boredom. To this end, a sample of 43 Chinese EFL students was selected through convenience sampling for in‐depth interviews. Thematic analysis indicated that academic hatred stemmed from ‘language complexity,’ ‘instructional monotony,’ ‘excessive pressure’, and ‘examinations.’ The analysis further revealed that student boredom was primarily rooted in ‘lack",
-    "keywords": [
-      "Hatred",
-      "Boredom",
-      "Psychology",
-      "Qualitative research",
-      "Thematic analysis"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1111/ejed.70890",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-03T00:47:47.753114"
-  },
-  {
-    "id": "https://openalex.org/W7215075412",
-    "title": "Seeing Sustainability: Aesthetic Public Pedagogy and the Formation of Ecological Citizenship",
-    "authors": [
-      "Zhi Yang",
-      "Yi Zhang"
-    ],
-    "journal": "European Journal of Education",
-    "jif": 3.6,
-    "published_date": "2026-09-30",
-    "doi": "10.1111/ejed.70883",
-    "url": "https://doi.org/10.1111/ejed.70883",
-    "abstract": "ABSTRACT Ecological citizenship education has specified responsibility, agency, justice and participation, but it has not fully explained how citizens are formed through visual culture beyond formal education. This conceptual article develops aesthetic public pedagogy as a specific mode of public pedagogy: the contested process through which publicly circulating visual and sensory forms configure ecological relations and invite audiences into ecological subject positions. Unlike public pedagogy,",
-    "keywords": [
-      "Sociology",
-      "Citizenship",
-      "Environmental education",
-      "Judgement",
-      "Economic Justice"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1111/ejed.70883",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-03T00:47:47.753183"
-  },
-  {
-    "id": "https://openalex.org/W7215081973",
-    "title": "Exploring the Development of EFL Teachers' Resilience in China: A Bioecological Theory Perspective",
-    "authors": [
-      "Wenxiu Chu"
-    ],
-    "journal": "European Journal of Education",
-    "jif": 3.6,
-    "published_date": "2026-09-30",
-    "doi": "10.1111/ejed.70891",
-    "url": "https://doi.org/10.1111/ejed.70891",
-    "abstract": "ABSTRACT Against the backdrop of intense exam pressure and English curriculum reforms, EFL teachers face persistent occupational strains, yet existing research lacks sufficient insights into the dynamic formation mechanism of teacher resilience. Grounded in the bioecological theory, this study adopted semi‐structured interviews with five senior high EFL teachers to unpack the development of teacher resilience. Findings identify four core dimensions of EFL teachers' resilience amid occupational c",
-    "keywords": [
-      "Perspective (graphical)",
-      "Reciprocal",
-      "Psychological resilience",
-      "Curriculum",
-      "Adaptation (eye)"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1111/ejed.70891",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-03T00:47:47.753216"
-  },
-  {
-    "id": "https://openalex.org/W7215105507",
-    "title": "Measuring ecological literacy: scale development and validation study for pre-service teachers",
-    "authors": [
-      "Deniz Dinçel",
-      "Derya Girgin",
-      "Eylem Yalçınkaya Önder"
-    ],
-    "journal": "European Journal of Teacher Education",
-    "jif": 3.1,
-    "published_date": "2026-09-30",
-    "doi": "10.1080/02619768.2026.2741583",
-    "url": "https://doi.org/10.1080/02619768.2026.2741583",
-    "abstract": "This study aims to develop a valid and reliable instrument to measure pre-service teachers’ ecological literacy. The scale items were generated through a comprehensive literature review and were informed by qualitative findings from a prior study involving 23 pre-service teachers. Psychometric validation involved 561 pre-service teachers selected through convenience sampling. Exploratory factor analysis yielded a 23-item scale with three sub-dimensions, accounting for 47.19% of total variance. F",
-    "keywords": [
-      "Scale (ratio)",
-      "Confirmatory factor analysis",
-      "Exploratory factor analysis",
-      "Reliability (semiconductor)",
-      "Psychology"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-03T00:47:55.824177"
-  },
-  {
-    "id": "https://openalex.org/W7161154102",
-    "title": "A framework for institutional change in the age of AI",
-    "authors": [
-      "David Perl‐Nussbaum",
-      "Noah D. Finkelstein"
-    ],
-    "journal": "International Journal of Stem Education",
-    "jif": 8.0,
-    "published_date": "2026-09-30",
-    "doi": "10.1186/s40594-026-00649-4",
-    "url": "https://doi.org/10.1186/s40594-026-00649-4",
-    "abstract": "Generative AI is rapidly reshaping STEM higher education. Not only are our educational practices changing, but how we think about educational transformation must also adapt. Existing models of institutional change in STEM, aimed at interactive engagement, have largely followed an adoption logic: relatively stable, well-researched educational practices are evaluated and then scaled. These assumptions do not hold for generative AI, which is an arrival technology – entering classrooms before a suff",
-    "keywords": [
-      "institutional change",
-      "generative AI in education",
-      "STEM higher education",
-      "interactive engagement",
-      "educational reform"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1186/s40594-026-00649-4",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:09:37.225024"
-  },
-  {
-    "id": "https://openalex.org/W7214922330",
-    "title": "Digital Literacy in Adult Lifelong Learning: A Systematic Review of Theoretical Frameworks and Pedagogical Effectiveness",
-    "authors": [
-      "Joshua Ampofo",
-      "Jiacheng Li",
-      "Wen Zou",
-      "Weiwei Zhu"
-    ],
-    "journal": "Review of Educational Research",
-    "jif": 7.4,
-    "published_date": "2026-09-30",
-    "doi": "10.3102/00346543261484193",
-    "url": "https://doi.org/10.3102/00346543261484193",
-    "abstract": "Digital literacy is an essential competency for adult participation in contemporary society; however, it is theorized through several distinct traditions, and its pedagogical effectiveness varies across settings. This systematic review synthesizes empirical evidence from 89 studies (2019–2024) on digital literacy in adult lifelong learning. Our analysis identifies three dominant theoretical paradigms: techno-functionalist, socio-critical, and ecological. Pedagogical approaches such as authentic ",
-    "keywords": [
-      "Transformative learning",
-      "Digital literacy",
-      "Lifelong learning",
-      "Literacy",
-      "Pedagogy"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "review",
-    "fetched_at": "2026-10-02T01:09:37.879966"
-  },
-  {
-    "id": "https://openalex.org/W7214976419",
-    "title": "Learning by designing: App development, perceived digital competence, and pedagogical authorship in English teacher education",
-    "authors": [
-      "Miran Kim",
-      "Junkyu Lee",
-      "Hosung Nam"
-    ],
-    "journal": "Recall",
-    "jif": 5.7,
-    "published_date": "2026-09-30",
-    "doi": "10.1017/s0958344026100573",
-    "url": "https://doi.org/10.1017/s0958344026100573",
-    "abstract": "Abstract This study explores app development as an instructional medium for fostering perceived digital competence and pedagogical authorship in English teacher education, contributing to research on technology-enhanced preparation that moves teachers from using digital tools towards creating them. Participants developed simple instructional apps through low-threshold coding activities in iterative group design cycles across two groups – undergraduates in-person ( n = 18) and graduates online ( ",
-    "keywords": [
-      "Competence (human resources)",
-      "Coding (social sciences)",
-      "Psychology",
-      "Teacher education",
-      "Mathematics education"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1017/s0958344026100573",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:09:40.544167"
-  },
-  {
-    "id": "https://openalex.org/W7214986593",
-    "title": "Enhancing review writing through explicit genre-based instruction: A quasi-experimental study on graduate students’ News & Views writing",
-    "authors": [
-      "Xinyuan Mei",
-      "Haiyang Sun"
-    ],
-    "journal": "System",
-    "jif": 5.6,
-    "published_date": "2026-09-30",
-    "doi": "10.1016/j.system.2026.104166",
-    "url": "https://doi.org/10.1016/j.system.2026.104166",
-    "abstract": "The ability to evaluate scholarly work is an important aspect of graduate students’ academic development. One way to foster this ability is by learning how evaluations are constructed in published reviews. Nature’ s News & Views (N&V) articles, which summarize and evaluate individual research articles, provide valuable models for academic review writing. Although previous studies have identified the rhetorical move structure of N&V articles, little empirical research has examined how these genre",
-    "keywords": [
-      "Rhetorical question",
-      "Academic writing",
-      "Graduate students",
-      "Empirical research",
-      "Mathematics education"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.system.2026.104166",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:09:41.886762"
-  },
-  {
-    "id": "https://openalex.org/W7214982695",
-    "title": "The Effectiveness of the ARAI-Land (AR-AI for Wetland Ecosystem) e-Module to Improve Students’ 6 C Skills in Chemistry Learning",
-    "authors": [
-      "Muhammad Hasbie",
-      "Syahmani Syahmani",
-      "Farah Erika",
-      "Arief Ertha Kusuma",
-      "Tien Tien Lee"
-    ],
-    "journal": "Journal of Science Education and Technology",
-    "jif": 5.5,
-    "published_date": "2026-09-30",
-    "doi": "10.1007/s10956-026-10363-z",
-    "url": "https://doi.org/10.1007/s10956-026-10363-z",
-    "abstract": "Abstract High school chemistry learning increasingly requires instructional designs that support both conceptual understanding and 21st-century competencies. This study examined the effectiveness of ARAI-Land, an augmented reality and artificial intelligence-based e-module contextualized within wetland ecosystems, for teaching reaction rates and developing students’ 6 C skills: critical thinking, creativity, collaboration, communication, character, and citizenship. The study employed an Educatio",
-    "keywords": [
-      "Science education",
-      "Educational technology",
-      "Mathematics education",
-      "ADDIE Model",
-      "Psychology"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1007/s10956-026-10363-z",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:09:43.236058"
-  },
-  {
-    "id": "https://openalex.org/W7214965062",
-    "title": "From readiness to perceived AI competence: a mixed-methods study of primary school teachers in China",
-    "authors": [
-      "Jie Xiao"
-    ],
-    "journal": "Journal of Research on Technology In Education",
-    "jif": 5.0,
-    "published_date": "2026-09-30",
-    "doi": "10.1080/15391523.2026.2740587",
-    "url": "https://doi.org/10.1080/15391523.2026.2740587",
-    "abstract": "",
-    "keywords": [
-      "School teachers",
-      "Psychology",
-      "China",
-      "Medical education",
-      "Mathematics education"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:09:45.478131"
-  },
-  {
-    "id": "https://openalex.org/W7214974668",
-    "title": "“Help-seeking 2.0”: exploring how expectancy-value-cost profiles relate to GenAI help-seeking tendencies among STEM undergraduates",
-    "authors": [
-      "Zohreh Fathi",
-      "Pedram Zarei",
-      "Pegah Peimani",
-      "IMANEH SOLEIMANI",
-      "Carlton J. Fong"
-    ],
-    "journal": "Journal of Computing In Higher Education",
-    "jif": 4.9,
-    "published_date": "2026-09-30",
-    "doi": "10.1007/s12528-026-09504-5",
-    "url": "https://doi.org/10.1007/s12528-026-09504-5",
-    "abstract": "Abstract Discussions on Generative AI (GenAI) and student learning have shifted from whether students should be permitted to use GenAI to how educators and institutions may support its use to enhance learning. Specifically, understanding the factors associated with students’ expedient and instrumental use of GenAI for help-seeking is essential. However, less is known about the motivational factors that shape these distinct patterns of AI use. Using an expectancy-value-cost framework, we explored",
-    "keywords": [
-      "Coursework",
-      "Psychology",
-      "Perception",
-      "Higher education",
-      "Mathematics education"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1007/s12528-026-09504-5",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:09:46.818498"
-  },
-  {
-    "id": "https://openalex.org/W7214980576",
-    "title": "Educator Vision/ing, Abolitionist Perspectives, and the Logics of Black Educational Transformation",
-    "authors": [
-      "D. Wood",
-      "Chezare A. Warren",
-      "Carla P. Wellborn-Watts"
-    ],
-    "journal": "Educational Researcher",
-    "jif": 4.9,
-    "published_date": "2026-09-30",
-    "doi": "10.3102/0013189x261486116",
-    "url": "https://doi.org/10.3102/0013189x261486116",
-    "abstract": "Black educational transformation hinges on undoing schooling structures that sustain Black children’s racial harm. This study presents a year-long qualitative investigation of the central role of Black educators’ vision/ing in advancing the structural change essential for transformation. This phenomenological case study draws on over 40 hours of nonparticipant observation, 27 initial one-on-one educator interviews, 18 follow-up interviews, and school-wide communications and policy documents. Fin",
-    "keywords": [
-      "Undoing",
-      "Punitive damages",
-      "Sociology",
-      "Nature versus nurture",
-      "Compromise"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.3102/0013189x261486116",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:09:47.505635"
-  },
-  {
-    "id": "https://openalex.org/W7214985835",
-    "title": "Teacher emotional support, question openness and student oral participation: The role of positive emotion across stages in AI-observed STEM and non-STEM classes",
-    "authors": [
-      "Yayun Gong",
-      "Junyu Huang",
-      "Lei Bao",
-      "Haidong Li",
-      "Junmin Liu"
-    ],
-    "journal": "Learning and Instruction",
-    "jif": 4.9,
-    "published_date": "2026-09-30",
-    "doi": "10.1016/j.learninstruc.2026.102475",
-    "url": "https://doi.org/10.1016/j.learninstruc.2026.102475",
-    "abstract": "",
-    "keywords": [
-      "Psychology",
-      "Openness to experience",
-      "Social psychology",
-      "Developmental psychology",
-      "Negative emotion"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:09:48.917282"
-  },
-  {
-    "id": "https://openalex.org/W7214918426",
-    "title": "Multimodal GenAI-supported personalization: engagement, autonomy, and L2 performance",
-    "authors": [
-      "Shuya Liu",
-      "Yongbi Zhi"
-    ],
-    "journal": "Innovation In Language Learning and Teaching",
-    "jif": 4.6,
-    "published_date": "2026-09-30",
-    "doi": "10.1080/17501229.2026.2738194",
-    "url": "https://doi.org/10.1080/17501229.2026.2738194",
-    "abstract": "",
-    "keywords": [
-      "Computer science",
-      "Human–computer interaction",
-      "Artificial intelligence",
-      "Psychology"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:09:51.692072"
-  },
-  {
-    "id": "https://openalex.org/W7214990618",
-    "title": "Patterns of learner engagement with generative AI in English writing: cognitive effort and critical thinking",
-    "authors": [
-      "Mahmoud Abdi Tabari",
-      "Payam Rahmati",
-      "Zhiyun Huang"
-    ],
-    "journal": "Innovation In Language Learning and Teaching",
-    "jif": 4.6,
-    "published_date": "2026-09-30",
-    "doi": "10.1080/17501229.2026.2730676",
-    "url": "https://doi.org/10.1080/17501229.2026.2730676",
-    "abstract": "",
-    "keywords": [
-      "Psychology",
-      "Critical thinking",
-      "Cognition",
-      "Generative grammar",
-      "Cognitive psychology"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1080/17501229.2026.2730676",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:09:51.692087"
-  },
-  {
-    "id": "https://openalex.org/W7214907572",
-    "title": "What does it mean to be “career ready”? A study of competencies important for instructional designers and educational technologists",
-    "authors": [
-      "Marisa Exter",
-      "Iryna Ashby"
-    ],
-    "journal": "ETR&D-Educational Technology Research and Development",
-    "jif": 4.2,
-    "published_date": "2026-09-30",
-    "doi": "10.1007/s11423-026-10727-7",
-    "url": "https://doi.org/10.1007/s11423-026-10727-7",
-    "abstract": "Abstract This study considers the professional needs of instructional design (ID) and educational technology (ET) professionals, including not only the technical and domain-related knowledge and skills traditionally covered by most professional organizations and institutions, but also crucial professional and cross-disciplinary skills and dispositions, with a surprisingly large emphasis on the latter two themes. ID and ET program graduates seek to be competent to stay competitive in the workplac",
-    "keywords": [
-      "Thematic analysis",
-      "Medical education",
-      "Professional development",
-      "Psychology",
-      "Instructional design"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1007/s11423-026-10727-7",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:09:54.431549"
-  },
-  {
-    "id": "https://openalex.org/W7214942981",
-    "title": "How to Increase the Retention of Early Career Teachers*",
-    "authors": [
-      "Weade W James",
-      "Paige Shoemaker DeMio"
-    ],
-    "journal": "Journal of Teacher Education",
-    "jif": 4.1,
-    "published_date": "2026-09-30",
-    "doi": "10.1177/00224871261484680",
-    "url": "https://doi.org/10.1177/00224871261484680",
-    "abstract": "",
-    "keywords": [
-      "Psychology",
-      "Pedagogy",
-      "Career development",
-      "Higher education",
-      "Medical education"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:09:57.111796"
-  },
-  {
-    "id": "https://openalex.org/W7214922403",
-    "title": "Unpacking EFL Learner Well-Being in the Chinese Context: A Person-Centered Perspective",
-    "authors": [
-      "Jinfen Xu",
-      "Xiaoli Feng"
-    ],
-    "journal": "Language Teaching Research",
-    "jif": 3.8,
-    "published_date": "2026-09-30",
-    "doi": "10.1177/13621688261487635",
-    "url": "https://doi.org/10.1177/13621688261487635",
-    "abstract": "Language learners’ well-being is crucial for promoting their learning achievement and supporting holistic psychological development. However, the overall level and specific manifestations of well-being among English as a foreign language (EFL) learners remain insufficiently examined. Further, prior research mainly adopted a variable-centered approach to investigate well-being, overlooking the potential individual differences in learners’ experiences. To address these gaps, this study adopted a p",
-    "keywords": [
-      "Psychology",
-      "Unpacking",
-      "Perspective (graphical)",
-      "Meaning (existential)",
-      "English as a foreign language"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:10:00.001455"
-  },
-  {
-    "id": "https://openalex.org/W7214933751",
-    "title": "Pupil school mobility – a scoping review and reconceptualisation of a complex phenomenon",
-    "authors": [
-      "Clara Rübner Jørgensen",
-      "Laura Cristescu",
-      "Laurence Lessard-Phillips",
-      "Thomas Perry"
-    ],
-    "journal": "Educational Review",
-    "jif": 3.4,
-    "published_date": "2026-09-30",
-    "doi": "10.1080/00131911.2026.2726344",
-    "url": "https://doi.org/10.1080/00131911.2026.2726344",
-    "abstract": "",
-    "keywords": [
-      "Phenomenon",
-      "Pupil",
-      "Pedagogy",
-      "Mathematics education",
-      "Sociology"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1080/00131911.2026.2726344",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:10:05.028847"
-  },
-  {
-    "id": "https://openalex.org/W7214978998",
-    "title": "Bridging the gap for sustainable health-care education: an empirical study on a theory-application-innovation integrated model in advanced medical mathematics",
-    "authors": [
-      "Hongling Ding",
-      "Li Li",
-      "Ruihan Li",
-      "Xiaoqing Lu",
-      "Tianyu Lei"
-    ],
-    "journal": "International Journal of Sustainability In Higher Education",
-    "jif": 3.4,
-    "published_date": "2026-09-30",
-    "doi": "10.1108/ijshe-12-2025-1594",
-    "url": "https://doi.org/10.1108/ijshe-12-2025-1594",
-    "abstract": "Purpose A theory–application–innovation (TAI) tri-integrated teaching model is developed, implemented and evaluated. The limited clinical relevance of traditional medical mathematics education is addressed. Quantitative reasoning skills for evidence-based health care are enhanced. Contributions are made to Sustainable Development Goals (SDG 4 and SDG 3). Design/methodology/approach A mixed-method approach evaluates the model’s efficacy in fostering sustainable development capabilities. Pre- and ",
-    "keywords": [
-      "Bridging (networking)",
-      "Workforce",
-      "Sustainability",
-      "Empirical research",
-      "Relevance (law)"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:10:06.410383"
-  },
-  {
-    "id": "https://openalex.org/W7214929858",
-    "title": "The physical education teacher as instructional designer: Developing whole-of-school physical activity leadership through the ADDIE framework",
-    "authors": [
-      "Taemin Ha",
-      "Jongho Moon",
-      "Lisa Paulson",
-      "Xiaoping Fan",
-      "Julie Bell"
-    ],
-    "journal": "European Physical Education Review",
-    "jif": 3.3,
-    "published_date": "2026-09-30",
-    "doi": "10.1177/1356336x261492144",
-    "url": "https://doi.org/10.1177/1356336x261492144",
-    "abstract": "Schools are widely recognized as the primary setting for addressing physical inactivity among children and adolescents, with whole-of-school (WOS) approaches advocated as the most effective strategy for embedding physical activity (PA) across the entire school ecosystem. Physical education (PE) teachers are uniquely positioned to lead WOS initiatives; however, they often lack formal preparation in instructional design and adult learning to effectively facilitate professional development for thei",
-    "keywords": [
-      "Thematic analysis",
-      "Physical education",
-      "Professional development",
-      "Instructional design",
-      "Psychology"
-    ],
-    "open_access": false,
-    "oa_url": null,
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:10:07.104600"
-  },
-  {
-    "id": "https://openalex.org/W7214972915",
-    "title": "Teacher agency in student learning outcomes–based curriculum reform: perspectives from federal and provincial secondary schools in Pakistan",
-    "authors": [
-      "Uzma Dayan",
-      "Aliya Khalid",
-      "Hameedah Sayani",
-      "Hafiz Muhammad Inamullah",
-      "Shakeel Ahmad"
-    ],
-    "journal": "International Journal of Educational Research",
-    "jif": 2.5,
-    "published_date": "2026-09-30",
-    "doi": "10.1016/j.ijer.2026.103131",
-    "url": "https://doi.org/10.1016/j.ijer.2026.103131",
-    "abstract": "International education research foregrounds the contextual and relational dimensions of educational change, shaped by global and local policy pressures and structural constraints (Bromley & Meyer, 2023). Drawing on this perspective, this paper uses the ecological model of teacher agency (Priestley et al., 2015) and policy enactment theory (Ball et al., 2012) to examine public secondary school teachers' agency in the enactment of Student Learning Outcomes (SLO)-oriented reform in Pakistan's reso",
-    "keywords": [
-      "Agency (philosophy)",
-      "Curriculum",
-      "Exploratory research",
-      "Pedagogy",
-      "Sociology"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1016/j.ijer.2026.103131",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:10:14.741442"
-  },
-  {
-    "id": "https://openalex.org/W7214953027",
-    "title": "Socioeconomic status, parenting factors and academic achievement among Chinese adolescents aged 12–13: How do they relate?",
-    "authors": [
-      "Fang Xu",
-      "Steve Strand"
-    ],
-    "journal": "British Educational Research Journal",
-    "jif": 2.1,
-    "published_date": "2026-09-30",
-    "doi": "10.1002/berj.70284",
-    "url": "https://doi.org/10.1002/berj.70284",
-    "abstract": "Abstract Extensive research has shown that students from higher socioeconomic status (SES) backgrounds generally outperform their lower SES peers. Nevertheless, some low SES students succeed, albeit it ‘against the odds.’ Coleman's (1988) theory of social capital in the family suggests that financial capital, human capital and social capital all affect educational outcomes jointly and are intercorrelated. Thus, it may be that parenting factors, as indicators for social capital in the family, are",
-    "keywords": [
-      "Socioeconomic status",
-      "Psychology",
-      "Academic achievement",
-      "Developmental psychology",
-      "Multilevel model"
-    ],
-    "open_access": true,
-    "oa_url": "https://doi.org/10.1002/berj.70284",
-    "cited_by_count": 0,
-    "type": "article",
-    "fetched_at": "2026-10-02T01:10:15.457965"
   }
 ]
